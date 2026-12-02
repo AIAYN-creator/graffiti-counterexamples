@@ -92,16 +92,26 @@ def random_4b3_clauses(k: int, rng: random.Random) -> list[list[int]]:
     Generate a random (4,B3)-CNF with k even variables and 3k/2 clauses of size 4.
     Each variable appears 3 times positively and 3 times negatively -> 4-regular graph on 7k/2 vertices.
     """
-    assert k % 2 == 0, "k must be even for 3k/2 clauses"
+    assert k % 2 == 0 and k >= 6, "k must be even and >= 6"
     c = (3 * k) // 2
-    pool = []
-    for v in range(1, k + 1):
-        pool.extend([v, v, v, -v, -v, -v])
-
-    for _ in range(500):
-        rng.shuffle(pool)
-        clauses = [pool[4 * i : 4 * (i + 1)] for i in range(c)]
-        if all(len({abs(lit) for lit in cl}) == 4 for cl in clauses):
+    for _ in range(200):
+        clauses: list[list[int]] = [[] for _ in range(c)]
+        lits = []
+        for v in range(1, k + 1):
+            lits.extend([v, v, v, -v, -v, -v])
+        rng.shuffle(lits)
+        # Place literals greedily into clauses that don't already contain abs(lit)
+        ok = True
+        for lit in lits:
+            candidates = [i for i in range(c) if len(clauses[i]) < 4 and all(abs(x) != abs(lit) for x in clauses[i])]
+            if not candidates:
+                ok = False
+                break
+            # Prefer emptier clauses to avoid getting stuck
+            min_len = min(len(clauses[i]) for i in candidates)
+            best = [i for i in candidates if len(clauses[i]) == min_len]
+            clauses[rng.choice(best)].append(lit)
+        if ok and all(len(cl) == 4 for cl in clauses):
             return clauses
     raise RuntimeError("Failed to sample valid (4,B3)-CNF")
 

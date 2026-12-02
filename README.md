@@ -1,6 +1,26 @@
 # graffiti-counterexamples
 
-Systematic counterexample hunting for open automated-conjecture inequalities (**TxGraffiti**, **AutoGraphiX**, **Graffiti**) — pairing **local CPU search** (heuristics, SAT/SMT, VNS, simulated annealing) with **formal verification in Lean 4**.
+Systematic counterexample hunting for open automated-conjecture inequalities (**TxGraffiti**, **AutoGraphiX**, **AutoGraphForge**, **Graffiti**) — pairing **local CPU search** (heuristics, SAT/SMT, VNS, simulated annealing) with **formal verification in Lean 4**.
+
+## Results & Counterexamples
+
+### Machine-Checked in Lean 4 (no `sorry`)
+| Conjecture | Source | Statement | Counterexample | Lean 4 Certificate |
+| --- | --- | --- | --- | --- |
+| **`f10e68d1`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ K_4_free ∧ regular) ⇒ μ*(G) ≤ 4·radius(G) - 1` | **$K_{8,8}$** ($n=16, m=64$, $\mu^* = 8 > 7$) | [`AGF_K88.lean`](lean/GraffitiLean/AGF_K88.lean) |
+| **`TXG-2023`** | TxGraffiti (`arXiv:2507.17780`; baseline, also refuted in 2026 by Bıyıkoğlu / `arXiv:2606.15761`) | `connected ⇒ μ*(G) ≤ H(G)` | **$F_4$** ($n=9, m=12$, $\mu^* = 4 > 3.6$) | [`TXG2023_F4.lean`](lean/GraffitiLean/TXG2023_F4.lean) |
+
+### Refuted in Python (queued for Lean 4)
+| Conjecture | Source | Statement | Counterexample | Details |
+| --- | --- | --- | --- | --- |
+| **`97c6a202`** | AutoGraphForge (`status: "proposed"`) | `(nontrivial ∧ K_4_free) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`autographforge-2026-refuted.md`](conjectures/autographforge-2026-refuted.md) |
+| **`c9330a46`** | AutoGraphForge (`status: "proposed"`) | `(nontrivial ∧ connected ∧ regular) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`autographforge-2026-refuted.md`](conjectures/autographforge-2026-refuted.md) |
+
+## Active Open Research Lines
+
+1. **TXG-2020 ($r \ge 4$):** $i(G) \le \mu^*(G)$ for connected $r$-regular graphs ($r=3$ refuted in 2026; **$r \ge 4$ open**). Attacking $r=4$ via `(4,B3)-CNF` + exact $U$-blocking lemma SAT/CEGAR ([`search/txg2020_r4_cegar.py`](search/txg2020_r4_cegar.py)).
+2. **AutoGraphForge Survivors (`arXiv:2609.03478`):** Parametric & SA/VNS sweeps across the remaining `status: "proposed"` spectral, distance, and domination conjectures ([`search/agf_sweep_proposed.py`](search/agf_sweep_proposed.py)).
+3. **Graffiti / AutoGraphiX:** Randić vs. radius / average distance and surviving `A.568` ($\gamma \cdot \rho$).
 
 ## Philosophy
 

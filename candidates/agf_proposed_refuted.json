@@ -22,6 +22,17 @@
     "gap": 1.0
   },
   {
+    "id": "f0a6258d",
+    "score": 3.0,
+    "statement": "(nontrivial) ⇒ chromatic_number ≤ (((6/7) · average_degree) + (24/7))",
+    "witness": "K_19",
+    "n": 19,
+    "m": 171,
+    "lhs": 19.0,
+    "rhs": 18.857143,
+    "gap": 0.142857
+  },
+  {
     "id": "f10e68d1",
     "score": 225.0,
     "statement": "(((nontrivial) ∧ (K_4_free)) ∧ (regular)) ⇒ min_maximal_matching_number ≤ ((4 · radius) + -1)",

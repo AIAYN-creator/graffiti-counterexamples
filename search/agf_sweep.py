@@ -11,6 +11,8 @@ from pathlib import Path
 
 import networkx as nx
 import numpy as np
+from pysat.card import CardEnc
+from pysat.solvers import Glucose4
 
 from graph_invariants import (
     annihilation_number,
@@ -64,6 +66,67 @@ def is_cograph(G: nx.Graph) -> bool:
     return True
 
 
+def total_domination_number(G: nx.Graph) -> int:
+    """Exact total domination number gamma_t(G) via SAT (every vertex has a neighbor in S)."""
+    nodes = list(G.nodes())
+    n = len(nodes)
+    if n == 0:
+        return 0
+    if any(G.degree(u) == 0 for u in nodes):
+        return n + 1
+    idx = {u: i + 1 for i, u in enumerate(nodes)}
+    clauses = [[idx[v] for v in G.neighbors(u)] for u in nodes]
+    lo, hi, best = 1, n, n
+    while lo <= hi:
+        mid = (lo + hi) // 2
+        with Glucose4(bootstrap_with=clauses) as solver:
+            cnf = CardEnc.atmost(lits=list(range(1, n + 1)), bound=mid, top_id=n)
+            for cl in cnf.clauses:
+                solver.add_clause(cl)
+            if solver.solve():
+                best = mid
+                hi = mid - 1
+            else:
+                lo = mid + 1
+    return best
+
+
+def chromatic_number_sat(G: nx.Graph) -> int:
+    """Exact chromatic number chi(G) via SAT for small/medium graphs."""
+    nodes = list(G.nodes())
+    n = len(nodes)
+    if n == 0:
+        return 0
+    if G.number_of_edges() == 0:
+        return 1
+    if nx.is_bipartite(G):
+        return 2
+    idx = {u: i for i, u in enumerate(nodes)}
+    hi = max(nx.coloring.greedy_color(G, strategy="largest_first").values()) + 1
+    lo = max((len(c) for c in nx.find_cliques(G)), default=1)
+    best = hi
+    while lo <= hi:
+        k = (lo + hi) // 2
+        # var(u, c) = u*k + c + 1
+        clauses = []
+        for u in range(n):
+            clauses.append([u * k + c + 1 for c in range(k)])
+            for c1 in range(k):
+                for c2 in range(c1 + 1, k):
+                    clauses.append([-(u * k + c1 + 1), -(u * k + c2 + 1)])
+        for u, v in G.edges():
+            iu, iv = idx[u], idx[v]
+            for c in range(k):
+                clauses.append([-(iu * k + c + 1), -(iv * k + c + 1)])
+        with Glucose4(bootstrap_with=clauses) as solver:
+            if solver.solve():
+                best = k
+                hi = k - 1
+            else:
+                lo = k + 1
+    return best
+
+
 def compute_all_fast(G: nx.Graph, overrides: dict[str, float] | None = None) -> dict:
     overrides = overrides or {}
     n = G.number_of_nodes()
@@ -91,6 +154,10 @@ def compute_all_fast(G: nx.Graph, overrides: dict[str, float] | None = None) -> 
     }
 
     clique_num = max((len(c) for c in nx.find_cliques(G)), default=0)
+    A = nx.to_numpy_array(G, dtype=float) if n > 0 else np.zeros((0, 0))
+    L = np.diag(A.sum(axis=1)) - A if n > 0 else np.zeros((0, 0))
+    levals = np.linalg.eigvalsh(L) if n > 0 else np.array([0.0])
+    ecc_vals = list(nx.eccentricity(G).values()) if conn and n > 0 else []
     vals = {
         "order": float(n),
         "size": float(m),
@@ -98,10 +165,12 @@ def compute_all_fast(G: nx.Graph, overrides: dict[str, float] | None = None) -> 
         "minimum_degree": float(min(degs, default=0)),
         "average_degree": float(2 * m / n) if n else 0.0,
         "clique_number": float(clique_num),
+        "chromatic_number": overrides["chromatic_number"] if "chromatic_number" in overrides else float(chromatic_number_sat(G)),
         "matching_number": overrides["matching_number"] if "matching_number" in overrides else float(matching_number(G)),
         "min_maximal_matching_number": overrides["min_maximal_matching_number"] if "min_maximal_matching_number" in overrides else float(min_maximal_matching_number(G)),
         "independence_number": overrides["independence_number"] if "independence_number" in overrides else float(independence_number(G)),
         "domination_number": overrides["domination_number"] if "domination_number" in overrides else float(domination_number(G)),
+        "total_domination_number": overrides["total_domination_number"] if "total_domination_number" in overrides else float(total_domination_number(G)),
         "independent_domination_number": overrides["independent_domination_number"] if "independent_domination_number" in overrides else float(independent_domination_number(G)),
         "annihilation_number": float(annihilation_number(G)),
         "residue": float(havel_hakimi_residue(G)),
@@ -109,9 +178,12 @@ def compute_all_fast(G: nx.Graph, overrides: dict[str, float] | None = None) -> 
         "randic_index": float(randic_index(G)),
         "algebraic_connectivity": spec["algebraic_connectivity"],
         "spectral_radius": spec["spectral_radius"],
-        "diameter": float(nx.diameter(G)) if conn else math.inf,
-        "radius": float(nx.radius(G)) if conn else math.inf,
+        "largest_laplacian_eigenvalue": float(levals[-1]),
+        "diameter": float(max(ecc_vals)) if ecc_vals else math.inf,
+        "radius": float(min(ecc_vals)) if ecc_vals else math.inf,
+        "average_eccentricity": float(sum(ecc_vals) / len(ecc_vals)) if ecc_vals else math.inf,
         "average_distance": float(nx.average_shortest_path_length(G)) if conn else math.inf,
+        "wiener_index": float(nx.wiener_index(G)) if conn else math.inf,
     }
     return {"props": props, "vals": vals}
 

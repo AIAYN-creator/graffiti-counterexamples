@@ -22,7 +22,9 @@ def build_expanded_gallery() -> list[tuple[str, nx.Graph, dict[str, float]]]:
             "matching_number": float(k // 2),
             "independence_number": 1.0,
             "domination_number": 1.0,
+            "total_domination_number": 2.0,
             "independent_domination_number": 1.0,
+            "chromatic_number": float(k),
         }))
     for a, b in ((4, 4), (6, 6), (8, 8), (9, 9), (10, 10), (12, 12), (16, 16), (3, 12), (4, 16), (2, 14)):
         gal.append((f"K_{a}_{b}", nx.complete_bipartite_graph(a, b), {
@@ -30,7 +32,9 @@ def build_expanded_gallery() -> list[tuple[str, nx.Graph, dict[str, float]]]:
             "matching_number": float(min(a, b)),
             "independence_number": float(max(a, b)),
             "domination_number": 2.0 if min(a, b) >= 2 else 1.0,
+            "total_domination_number": 2.0,
             "independent_domination_number": float(min(a, b)),
+            "chromatic_number": 2.0,
         }))
     # Asymmetric joins mK_2 join K_d^c (Neon)
     for m, d in ((4, 1), (6, 1), (5, 2), (8, 2)):
@@ -104,10 +108,12 @@ def main() -> None:
 
     supported_vals = {
         "order", "size", "maximum_degree", "minimum_degree", "average_degree",
-        "clique_number", "matching_number", "min_maximal_matching_number",
-        "independence_number", "domination_number", "independent_domination_number",
-        "annihilation_number", "residue", "harmonic_index", "randic_index",
-        "algebraic_connectivity", "spectral_radius", "diameter", "radius", "average_distance",
+        "clique_number", "chromatic_number", "matching_number", "min_maximal_matching_number",
+        "independence_number", "domination_number", "total_domination_number",
+        "independent_domination_number", "annihilation_number", "residue",
+        "harmonic_index", "randic_index", "algebraic_connectivity", "spectral_radius",
+        "largest_laplacian_eigenvalue", "diameter", "radius", "average_eccentricity",
+        "average_distance", "wiener_index",
     }
     supported_props = {
         "nontrivial", "connected", "regular", "cubic", "subcubic", "bipartite",

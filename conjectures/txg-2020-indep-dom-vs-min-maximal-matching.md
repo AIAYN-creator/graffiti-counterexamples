@@ -1,6 +1,10 @@
 # TXG-2020 — Independent domination vs. minimum maximal matching in regular graphs
 
-**Status:** OPEN (checked 2026-12-02)
+**Status:** OPEN for $r \ge 4$; REFUTED for $r = 3$ (checked 2026-12-02)
+
+## Literature Update (2026)
+- **$r = 3$ (Refuted):** Afrasyab (`arXiv:2609.10783`, Sept 2026) refuted $\gamma \le \gamma_e$ (and thus $i \le \mu^*$) with a 50-vertex connected cubic graph ($\gamma = i = 16$, $\mu^* = 15$, $k = 15$ in the `(3,B2)-CNF` family; also citing Zenodo `doi:10.5281/zenodo.21852504`).
+- **$r \ge 4$ (OPEN):** Gupta (`arXiv:2608.22498`, Aug 2026) proved $\gamma \le \gamma_e$ for $\Delta \ge 7$ (and $\Delta = 4$ up to $n \le 37$), and explicitly notes that **$i \le \mu^*$ remains OPEN for all $r \ge 4$** (and $r = 4, 5, 6$ for $\gamma \le \mu^*$). Target: **$r = 4$**, `(4,B3)-CNF` family ($|U| = 3k/2$, $n = 7k/2$, $\mu^* = 2n/7$, $k \ge 12$).
 
 ## Statement
 If $G$ is an $r$-regular graph with $r > 0$, then

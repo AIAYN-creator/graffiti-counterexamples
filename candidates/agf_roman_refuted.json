@@ -1,0 +1,42 @@
+[
+  {
+    "id": "c1f47a58",
+    "in_agf_refuted_or_audit": false,
+    "statement": "((nontrivial) ∧ (claw_free)) ⇒ outer_connected_domination_number ≤ (((3/2) · radius) + 3)",
+    "witness": "clique_corona_8_1",
+    "n": 16,
+    "m": 36,
+    "lhs": 8.0,
+    "rhs": 6.0
+  },
+  {
+    "id": "97c6a202",
+    "in_agf_refuted_or_audit": false,
+    "statement": "((nontrivial) ∧ (K_4_free)) ⇒ min_maximal_matching_number ≤ ((2 · diameter) + 7)",
+    "witness": "friendship_12",
+    "n": 25,
+    "m": 36,
+    "lhs": 12.0,
+    "rhs": 11.0
+  },
+  {
+    "id": "f0a6258d",
+    "in_agf_refuted_or_audit": false,
+    "statement": "(nontrivial) ⇒ chromatic_number ≤ (((6/7) · average_degree) + (24/7))",
+    "witness": "clique_corona_8_1",
+    "n": 16,
+    "m": 36,
+    "lhs": 8.0,
+    "rhs": 7.285714
+  },
+  {
+    "id": "1c33a614",
+    "in_agf_refuted_or_audit": false,
+    "statement": "(((nontrivial) ∧ (cograph)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((1/2) · minimum_degree) + 4)",
+    "witness": "friendship_6",
+    "n": 13,
+    "m": 18,
+    "lhs": 6.0,
+    "rhs": 5.0
+  }
+]

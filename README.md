@@ -9,6 +9,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 ### Machine-Checked in Lean 4 (no `sorry`)
 
 > **Verification scope note:** For all combinatorial certificates (`AGF_*`, `TXG2023_F4`), every graph property and inequality bound is proved end-to-end inside Lean 4. For the 3 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), Lean 4 verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; passing from the Rayleigh-quotient sum to the eigenvalue sum invokes the standard Ky Fan variational principle (1949).
+
 | Conjecture | Source | Statement | Counterexample | Lean 4 Certificate |
 | --- | --- | --- | --- | --- |
 | **`Brouwer-DQ`** | Alhevaz et al. (2021) / Zhang–Wang–Miao (*J. Comb. Optim.* Nov 2026) | `connected ∧ G ≠ P_n ⇒ ∑_{i=1}^k ρ_i^Q(G) ≤ W(G) + C(k+2,3)` | **$\mathrm{Tadpole}(3,3)$** ($n=6, k=3, W=31$, $\ge 42.48 > 41$) | [`Brouwer_DQ_Tadpole33.lean`](lean/GraffitiLean/Brouwer_DQ_Tadpole33.lean) |

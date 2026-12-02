@@ -113,7 +113,7 @@ def gen_4inv_gallery() -> list[tuple[str, nx.Graph, dict[str, float]]]:
             "chromatic_number": 2.0,
             "domination_number": 2.0,
             "total_domination_number": 2.0,
-            "min_maximal_matching_number": 2.0,
+            "min_maximal_matching_number": 1.0,
             "restrained_domination_number": float(a + b),
         }))
 

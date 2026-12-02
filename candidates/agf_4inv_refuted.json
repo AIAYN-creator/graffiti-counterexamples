@@ -40,16 +40,6 @@
     "rhs": 18.0
   },
   {
-    "id": "7887ba10",
-    "in_agf_refuted_or_audit": false,
-    "statement": "((nontrivial) ∧ (tree)) ⇒ (min_maximal_matching_number + 1) ≤ total_domination_number",
-    "witness": "DS_5_5",
-    "n": 12,
-    "m": 11,
-    "lhs": 3.0,
-    "rhs": 2.0
-  },
-  {
     "id": "dfdfa67b",
     "in_agf_refuted_or_audit": false,
     "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ vertex_clique_cover_number ≤ ((3 · burning_number) + -4)",
@@ -68,16 +58,6 @@
     "m": 36,
     "lhs": 19.0,
     "rhs": 18.333333
-  },
-  {
-    "id": "f44fa1bf",
-    "in_agf_refuted_or_audit": false,
-    "statement": "((nontrivial) ∧ (tree)) ⇒ min_maximal_matching_number ≤ (total_domination_number + -1)",
-    "witness": "DS_5_5",
-    "n": 12,
-    "m": 11,
-    "lhs": 2.0,
-    "rhs": 1.0
   },
   {
     "id": "9a3c730e",

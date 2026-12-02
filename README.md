@@ -47,6 +47,7 @@ graffiti-counterexamples/
 ├── candidates/      # Near-misses & candidate counterexamples (graph6 / edge lists)
 ├── graveyard/       # False positives, caught bugs, and already-resolved 2026 problems
 ├── lean/            # Lean 4 project for formal verification of counterexamples
+├── INVARIANTS.md    # Exact mathematical definitions of all tracked graph invariants
 ├── CONTRIBUTING.md  # Guide for human mathematicians and AI agents
 └── LICENSE          # MIT License
 ```

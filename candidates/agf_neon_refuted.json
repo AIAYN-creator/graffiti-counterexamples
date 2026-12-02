@@ -1,0 +1,12 @@
+[
+  {
+    "id": "f0a6258d",
+    "in_agf_refuted_or_audit": false,
+    "statement": "(nontrivial) ⇒ chromatic_number ≤ (((6/7) · average_degree) + (24/7))",
+    "witness": "lollipop_7_8",
+    "n": 15,
+    "m": 29,
+    "lhs": 7.0,
+    "rhs": 6.742857
+  }
+]

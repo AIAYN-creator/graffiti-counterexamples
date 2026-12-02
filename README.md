@@ -10,6 +10,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`f10e68d1`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ K_4_free ∧ regular) ⇒ μ*(G) ≤ 4·radius(G) - 1` | **$K_{8,8}$** ($n=16, m=64$, $\mu^* = 8 > 7$) | [`AGF_K88.lean`](lean/GraffitiLean/AGF_K88.lean) |
 | **`97c6a202`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ K_4_free) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`AGF_K12_12.lean`](lean/GraffitiLean/AGF_K12_12.lean) |
 | **`c9330a46`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ connected ∧ regular) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`AGF_K12_12.lean`](lean/GraffitiLean/AGF_K12_12.lean) |
+| **`1bc05f9a`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ bipartite) ⇒ μ*(G) ≤ (3/4)·i(G) + 11/2` | **$\mathrm{Cr}(10)$** ($n=20, m=90$, $i=2, \mu^* = 9 > 7$) | [`AGF_Crown10.lean`](lean/GraffitiLean/AGF_Crown10.lean) |
 | **`TXG-2023`** | TxGraffiti (`arXiv:2507.17780`; baseline, also refuted in 2026 by Bıyıkoğlu / `arXiv:2606.15761`) | `connected ⇒ μ*(G) ≤ H(G)` | **$F_4$** ($n=9, m=12$, $\mu^* = 4 > 3.6$) | [`TXG2023_F4.lean`](lean/GraffitiLean/TXG2023_F4.lean) |
 
 ## Active Open Research Lines

@@ -18,7 +18,7 @@ using namespace std;
 typedef uint64_t u64;
 
 static int K = 26, A_TYPE = -1; static long long ITERS = 1000000; static u64 SEED = 1;
-static double T0 = 1.0, T1 = 0.02; static string OUTDIR = "."; static long long CHECK = 0, TARGET = 0;
+static double T0 = 1.0, T1 = 0.02; static string OUTDIR = "."; static long long CHECK = 0, TARGET = 0; static string INIT;
 static mt19937_64 rng;
 static inline u64 rnd(u64 n) { return rng() % n; }
 static inline double urand() { return (rng() >> 11) * (1.0 / 9007199254740992.0); }
@@ -184,6 +184,41 @@ static void init() {
     if (cl.size() >= 64) { fprintf(stderr, "too many clauses for 6 planes\n"); exit(1); }
 }
 
+// ---------------- --init FILE: start from a given mixed formula (e.g. make_seed.py) ----------------
+static void loadInit(const string& path) {
+    FILE* f = fopen(path.c_str(), "rb"); if (!f) { perror(path.c_str()); exit(1); }
+    string txt; char buf[65536]; size_t r; while ((r = fread(buf, 1, sizeof buf, f)) > 0) txt.append(buf, r); fclose(f);
+    size_t p = txt.find("\"F_clauses\""); if (p == string::npos) { fprintf(stderr, "--init: no F_clauses\n"); exit(1); }
+    p = txt.find('[', p); int depth = 0; vector<vector<int>> F; vector<int> cur;
+    for (; p < txt.size(); ++p) {
+        char c = txt[p];
+        if (c == '[') { if (++depth == 2) cur.clear(); }
+        else if (c == ']') { if (depth == 2) F.push_back(cur); if (--depth == 0) break; }
+        else if (c == '-' || isdigit((unsigned char)c)) { char* e; long v = strtol(txt.c_str() + p, &e, 10); cur.push_back((int)v); p = e - txt.c_str() - 1; }
+    }
+    int k = 0; for (auto& c : F) for (int l : c) k = max(k, abs(l));
+    if (k < 9 || k > 32) { fprintf(stderr, "--init: k=%d out of range\n", k); exit(1); }
+    K = k; vector<int> n3(2 * K, 0), n4(2 * K, 0);
+    auto idx = [](int l) { return 2 * (abs(l) - 1) + (l < 0 ? 1 : 0); };
+    cl.clear(); cls3.clear(); cls4.clear();
+    for (auto& c : F) {
+        if ((c.size() != 3 && c.size() != 4) || !distinctVars(c)) { fprintf(stderr, "--init: bad clause\n"); exit(1); }
+        for (int l : c) (c.size() == 3 ? n3 : n4)[idx(l)]++;
+        Clause C; C.lits = c; (c.size() == 3 ? cls3 : cls4).push_back(cl.size()); cl.push_back(C);
+    }
+    ltype.assign(2 * K, 0); int a = 0;
+    for (int L = 0; L < 2 * K; ++L) {
+        if (n3[L] == 1 && n4[L] == 1) { ltype[L] = 0; ++a; }
+        else if (n3[L] == 0 && n4[L] == 3) ltype[L] = 1;
+        else { fprintf(stderr, "--init: literal %d has (n3,n4)=(%d,%d), need (1,1) or (0,3)\n", lit(L), n3[L], n4[L]); exit(1); }
+    }
+    if (a % 9 || (a % 2) != (K % 2)) { fprintf(stderr, "--init: a=%d violates a%%9==0, a%%2==k%%2\n", a); exit(1); }
+    A_TYPE = a;
+    for (auto& c : cl) cube(c.lits, c.mask, c.val);
+    if (cl.size() >= 64) { fprintf(stderr, "too many clauses for 6 planes\n"); exit(1); }
+    printf("--init %s: k=%d a=%d, %zu clauses\n", path.c_str(), K, a, cl.size());
+}
+
 // ---------------- G1 expansion + G2 connectivity ----------------
 struct DSU { vector<int> p; DSU(int n) : p(n) { iota(p.begin(), p.end(), 0); } int f(int x) { return p[x] == x ? x : p[x] = f(p[x]); } void u(int a, int b) { p[f(a)] = f(b); } };
 static vector<int> compOf3() {
@@ -245,12 +280,15 @@ int main(int argc, char** argv) {
         if (o == "--k") K = atoi(v); else if (o == "--iters") ITERS = atoll(v); else if (o == "--seed") SEED = strtoull(v, 0, 10);
         else if (o == "--a") A_TYPE = atoi(v); else if (o == "--T0") T0 = atof(v); else if (o == "--T1") T1 = atof(v);
         else if (o == "--out") OUTDIR = v; else if (o == "--check") CHECK = atoll(v); else if (o == "--target") TARGET = atoll(v);
+        else if (o == "--init") INIT = v;
         else { fprintf(stderr, "unknown option %s\n", o.c_str()); return 1; }
     }
+    if (!INIT.empty()) loadInit(INIT);
     if (K < 9 || K > 32) { fprintf(stderr, "--k must be in [9,32]\n"); return 1; }
     rng.seed(SEED); NW = 1ULL << (K - 6); WFULL = NW - 1;
     for (int p = 0; p < NP; ++p) P[p].assign(NW, 0);
-    init(); fullRecount();
+    if (INIT.empty()) init();
+    fullRecount();
     int KGp = K + A_TYPE / 9;
     printf("k_F=%d a=%d  #3-clauses=%zu #4-clauses=%zu  ->  K_G=%d, graph n=%d, (4,B3) clauses=%d\n", K, A_TYPE, cls3.size(), cls4.size(), KGp, 7 * KGp / 2, 3 * KGp / 2);
     printf("initial #SAT=%lld (%.4f%%)\n", S, 100.0 * S / (double)(1ULL << K)); fflush(stdout);

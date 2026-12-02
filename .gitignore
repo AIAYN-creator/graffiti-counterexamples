@@ -6,6 +6,7 @@ venv/
 
 # Lean 4 / Lake
 lean/.lake/
+lean_cert/.lake/
 *.olean
 *.ilean
 *.trace

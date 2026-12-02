@@ -13,3 +13,5 @@ import GraffitiLean.AGF_P37
 import GraffitiLean.AGF_SlaterPouch14
 import GraffitiLean.AGF_Book12
 import GraffitiLean.AGF_CliqueCorona8
+import GraffitiLean.AGF_SubdivK7
+import GraffitiLean.AGF_LineK9

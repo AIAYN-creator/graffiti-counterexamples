@@ -13,6 +13,9 @@ Documenting rejected candidates, mis-formalizations, and bugs caught during CPU 
   - *Cause:* `if b <= a: continue` in the 4-vertex path loop skipped asymmetric induced $P_4$ paths (`leaf - hub0 - hub1 - leaf`). Fixed by removing `b <= a` and deduplicating only with `d > a`.
 - **Double Star $DS(4,2)$ vs. Triangle + 5 Leaves (`Brouwer D^L, n=8, D=3`):**
   - *Clarification:* $DS(4,2)$ has $W=57$ and top-4 $D^L$ eigenvalue sum $\approx 74.26 \le 77$ (does NOT violate). The actual $n=8, D=3$ witness found by SA (`gap = +0.3594`) is the triangle + 5 leaves graph certified in [`Brouwer_DL_D3N8.lean`](../lean/GraffitiLean/Brouwer_DL_D3N8.lean).
+- **`AGF 08b5d6b0` on $L(K_8)$ (`search/agf_sweep_4inv.py`):**
+  - *Claimed in Python:* $\theta(L(K_8)) = 7 > 3 \cdot \mathrm{rad}(L(K_8)) = 6$.
+  - *Caught during Lean 4 prep:* A hardcoded parity formula `m - 2 if m % 2 == 1 else m - 1` overestimated $\theta(L(K_8))$ as $7$. In fact $5$ stars plus $1$ triangle ($K_3$) cover all $28$ edges of $K_8$, so $\theta(L(K_8)) = 6$. Fixed the formula to `m - 2` ($m \ge 3$) and upgraded the witness to $L(K_9)$ ($\theta = 7 > 6$).
 
 ## 3. Filtered Out via 2026 Literature Check (avoided duplicate claims)
 - **`TXG-2023` ($\mu^* \le H$):** Refuted by $F_4$ ($n=9$), already published by Bıyıkoğlu (*MATCH* 2026) and `arXiv:2606.15761`. Kept only as Lean 4 baseline.

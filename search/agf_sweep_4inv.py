@@ -75,11 +75,11 @@ def gen_4inv_gallery() -> list[tuple[str, nx.Graph, dict[str, float]]]:
         }))
 
     # 2. Line graphs L(K_m) = Kneser complement
-    for m in (7, 8):
+    for m in (7, 8, 9):
         G = nx.convert_node_labels_to_integers(nx.line_graph(nx.complete_graph(m)))
         gal.append((f"line_K_{m}", G, {
             "independence_number": float(m // 2),
-            "vertex_clique_cover_number": float(m - 2 if m % 2 == 1 else m - 1),
+            "vertex_clique_cover_number": float(m - 2),
             "min_maximal_matching_number": math.nan,
             "chromatic_number": math.nan,
             "independent_domination_number": math.nan,

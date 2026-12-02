@@ -19,6 +19,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`f720e34c`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ connected ∧ subcubic) ⇒ θ(G) ≤ 10` | **$P_{26}$** ($n=26, m=25$, $\theta(P_{26}) \ge 13 > 10$) | [`AGF_P26.lean`](lean/GraffitiLean/AGF_P26.lean) |
 | **`3d7c8845`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ claw_free ∧ subcubic) ⇒ θ(G) ≤ (4/3)·R(G) + 1` | **$P_{37}$** ($n=37, R=13, \theta \ge 19 > 18.33$) | [`AGF_P37.lean`](lean/GraffitiLean/AGF_P37.lean) |
 | **`a2ea93c1` / `5becbe6b` / `79f1b599`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `radius ≤ (3/2)·s`, `radius ≤ 3s - 2`, `diam ≤ (14/5)·s + 7/5` | **$\mathrm{SlaterPouch}(10,4)$** ($n=14, s\le 2, \mathrm{rad}\ge 5, \mathrm{diam}\ge 9$) | [`AGF_SlaterPouch14.lean`](lean/GraffitiLean/AGF_SlaterPouch14.lean) |
+| **`2514da14`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ connected ∧ planar) ⇒ Z(G) ≤ (4/5)·a(G) + 2` | **Triangular Book $B_{12}$** ($n=14, m=25, a=12, Z\ge 12 > 11.6$) | [`AGF_Book12.lean`](lean/GraffitiLean/AGF_Book12.lean) |
 | **`TXG-2023`** | TxGraffiti (`arXiv:2507.17780`; baseline, also refuted in 2026 by Bıyıkoğlu / `arXiv:2606.15761`) | `connected ⇒ μ*(G) ≤ H(G)` | **$F_4$** ($n=9, m=12$, $\mu^* = 4 > 3.6$) | [`TXG2023_F4.lean`](lean/GraffitiLean/TXG2023_F4.lean) |
 
 ## Active Open Research Lines

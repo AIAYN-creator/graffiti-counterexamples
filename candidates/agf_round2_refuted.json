@@ -1,0 +1,12 @@
+[
+  {
+    "id": "97c6a202",
+    "in_agf_refuted_or_audit": false,
+    "statement": "((nontrivial) ∧ (K_4_free)) ⇒ min_maximal_matching_number ≤ ((2 · diameter) + 7)",
+    "witness": "fan_36",
+    "n": 36,
+    "m": 69,
+    "lhs": 12.0,
+    "rhs": 11.0
+  }
+]

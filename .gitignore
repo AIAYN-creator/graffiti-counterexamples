@@ -9,3 +9,7 @@ lean/.lake/
 *.olean
 *.ilean
 *.trace
+
+# C++ binaries & search run dumps
+*.exe
+runs/

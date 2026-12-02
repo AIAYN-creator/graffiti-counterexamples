@@ -7,6 +7,8 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 ### Machine-Checked in Lean 4 (no `sorry`)
 | Conjecture | Source | Statement | Counterexample | Lean 4 Certificate |
 | --- | --- | --- | --- | --- |
+| **`Brouwer-DQ`** | Alhevaz et al. (2021) / Zhang–Wang–Miao (*J. Comb. Optim.* Nov 2026) | `connected ∧ G ≠ P_n ⇒ ∑_{i=1}^k ρ_i^Q(G) ≤ W(G) + C(k+2,3)` | **$\mathrm{Tadpole}(3,3)$** ($n=6, k=3, W=31$, $\ge 42.48 > 41$) | [`Brouwer_DQ_Tadpole33.lean`](lean/GraffitiLean/Brouwer_DQ_Tadpole33.lean) |
+| **`Brouwer-DL (D≤3)`** | Zhou et al. (2025) / Huang (`arXiv:2606.06945`, Oct 2026) | `connected (D≤3) ⇒ ∑_{i=1}^r ∂_i^L(G) ≤ W(G) + C(r+2,3)` | **$8$-vertex $\triangle + 5$ leaves** ($D=3, r=4, W=56$, $\ge 76.28 > 76$) | [`Brouwer_DL_D3N8.lean`](lean/GraffitiLean/Brouwer_DL_D3N8.lean) |
 | **`f10e68d1`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ K_4_free ∧ regular) ⇒ μ*(G) ≤ 4·radius(G) - 1` | **$K_{8,8}$** ($n=16, m=64$, $\mu^* = 8 > 7$) | [`AGF_K88.lean`](lean/GraffitiLean/AGF_K88.lean) |
 | **`97c6a202`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ K_4_free) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`AGF_K12_12.lean`](lean/GraffitiLean/AGF_K12_12.lean) |
 | **`c9330a46`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ connected ∧ regular) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`AGF_K12_12.lean`](lean/GraffitiLean/AGF_K12_12.lean) |

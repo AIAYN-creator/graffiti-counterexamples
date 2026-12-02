@@ -5,3 +5,5 @@ import GraffitiLean.TXG2023_F4
 import GraffitiLean.AGF_K88
 import GraffitiLean.AGF_K12_12
 import GraffitiLean.AGF_Crown10
+import GraffitiLean.Brouwer_DQ_Tadpole33
+import GraffitiLean.Brouwer_DL_D3N8

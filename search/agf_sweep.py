@@ -55,13 +55,11 @@ def is_cograph(G: nx.Graph) -> bool:
     adj = {u: set(G.neighbors(u)) for u in nodes}
     for a in nodes:
         for b in adj[a]:
-            if b <= a:
-                continue
             for c in adj[b]:
                 if c == a or c in adj[a]:
                     continue
                 for d in adj[c]:
-                    if d != a and d != b and d not in adj[a] and d not in adj[b]:
+                    if d > a and d != b and d not in adj[a] and d not in adj[b]:
                         return False
     return True
 

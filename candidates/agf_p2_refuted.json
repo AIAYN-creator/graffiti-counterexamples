@@ -1,0 +1,12 @@
+[
+  {
+    "id": "1bc05f9a",
+    "in_agf_refuted_or_audit": false,
+    "statement": "((nontrivial) ∧ (bipartite)) ⇒ min_maximal_matching_number ≤ (((3/4) · independent_domination_number) + (11/2))",
+    "witness": "crown_10",
+    "n": 20,
+    "m": 90,
+    "lhs": 9.0,
+    "rhs": 7.0
+  }
+]

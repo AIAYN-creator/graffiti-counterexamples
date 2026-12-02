@@ -1,0 +1,10 @@
+name = "graffiti_lean"
+version = "0.1.0"
+defaultTargets = ["graffiti_lean"]
+
+[[lean_lib]]
+name = "GraffitiLean"
+
+[[lean_exe]]
+name = "graffiti_lean"
+root = "Main"

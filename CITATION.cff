@@ -6,6 +6,7 @@ authors:
     given-names: "Martín"
     alias: "AIAYN-creator"
 version: "0.1.0"
+doi: "10.5281/zenodo.24755027"
 date-released: "2026-12-02"
 license: "MIT"
 repository-code: "https://github.com/AIAYN-creator/graffiti-counterexamples"

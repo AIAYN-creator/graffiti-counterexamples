@@ -1,5 +1,7 @@
 # graffiti-counterexamples
 
+[![DOI](https://zenodo.org/badge/github/1480783435.svg)](https://doi.org/10.5281/zenodo.24755026)
+
 Systematic counterexample hunting for open automated-conjecture inequalities (**TxGraffiti**, **AutoGraphiX**, **AutoGraphForge**, **Graffiti**) — pairing **local CPU search** (heuristics, SAT/SMT, VNS, simulated annealing) with **formal verification in Lean 4**.
 
 ## Results & Counterexamples

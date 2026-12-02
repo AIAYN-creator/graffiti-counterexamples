@@ -17,6 +17,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`c9330a46`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ connected ∧ regular) ⇒ μ*(G) ≤ 2·diameter(G) + 7` | **$K_{12,12}$** ($n=24, m=144$, $\mu^* = 12 > 11$) | [`AGF_K12_12.lean`](lean/GraffitiLean/AGF_K12_12.lean) |
 | **`1bc05f9a`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ bipartite) ⇒ μ*(G) ≤ (3/4)·i(G) + 11/2` | **$\mathrm{Cr}(10)$** ($n=20, m=90$, $i=2, \mu^* = 9 > 7$) | [`AGF_Crown10.lean`](lean/GraffitiLean/AGF_Crown10.lean) |
 | **`f720e34c`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ connected ∧ subcubic) ⇒ θ(G) ≤ 10` | **$P_{26}$** ($n=26, m=25$, $\theta(P_{26}) \ge 13 > 10$) | [`AGF_P26.lean`](lean/GraffitiLean/AGF_P26.lean) |
+| **`3d7c8845`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(nontrivial ∧ claw_free ∧ subcubic) ⇒ θ(G) ≤ (4/3)·R(G) + 1` | **$P_{37}$** ($n=37, R=13, \theta \ge 19 > 18.33$) | [`AGF_P37.lean`](lean/GraffitiLean/AGF_P37.lean) |
 | **`TXG-2023`** | TxGraffiti (`arXiv:2507.17780`; baseline, also refuted in 2026 by Bıyıkoğlu / `arXiv:2606.15761`) | `connected ⇒ μ*(G) ≤ H(G)` | **$F_4$** ($n=9, m=12$, $\mu^* = 4 > 3.6$) | [`TXG2023_F4.lean`](lean/GraffitiLean/TXG2023_F4.lean) |
 
 ## Active Open Research Lines
@@ -38,6 +39,7 @@ graffiti-counterexamples/
 ├── conjectures/     # Tracked open conjectures (statement, status, literature links)
 ├── search/          # CPU search scripts (VNS, simulated annealing, SAT/SMT, NetworkX)
 ├── candidates/      # Near-misses & candidate counterexamples (graph6 / edge lists)
+├── graveyard/       # False positives, caught bugs, and already-resolved 2026 problems
 ├── lean/            # Lean 4 project for formal verification of counterexamples
 ├── CONTRIBUTING.md  # Guide for human mathematicians and AI agents
 └── LICENSE          # MIT License

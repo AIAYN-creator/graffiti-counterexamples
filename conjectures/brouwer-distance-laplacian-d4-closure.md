@@ -37,4 +37,20 @@ Under $(D = 4, \kappa(G) \ge 2)$, every graph has a root vertex $v_0$ of eccentr
   - `(2,2,3,1)`: `28,784` valid (`max_DL = -4.168810`, `max_DQ = -5.894655`)
   - `(2,2,2,2)`: `3,136` valid (`max_DL = -4.168810`, `max_DQ = -5.894655`)
 
-Combined with Sections 2–3 (and $n = 7$ being impossible for $D = 4, \kappa \ge 2$ since $|L_1|+|L_2|+|L_3|+|L_4| \ge 7$ implies $n \ge 8$), only **$n \in [10, 14]$** remains open for $D^L(G)$ (and **$n \in [10, 15]$** for $D^Q(G)$) under $(D = 4, \kappa \ge 2)$.
+Combined with Sections 2–3 (and $n = 7$ being impossible for $D = 4, \kappa \ge 2$ since $|L_1|+|L_2|+|L_3|+|L_4| \ge 7$ implies $n \ge 8$), only **$n \in [10, 14]$** remained open for $D^L(G)$ (and **$n \in [10, 15]$** for $D^Q(G)$) under $(D = 4, \kappa \ge 2)$.
+
+## 5. Cauchy–Schwarz + Analytic $\Delta_4$ + Exhaustive C++ Closure of $n = 10, 11, 12$ ($D^L$ under $\kappa(G) \ge 2$)
+
+Combining the tail bound ($\partial_i^L \ge n$ for $i \le n-1$, requiring $W > n(n-1-r) + \binom{r+2}{3}$ and $2 \le r \le n-3$) with the Cauchy–Schwarz inequality
+$$Q = \operatorname{tr}((D^L)^2) = \sum_v \operatorname{Tr}(v)^2 + 2\sum_{j=1}^4 j^2 m_j > Q_{\text{req}}(n, r, W) := \frac{(n-1)W^2 + 2(n-1-2r)B_r W + (n-1)B_r^2}{r(n-1-r)}$$
+and the classical Brouwer thresholds ($P_4^L(n,r) > 0$, $m_4$ and $m_3 + 2m_4$ lower bounds) yields **zero Cauchy–Schwarz-feasible realizations (`cs_pass = 0`)** for $n = 10, 11, 12$:
+
+- **$n = 10$** (`10` layer profiles, `1.32s`): `12,610,856` valid $2$-connected $D = 4$ realizations checked (`max_W = 112`, $\max(Q - Q_{\text{req}}) = -52.5$, `cs_pass = 0`).
+- **$n = 11$** (only $r \in \{5, 6, 7\}$ open after $P_4^L \le 0$ and Cauchy–Schwarz):
+  - $\Delta(G^{[4]}) \le 1$ ($m_4 \le 5$): ruled out for $r = 5$ ($m_4 \ge 6$) and $r = 7$ ($m_4 \ge 7$); for $r = 6$, $\operatorname{Tr}(v) \le 3n - 8 = 25$ and the max-degree vertex bounds give $\max(Q_{\text{ub}} - Q_{\text{req}}) = -30.4 < 0$.
+  - $\Delta(G^{[4]}) \ge 2$ (`10` layer profiles with $|L_4| \ge 2$, `14.43s`): `98,142,108` valid realizations checked (`max_W = 139`, $\max(Q - Q_{\text{req}}) = -144.67$, `cs_pass = 0`).
+- **$n = 12$** (only $r \in \{5, 6, 7\}$ open):
+  - $\Delta(G^{[4]}) \le 2$ ($m_4 \le 12$): $\operatorname{Tr}(v) \le 3n - 7 = 29$ closes $r = 5$ ($-56.4$) and $r = 7$ ($-172.1$) analytically; for $r = 6$, the sole positive point (`+2.80`) requires $m_1 = 34, m_4 = 12$, impossible since $d_4(v) = 2$ under $\kappa \ge 2$ forces $\deg(v) \le n - 6$ ($m_1 \le 30$).
+  - $\Delta(G^{[4]}) \ge 3$ (`10` layer profiles with $|L_4| \in \{3,4,5\}$ and $m_1 \le 39$, `303.91s`): `1,478,711,504` valid realizations checked (`max_W = 174`, $\max(Q - Q_{\text{req}}) = -263.3$, `cs_pass = 0`).
+
+Thus Brouwer $D^L(G)$ under $(D = 4, \kappa(G) \ge 2)$ is now closed for all $n \notin \{13, 14\}$.

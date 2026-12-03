@@ -1,0 +1,3994 @@
+{
+ "cograph∧cubic": [
+  {
+   "id": "a441e37a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ independence_number = vertex_clique_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "4982074c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ domination_number = restrained_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "ee04b587",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ annihilation_number = edge_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "48db6b46",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ total_zero_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "60179802",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ zero_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a21c8bbd",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ slater ≤ restrained_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "5a264df9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ domination_number = power_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "c742387c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ slater ≤ power_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "dc2b0f95",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ residue ≤ restrained_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "f994c9fe",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ annihilation_number = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "fce81c00",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ vertex_clique_cover_number ≤ annihilation_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "991d2da1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ positive_semidefinite_zero_forcing_number = vertex_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "33f0477c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ edge_cover_number = matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "f01a472d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ edge_cover_number = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "5984819b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ annihilation_number = matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "68bebd1f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ matching_number = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "4fd111b8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ connected_zero_forcing_number ≤ 4",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "53d56463",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ power_domination_number = restrained_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "79be80e3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ independence_number = independent_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "0b4e7621",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ harmonic_index = matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "f332b371",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ well_splitting_number ≤ 3",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "51fccb7f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ three_rainbow_domination_number = vertex_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "19995bd0",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ edge_cover_number = harmonic_index",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "2e905443",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ vertex_clique_cover_number ≤ independent_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "ae79d08d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ independent_domination_number = vertex_clique_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "947dea70",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ total_domination_number = two_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "d808474c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ positive_semidefinite_zero_forcing_number = three_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "0cbbf964",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ harmonic_index = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "7592398f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "5b65cd04",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "2557f070",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · slater) ≤ double_roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a3f30315",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · restrained_domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "df1a0415",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · restrained_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "37926100",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · power_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "6c8a717a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · power_domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "e624539e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · diameter) ≤ triameter",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "327654ba",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · edge_cover_number) = order",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "005b231e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · matching_number) = order",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "fa04a588",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ matching_number ≤ (2 · slater)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "5ecf2bc2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ triameter ≤ (3 · outer_connected_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "057a0c55",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · matching_number) = size",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "4e32728d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · independence_number) ≤ order",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "16cdc1b6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · two_rainbow_domination_number) = order",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "9bab17bf",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · edge_cover_number) = size",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "0c7efd27",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ edge_cover_number ≤ (2 · residue)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "6eac4a0e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ annihilation_number ≤ (second_largest_adjacency_eigenvalue + 3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "74831b07",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ two_rainbow_domination_number ≤ (second_largest_adjacency_eigenvalue + 3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "1769f077",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (smallest_adjacency_eigenvalue + 5) ≤ clique_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "d197da59",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ order ≤ (4 · residue)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "253615d8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · zero_forcing_number) ≤ size",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "1478c350",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ edge_cover_number ≤ (second_largest_adjacency_eigenvalue + 3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "1941811b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ matching_number ≤ (second_largest_adjacency_eigenvalue + 3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "7d8b82a6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ harmonic_index ≤ (second_largest_adjacency_eigenvalue + 3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "db336ec4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · roman_domination_number) = domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "9397b70f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · roman_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "057580bf",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((2/3) · double_roman_domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "dfc3c2c8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/3) · double_roman_domination_number) = domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "203949ad",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · roman_domination_number) = restrained_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "210a2663",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/3) · double_roman_domination_number) = restrained_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "aad9d0e8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · roman_domination_number) = power_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a88bff27",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/3) · double_roman_domination_number) = power_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "be90cbb8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · order) = edge_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "fd3fbce6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · order) = matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "2c51b862",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ matching_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "94df4ecf",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ two_rainbow_domination_number ≤ ((3/2) · sub_total_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "7992ef55",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ matching_number ≤ ((3/2) · sub_total_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "4d650359",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · sub_total_domination_number) ≤ positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a1d72c3d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((2/3) · positive_semidefinite_zero_forcing_number) = two_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "42805820",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ min_maximal_matching_number = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "b40762ae",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/3) · size) = matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "fdb251ea",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · two_forcing_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "2b6637aa",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((2/3) · three_rainbow_domination_number) = total_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "10752f57",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · total_domination_number) = three_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "d9de8e18",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ vertex_clique_cover_number ≤ ((3/2) · restrained_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "8c56e37a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((2/3) · positive_semidefinite_zero_forcing_number) = total_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "d9b31ccb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · total_domination_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "d129fab5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · order) = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "c307e1c0",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ diameter ≤ ((1/3) · double_roman_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "90738ee8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/3) · size) = edge_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "fd907baf",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · two_forcing_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "18044541",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((2/3) · vertex_cover_number) = two_forcing_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "fcf85a80",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ annihilation_number ≤ ((3/2) · sub_total_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "15c1ed86",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/2) · total_domination_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "f4272813",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((2/3) · vertex_cover_number) = total_domination_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "559d31d5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ diameter ≤ ((2/3) · well_splitting_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "7c621dc7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ order ≤ ((2 · second_largest_adjacency_eigenvalue) + 6)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "1e407ad5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ harmonic_index = min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "ae0c1388",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ annihilation_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "309d7ccc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ edge_cover_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "da694210",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ average_shortest_path_length ≤ ((7/10) · sub_total_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "63881ca8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((7/10) · diameter) ≤ average_shortest_path_length",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a8c5848f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ average_shortest_path_length ≤ ((7/15) · well_splitting_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a90845b0",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ average_shortest_path_length ≤ ((7/10) · chromatic_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "4b9f3082",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ ((3 · sub_total_domination_number) + -3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "00b5918e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (((1/4) · zero_adjacency_eigenvalues_count) + 2) ≤ burning_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "414d24a9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ three_rainbow_domination_number ≤ ((3 · sub_total_domination_number) + -3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "d5e21816",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ vertex_cover_number ≤ ((3 · sub_total_domination_number) + -3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "2541ee78",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3 · burning_number) + -6) ≤ matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "a60a70ff",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ min_maximal_matching_number ≤ (2 · slater)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "f6e49af1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (3 · min_maximal_matching_number) = size",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "98095559",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3 · burning_number) + -6) ≤ edge_cover_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "6e24cb27",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3 · burning_number) + -6) ≤ annihilation_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "502bcc1f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3/4) · clique_number) ≤ minimum_degree",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "81d7c108",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ min_maximal_matching_number ≤ (second_largest_adjacency_eigenvalue + 3)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "6ba211c1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ size ≤ (((3/2) · outer_connected_domination_number) + 6)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "0a91f1ab",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (2 · min_maximal_matching_number) = order",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "296501b1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3 · burning_number) + -6) ≤ harmonic_index",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "e68fc5dc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ min_maximal_matching_number ≤ ((3/2) · sub_total_domination_number)",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "b8aa330d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/3) · size) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "410e165f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ (min_maximal_matching_number + -3) ≤ second_largest_adjacency_eigenvalue",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "9ee4099e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((1/2) · order) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  },
+  {
+   "id": "4d85d149",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (cubic)) ⇒ ((3 · burning_number) + -6) ≤ min_maximal_matching_number",
+   "verdict": "true",
+   "info": null
+  }
+ ],
+ "eulerian∧subcubic": [
+  {
+   "id": "c4394e31",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7a36d68f",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ domination_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2d7fbe94",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ independent_domination_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ef9b1de7",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4c9ba85d",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "aa4dae82",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ total_zero_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "aaea7b33",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ burning_number ≤ sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.5
+  },
+  {
+   "id": "f13ae1fb",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 1 = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4bbadb9b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6423752a",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ power_domination_number = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c2ed6c86",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3b52bede",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f11aa5f1",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ domination_number = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2c9ed491",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ annihilation_number = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "196d26f9",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ independent_domination_number = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e39e961d",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 1 = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "615edf64",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ edge_cover_number = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "55a115ca",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ independence_number = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1a49e307",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5aea2675",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "97e9e01e",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "af8c961e",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number ≤ clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b044dc15",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ zero_forcing_number ≤ clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4e4947d1",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ well_splitting_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7ac08a0c",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ diameter = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9f0ec263",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ total_zero_forcing_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "56081fa0",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ diameter = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "49cb47f7",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ total_domination_number = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "16259448",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ total_zero_forcing_number ≤ clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fa35021e",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6f91a418",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ diameter = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "98a61dec",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ well_splitting_number ≤ clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "cc8ef1a0",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ triameter ≤ double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dee9d17a",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ vertex_cover_number ≤ total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "50855e9b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ sub_total_domination_number = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "eb7b0d3e",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ order ≤ three_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d2838b79",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ average_degree = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c0655bbc",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ three_rainbow_domination_number = triameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a6495927",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ order = triameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0043a353",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9ec9b741",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ average_degree = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "49326fb2",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ matching_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "83b1f8ce",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ average_degree = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9f646a3b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ annihilation_number = diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9c3e4f19",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ independence_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0f901b03",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ average_degree = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "442aa705",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ average_degree = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0e3bd0c8",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ order = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "17babf0f",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = average_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dd3e20c0",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ spectral_radius = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a731afdf",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ largest_laplacian_eigenvalue ≤ 4",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -8.010713080529462e-11
+  },
+  {
+   "id": "daf75080",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d9e89acf",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "76f2fcf7",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ edge_cover_number = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6be4e5a8",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ spectral_radius = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "58a319bb",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ positive_semidefinite_zero_forcing_number = spectral_radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ac5eb3fb",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = spectral_radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bfb6a66d",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = spectral_radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6f01c260",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ spectral_radius = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "63596cd2",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ size = triameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "68cd2bec",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ annihilation_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "30fd2606",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ minimum_degree = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "518570f5",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3cc71bf3",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0bbb9e72",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8f69b2f1",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "041d0293",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "79899764",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5dc7a68b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fea58e82",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ minimum_degree = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6c5943b2",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0d87bf2d",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ maximum_degree = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ad5a5326",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "acc99d48",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · harmonic_index) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a8c455b2",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fd8b10de",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ maximum_degree = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3451c58c",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d86e6330",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ double_roman_domination_number ≤ (2 · sub_total_domination_number)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fc2c8ded",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ minimum_degree ≤ clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2238543c",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3f2b1fa1",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ size ≤ (2 · vertex_cover_number)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8f0ac676",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ minimum_degree = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e211b00a",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ connected_zero_forcing_number = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9e881921",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ 2 = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3ab9f7b2",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ maximum_degree = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "32067c12",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · matching_number) ≤ size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "935f734c",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ minimum_degree = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "604238d8",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = average_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "38330b29",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = average_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "23d2a458",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · harmonic_index) = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a862288f",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ triameter ≤ (outer_connected_domination_number + 2)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "66cc2180",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (outer_connected_domination_number + 2) ≤ triameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2e0d69eb",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = spectral_radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e2b5aea6",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = spectral_radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "30f90eaa",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · harmonic_index) = triameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ba1b71ab",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · roman_domination_number) ≤ slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0de76a55",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · roman_domination_number) ≤ domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ccb9d434",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (total_domination_number + -1) ≤ radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c29238db",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ independent_domination_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fc65e25b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ min_maximal_matching_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "98da396f",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (two_rainbow_domination_number + -1) ≤ independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "69b47841",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ domination_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6ba12d39",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · well_splitting_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4341767d",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · total_zero_forcing_number) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f546cfe2",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ min_maximal_matching_number = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c9c317cd",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · zero_forcing_number) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "55249286",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · positive_semidefinite_zero_forcing_number) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d0112a93",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · positive_semidefinite_zero_forcing_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3fdeca4b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · well_splitting_number) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5528c191",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ two_forcing_number ≤ ((1/2) · clique_number)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "13bdfd87",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · connected_zero_forcing_number) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dfa8db91",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · total_zero_forcing_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7286d7cc",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · zero_forcing_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0b090f41",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · roman_domination_number) ≤ residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0b2edd20",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "505554ae",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ power_domination_number ≤ ((1/2) · clique_number)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "09896323",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · double_roman_domination_number) ≤ sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a2f73dea",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ power_domination_number ≤ ((1/2) · chromatic_number)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0ebdf4e4",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · two_forcing_number) = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7deb4813",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · connected_zero_forcing_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bd63783d",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (total_domination_number + -1) ≤ diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2c213548",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (two_rainbow_domination_number + -1) ≤ annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "25deabe7",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (total_domination_number + -1) ≤ matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "faac405a",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((2/3) · chromatic_number) ≤ positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d45bee69",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((2/3) · triameter) ≤ roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e7c14403",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (2 · power_domination_number) = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fc698ccf",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · double_roman_domination_number) ≤ edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8da8cbe3",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · average_degree) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "95defc6a",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · average_degree) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8c4e7f37",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · size) = harmonic_index",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9326b943",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ outer_connected_domination_number ≤ (triameter + -2)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dcd0cdda",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · largest_laplacian_eigenvalue) ≤ connected_zero_forcing_number",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -4.005356540264731e-11
+  },
+  {
+   "id": "47c4822a",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · spectral_radius) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3aa3c8ed",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · largest_laplacian_eigenvalue) ≤ zero_forcing_number",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -4.005356540264731e-11
+  },
+  {
+   "id": "708b9ece",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · largest_laplacian_eigenvalue) ≤ total_zero_forcing_number",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -4.005356540264731e-11
+  },
+  {
+   "id": "378c5352",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · sub_total_domination_number) ≤ average_shortest_path_length",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -5.048421021759932e-09
+  },
+  {
+   "id": "a919c37b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · triameter) = harmonic_index",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fdbf488b",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/4) · largest_laplacian_eigenvalue) ≤ two_forcing_number",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -2.0026782701323655e-11
+  },
+  {
+   "id": "25cc2ef1",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/4) · largest_laplacian_eigenvalue) ≤ power_domination_number",
+   "verdict": "true_up_to_nmax_but_decreasing",
+   "info": -2.0026782701323655e-11
+  },
+  {
+   "id": "a61e5a84",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · spectral_radius) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0a23f290",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · minimum_degree) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "59efe003",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · maximum_degree) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c9fc80a0",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · maximum_degree) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ee0bc0d4",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ burning_number ≤ (((1/3) · slater) + 3)",
+   "verdict": "true",
+   "info": 0.1111111111111111
+  },
+  {
+   "id": "e7455f2f",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ burning_number ≤ (((1/6) · roman_domination_number) + 3)",
+   "verdict": "true",
+   "info": 0.1111111111111111
+  },
+  {
+   "id": "f959cab3",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ ((1/2) · roman_domination_number) ≤ min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "45c400af",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ (((1/3) · restrained_domination_number) + (4/3)) ≤ burning_number",
+   "verdict": "refuted",
+   "info": 59
+  },
+  {
+   "id": "7da9e61c",
+   "statement": "(((nontrivial) ∧ (eulerian)) ∧ (subcubic)) ⇒ burning_number ≤ (((1/5) · outer_connected_domination_number) + (12/5))",
+   "verdict": "true",
+   "info": 0.19999999999999915
+  }
+ ],
+ "claw_free∧tree": [
+  {
+   "id": "eef8b26b",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ domination_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "44bbce7a",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ independent_domination_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c592737c",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ connected_zero_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "82345a0e",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ annihilation_number = edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c9c56f5c",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ positive_semidefinite_zero_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3de3a77c",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ burning_number ≤ sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.5
+  },
+  {
+   "id": "de5d1165",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ 1 = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "561861eb",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ connected_zero_forcing_number = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "18e2f186",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ power_domination_number = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3f1774f8",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ burning_number ≤ restrained_domination_number",
+   "verdict": "true",
+   "info": 0.3333333333333333
+  },
+  {
+   "id": "2a8a19ec",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ annihilation_number = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1f8c22cb",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ vertex_clique_cover_number ≤ annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "21d9b775",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ connected_zero_forcing_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6ffb871c",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ well_splitting_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3ce96faf",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ chromatic_number = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "91b27b0d",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ clique_number = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3de61695",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ independence_number ≤ sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3e73e5a3",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ power_domination_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f2044bbd",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ positive_semidefinite_zero_forcing_number = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a93ac756",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ order = three_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "94d0dfd0",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ matching_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f4327191",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ annihilation_number ≤ total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ce2f2d37",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ power_domination_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a8cf3a20",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ radius = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "78df9757",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ two_forcing_number = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "563bef41",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ annihilation_number ≤ sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b3dad86f",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ 2 = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "586048ee",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ 1 = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "88c55f04",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ connected_zero_forcing_number = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2f216a40",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ connected_zero_forcing_number = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6d28f0f0",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ 1 = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "02dbf455",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · two_forcing_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f6e46e38",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (radius + 1) = two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c3f8c6db",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ restrained_domination_number ≤ (residue + 1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b48f5fe7",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · power_domination_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e3501a3d",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ maximum_degree ≤ total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "124b07f3",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · power_domination_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "defd8994",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · power_domination_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b760f6bf",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (diameter + 1) = three_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2e9a7564",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · well_splitting_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3f200be7",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ minimum_degree = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f2bc08dd",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ connected_zero_forcing_number = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3ac818ce",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · positive_semidefinite_zero_forcing_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c835cfdb",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · zero_forcing_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "611c9677",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · zero_forcing_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d9d77a95",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · connected_zero_forcing_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f877f0fe",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · zero_forcing_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9ae14d0d",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · connected_zero_forcing_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "079bc2d5",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (diameter + 1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2d94a6c7",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · connected_zero_forcing_number) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a2d76b57",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) ≤ domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b3035be1",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) ≤ slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1918c6f1",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) ≤ independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9ea52616",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (total_domination_number + -1) ≤ radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "253e1d53",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "04893f68",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (two_rainbow_domination_number + -1) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "88e1c0da",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (two_rainbow_domination_number + -1) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "30a8dd91",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c97d99c1",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (restrained_domination_number + -1) ≤ residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c803890e",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · minimum_degree) = total_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bea50fdd",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (three_rainbow_domination_number + -1) = diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f99b48b8",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · clique_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b74f5315",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5198a25a",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) ≤ maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ab6eeceb",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (total_domination_number + -1) ≤ matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2992f77f",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b86eea8b",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (total_domination_number + -1) ≤ vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ed9e6c1d",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c887aea7",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ second_largest_adjacency_eigenvalue ≤ ((1/2) · matching_number)",
+   "verdict": "true",
+   "info": 0.24999999935972417
+  },
+  {
+   "id": "c5bb3363",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "440b43d2",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (order + -1) = diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6ea1726f",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c44afe03",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · clique_number) = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "562dd4d8",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "29abdbc2",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · clique_number) = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "18adec4c",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8e26abac",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ second_largest_adjacency_eigenvalue ≤ ((1/8) · triameter)",
+   "verdict": "true",
+   "info": 0.24999999935972417
+  },
+  {
+   "id": "34372c23",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ burning_number ≤ (((1/2) · slater) + 2)",
+   "verdict": "true",
+   "info": 0.16666666666666666
+  },
+  {
+   "id": "1bc6b740",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (2 · min_maximal_matching_number) ≤ roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "14c05aa2",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · total_zero_forcing_number) = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "cb7efd70",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · maximum_degree) ≤ well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2bb1f4bc",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (((1/2) · triameter) + 1) ≤ three_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6708f661",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (min_maximal_matching_number + 1) ≤ restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7819666e",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · maximum_degree) ≤ two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8492fddc",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ zero_adjacency_eigenvalues_count ≤ (maximum_degree + -1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "35f4afaf",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · maximum_degree) ≤ power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e1ac173e",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · maximum_degree) ≤ zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "eb2b03f5",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · maximum_degree) ≤ connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7dacf618",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((3 · average_shortest_path_length) + -2) = diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "74f5f3f5",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((4 · independence_number) + -4) ≤ triameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0a11e067",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((2 · edge_cover_number) + -2) ≤ size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "947f3b18",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((3 · average_shortest_path_length) + -3) ≤ outer_connected_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0c90eefe",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((3 · average_shortest_path_length) + -1) = three_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bccadd73",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((3 · average_shortest_path_length) + -1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "64631ae7",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ min_maximal_matching_number ≤ ((1/2) · roman_domination_number)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6b9b3e76",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ min_maximal_matching_number ≤ (restrained_domination_number + -1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d5276e33",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ ((1/2) · maximum_degree) ≤ minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a052ec4f",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (((1/3) · diameter) + (2/3)) = average_shortest_path_length",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6a84a7e4",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (((1/3) · three_rainbow_domination_number) + (1/3)) = average_shortest_path_length",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "04fb2294",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (((1/3) · order) + (1/3)) = average_shortest_path_length",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "09b45d55",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ (((1/3) · maximum_degree) + (2/3)) ≤ average_degree",
+   "verdict": "true",
+   "info": 8.07585081380252e-08
+  },
+  {
+   "id": "1809ed70",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ ((3 · min_maximal_matching_number) + -1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b2dcf079",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ (((11/8) · roman_domination_number) + (-3/4))",
+   "verdict": "refuted",
+   "info": 18
+  },
+  {
+   "id": "4df337b2",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ (((11/12) · double_roman_domination_number) + (-3/4))",
+   "verdict": "refuted",
+   "info": 18
+  }
+ ],
+ "cograph∧tree": [
+  {
+   "id": "5e72ced2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e7096118",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ annihilation_number = edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e3fd9703",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ burning_number = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4f6f62ab",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8bc0422f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "32cd7e50",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ burning_number = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b729e642",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independence_number = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ff8107e2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ domination_number = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e49c5a45",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ power_domination_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1cad9201",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "311b1ac4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ annihilation_number = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "16830be6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f59e23d2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 2 = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5410357c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ annihilation_number ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d8114f69",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independence_number ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e238c1f5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ diameter ≤ roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d4f8bb43",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ power_domination_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c9303c86",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ positive_semidefinite_zero_forcing_number = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "717c1b77",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ burning_number = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c3b279e2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ edge_cover_number ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b99b642b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ burning_number = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b1844eb5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ matching_number = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f377d2cc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bc682430",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ roman_domination_number = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "949ff01c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ slater = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "755c69e2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ roman_domination_number = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0a7026e9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ radius = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b2d290b1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fc658566",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f2ae4b8f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ domination_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "45015929",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ burning_number = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1751584d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ residue ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "da743026",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b2ac2654",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ab5c10e9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 3 = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6da1a4b4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ matching_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e4ff66e1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 2 = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b56c4a10",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "215b9deb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e03240a2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bcb1f2f4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ clique_number = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "02901aec",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ chromatic_number = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f86063b2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ clique_number = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6405eb35",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ chromatic_number = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8c431e63",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ domination_number = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bbfc3ce3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ chromatic_number = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "58839024",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ clique_number = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1ac11681",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ annihilation_number = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "556b771a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ power_domination_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9561a35a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ matching_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5702c370",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ edge_cover_number = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0fd21f53",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ domination_number = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "98a8437f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ vertex_cover_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "56cfadea",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3ffc94f6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ positive_semidefinite_zero_forcing_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "af4ab363",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ positive_semidefinite_zero_forcing_number = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9fecaa2f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ slater = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ab6e1471",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ matching_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "469f8908",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ radius = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "11715328",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ order = restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "51dc82cd",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ average_degree = harmonic_index",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b9bc4932",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ annihilation_number = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e883b21e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independence_number = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "07397072",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ residue = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d79b2f4e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dddc9a2f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "259069ef",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "05c181d1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ edge_cover_number = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "90776999",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ average_degree = average_shortest_path_length",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "eb7b636f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ average_shortest_path_length = harmonic_index",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "37dbe4e2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · slater) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4779092c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e1d9a908",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "37f30dd2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · slater) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "65db245b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · power_domination_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "edbd2c7b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · independent_domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "aa6ce80d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · power_domination_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "732f3987",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · independent_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a2cfa5f3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · radius) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "77cd9631",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · radius) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "155cd50c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · power_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e8127830",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · power_domination_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "700b7af0",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · power_domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "67584b0d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · slater) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2467ce77",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 2) = restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a3aeb990",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · domination_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e5a6ccfb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · independent_domination_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e68d2a80",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1248549f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · radius) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "86a94892",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ annihilation_number = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4c5cea67",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · slater) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e4c3bce2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · slater) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "15ab963f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · radius) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b4714dcd",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · domination_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8699d297",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · independent_domination_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9c8ddcd5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · slater) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1b8c8d74",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · radius) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2b7f9f80",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · domination_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "de6473a0",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · independent_domination_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "589df726",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · radius) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2a014457",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independence_number = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5fb7cf51",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (residue + 1) = restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "53cf93c6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ edge_cover_number = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "69b6bf77",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · slater) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a4a3d46a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ maximum_degree = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "93be5f55",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · domination_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "899ca90b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "72af8272",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · radius) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "00e9bb4c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · power_domination_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "993e964f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · independent_domination_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0f4b7da3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · power_domination_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "36f8791f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · well_splitting_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3df1b079",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · domination_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c3e2d7ed",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · well_splitting_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e2e63d0d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · independent_domination_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bbe7360e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ maximum_degree ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3506d91d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ matching_number = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e20100a7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e661c780",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ maximum_degree ≤ outer_connected_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "58f80fa7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · well_splitting_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8b90f4d7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (second_largest_adjacency_eigenvalue + 2) = diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f68fbe6e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · well_splitting_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9ac8d097",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ outer_connected_domination_number ≤ maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "47cc728f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 2) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7e61bd2b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ triameter ≤ (2 · outer_connected_domination_number)",
+   "verdict": "true",
+   "info": 2.0
+  },
+  {
+   "id": "d1bea31e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ minimum_degree = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b6010f8d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) = annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c207f8d5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ order ≤ (two_rainbow_domination_number + 1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "62920be2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · matching_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bfcb0cdf",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · positive_semidefinite_zero_forcing_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9a61e575",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · well_splitting_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "592854da",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · vertex_cover_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1d19ac1b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 2) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9fbcb08f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · matching_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "209f8f7a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (independence_number + 1) = restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c059e175",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (independence_number + 1) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1ee45a80",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (residue + 1) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "706b63a4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (annihilation_number + 1) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7200a421",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · positive_semidefinite_zero_forcing_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "802bc39e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · matching_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "efc9bea1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · vertex_cover_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "961aa169",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) = edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "74f0bcc8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (annihilation_number + 1) = restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a5b84e2d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (edge_cover_number + 1) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c54a2918",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ restrained_domination_number ≤ (two_rainbow_domination_number + 1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "864ee174",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ maximum_degree = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "826564ce",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · matching_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "cea5add9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (edge_cover_number + 1) = restrained_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b66c81fe",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · matching_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8b1e4698",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · vertex_cover_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9d01e7ae",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (annihilation_number + 1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dcf4cb27",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (independence_number + 1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dc5ea2c2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (residue + 1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8b6a2c5d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "416b74f8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · vertex_cover_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e08b30e2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · vertex_cover_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "95c7556c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (size + 1) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e1f47605",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · vertex_cover_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3d5a246d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ order ≤ (vertex_clique_cover_number + 1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5cf71ecc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · matching_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "92de9caf",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · vertex_cover_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "429ba799",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (edge_cover_number + 1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "41fe00ec",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "86425a11",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d48b13e8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · roman_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e40f48f5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((2/3) · double_roman_domination_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "81423222",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "29f6d087",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e6473d5c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "18286bab",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fe422fa6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8d03bf35",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e3c7d546",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "21ca4716",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1dcbd7c6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ independent_domination_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9e7b8bc7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ min_maximal_matching_number = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "aaa1882a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ domination_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a2d76f53",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fbd19fcc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5363def2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ min_maximal_matching_number = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1da02f16",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4e75275f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e83671e6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (maximum_degree + 1) = largest_laplacian_eigenvalue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1bb27418",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (restrained_domination_number + -2) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "61dbe50e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_forcing_number + -1) ≤ two_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0eebf32e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · triameter) ≤ burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "97d590c9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "64c42fff",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ min_maximal_matching_number = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5ca81acc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ min_maximal_matching_number = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "58cd2e66",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · total_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0d478dd1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "284aeec3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1ef47567",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ matching_number = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "22061359",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((2/3) · double_roman_domination_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "4817d561",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6e609aac",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f4b5a54b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2ff2c8b6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · diameter) ≤ double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a70c6499",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/6) · triameter) ≤ power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "aa962467",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8af7ae62",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7bd67b6a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0f154d3f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8f203f8a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · sub_total_domination_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ad4c2597",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((2/3) · double_roman_domination_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3b4e039e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((2/3) · double_roman_domination_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0cc25313",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bff907c8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a6abefbe",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c65045eb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · burning_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "846f709e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (maximum_degree + 1) = order",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "89bbf8cb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ccdecdb1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (restrained_domination_number + -1) = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fce5c4f5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6f09c2c5",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ zero_forcing_number ≤ (total_zero_forcing_number + -1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "98a82135",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (residue + -1) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0c87e87d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "05d30294",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8246748d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9214f8fd",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ min_maximal_matching_number = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d99cc749",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = slater",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "6099cb87",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "07bda59a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (triameter + -3) ≤ connected_zero_forcing_number",
+   "verdict": "true",
+   "info": 1.0
+  },
+  {
+   "id": "a441b1c1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bbd8836b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = power_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "714491c4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = radius",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "890a24ac",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a486aa35",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1658c27a",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "61dbeab4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "1bda9670",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (zero_adjacency_eigenvalues_count + 1) = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ec029b6f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · triameter) ≤ clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "901da7bc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((2/3) · double_roman_domination_number) = chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "cc07e73f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (independence_number + -1) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2067986f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = independent_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d4c1dc4f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ zero_adjacency_eigenvalues_count ≤ (vertex_clique_cover_number + -1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "c0e53fa4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · triameter) ≤ chromatic_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5035e191",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ zero_adjacency_eigenvalues_count ≤ (two_rainbow_domination_number + -1)",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "daaab7ef",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "27c859a8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ 1 = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "145eebb8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "601a99c7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((2/3) · double_roman_domination_number) = clique_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "67f8701f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · chromatic_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b48b7448",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = well_splitting_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e9ae8037",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -2) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "67cd4efa",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (annihilation_number + -1) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d47508b9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2f31f6cd",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((3/2) · clique_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "727b69bb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (restrained_domination_number + -1) = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "08457623",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (order + -2) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "98508a9f",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "f6be76d6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "096d535d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -1) = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ebf3a317",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -1) = annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7f26fff8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -1) = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3b079083",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b6eec9bc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "aca16133",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e0cc68b1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (edge_cover_number + -1) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "489b1187",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "2ce50dae",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (restrained_domination_number + -1) = annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "51aa513d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -1) = edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "5e1cb31d",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (restrained_domination_number + -1) = edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "64741af2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "b86d3aa6",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8415e9b9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "470e4b4c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (order + -1) = residue",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "7c42cecc",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (order + -1) = annihilation_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "d1b42cbb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (order + -1) = independence_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ecfe55e8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -1) = size",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9a249876",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · clique_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "bb67f723",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · chromatic_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a52447f3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (size + -1) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "db0b91ec",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "48c7146c",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "979d7168",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "37b31d61",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "8669eca2",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (order + -1) = edge_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ebef0080",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/6) · triameter) ≤ vertex_cover_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "866fa17b",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (largest_laplacian_eigenvalue + -1) = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "9205b3f9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (((1/6) · triameter) + 1) ≤ diameter",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "afb6f84e",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · min_maximal_matching_number) = roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "dff98235",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ min_maximal_matching_number = minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ce31e4ab",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (3 · min_maximal_matching_number) = double_roman_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "0d3e4b44",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (order + -1) = maximum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "a22bd579",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · min_maximal_matching_number) = total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "3d9a1965",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (maximum_degree + -1) = zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "716d9966",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ minimum_degree",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "ea556e67",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · min_maximal_matching_number) = sub_total_domination_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "33685bb3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (2 · min_maximal_matching_number) = burning_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "81daa8d4",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (((1/12) · triameter) + 1) ≤ average_shortest_path_length",
+   "verdict": "true",
+   "info": 8.07585081380252e-08
+  },
+  {
+   "id": "3df8dab8",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (((1/12) · triameter) + 1) ≤ average_degree",
+   "verdict": "true",
+   "info": 8.07585081380252e-08
+  },
+  {
+   "id": "6ceca4f1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ (((1/12) · triameter) + 1) ≤ harmonic_index",
+   "verdict": "true",
+   "info": 8.07585081380252e-08
+  },
+  {
+   "id": "6da50cf1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · roman_domination_number) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "fd9469a1",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/3) · double_roman_domination_number) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "222f4dc7",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · total_domination_number) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e4fe3acb",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · diameter) ≤ min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "58cef3d3",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · sub_total_domination_number) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "64f251f9",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ ((1/2) · burning_number) = min_maximal_matching_number",
+   "verdict": "true",
+   "info": 0.0
+  },
+  {
+   "id": "e1edb4ba",
+   "statement": "(((nontrivial) ∧ (cograph)) ∧ (tree)) ⇒ vertex_clique_cover_number ≤ (((11/12) · connected_zero_forcing_number) + (13/12))",
+   "verdict": "refuted",
+   "info": 15
+  }
+ ]
+}

@@ -3,6 +3,7 @@ import LeanSpectral.Spectral.Brouwer_DL_Barbell33
 import LeanSpectral.Spectral.Brouwer_DL_D3N8
 import LeanSpectral.Spectral.Brouwer_DQ_D4N7
 import LeanSpectral.Spectral.Brouwer_DL_D4N7
+import LeanSpectral.Spectral.Brouwer_DL_D5N8
 
 #print axioms LeanSpectral.Brouwer_DQ_Tadpole33.brouwer_dq_refuted
 #print axioms LeanSpectral.Brouwer_DL_Barbell33.brouwer_dl_refuted
@@ -10,3 +11,5 @@ import LeanSpectral.Spectral.Brouwer_DL_D4N7
 #print axioms LeanSpectral.Brouwer_DQ_D4N7.brouwer_dq_refuted
 #print axioms LeanSpectral.Brouwer_DL_D4N7.brouwer_dl_refuted
 #print axioms LeanSpectral.Brouwer_DL_D4N7.brouwer_dq_refuted
+#print axioms LeanSpectral.Brouwer_DL_D5N8.brouwer_dl_refuted
+#print axioms LeanSpectral.Brouwer_DL_D5N8.brouwer_dq_refuted

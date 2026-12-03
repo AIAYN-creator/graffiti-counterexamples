@@ -1,0 +1,24 @@
+name: Lean Spectral CI (Ky Fan + Mathlib)
+
+on:
+  push:
+    paths:
+      - 'lean_spectral/**'
+      - '.github/workflows/lean_spectral_ci.yml'
+  pull_request:
+    paths:
+      - 'lean_spectral/**'
+      - '.github/workflows/lean_spectral_ci.yml'
+  release:
+    types: [published]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean_spectral

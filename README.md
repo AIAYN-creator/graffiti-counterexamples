@@ -43,6 +43,10 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`e1edb4ba` / `3ec844a4`** | `cograph ∧ tree ⇒ θ ≤ (11/12)Z_c + 13/12` & `cograph ⇒ θ ≤ (7/9)Z_c + 26/9` | **Star $K_{1,14}$** ($n=15, Z_c \le 14, \theta \ge 14$) | [`AGF_Star14.lean`](lean/GraffitiLean/AGF_Star14.lean) |
 | **`c6657d7f`** | `(K_4_free ∧ claw_free) ⇒ diam ≤ (43/15)·s + 4/15` | **$P_{30}$** ($n=30, s \le 10, \mathrm{diam} \ge 29 > 434/15$) | [`AGF_P30.lean`](lean/GraffitiLean/AGF_P30.lean) |
 | **`ef014669` / `4f669df0` / `20bf7ad6` / `3852e887` / `7c300bcc`** | `Z ≤ (5/4)F_2+15/4`, `Z ≤ (3/2)δ+7/2`, `Z ≤ (4/3)F_2+14/3`, `Z ≤ (2/3)nullity+6`, `Z ≤ F_2+6` | **Combs $C_{12}, C_{14}, C_{16}$** ($F_2=1, \delta=1, \mathrm{null}=0, Z \ge k/2$) | [`AGF_Combs.lean`](lean/GraffitiLean/AGF_Combs.lean) |
+| **`2da0fe6a`** | `nontrivial ⇒ γ_dR ≤ (21/8)·triameter + 3` | **Rook Graph $K_{10} \square K_{10}$** ($n=100, \mathrm{tri}=6, \gamma_{dR}=20 > 18.75$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
+| **`227806e7`** | `nontrivial ⇒ γ_dR ≤ (13/4)·residue + 5/2` | **Rook Graph $K_{13} \square K_{13}$** ($n=169, \mathrm{res}=7, \gamma_{dR}=26 > 25.25$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
+| **`b2dcf079` / `4df337b2`** | `(claw_free ∧ tree) ⇒ γ_oc ≤ (11/8)γ_R - 3/4` & `γ_oc ≤ (11/12)γ_dR - 3/4` | **$P_{18}$** ($\gamma_{oc}=16 > 15.75$, $\gamma_R \le 12, \gamma_{dR} \le 18$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
+| **`45c400af`** | `(eulerian ∧ subcubic) ⇒ (1/3)γ_r + 4/3 ≤ burning` | **$C_{59}$** ($\gamma_r=21, \mathrm{burn} \le 8 < 25/3$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
 
 #### 3. TxGraffiti (`arXiv:2507.17780`)
 
@@ -53,8 +57,10 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 ### Analytic & SAT Closures
 
 - **Brouwer $D^Q$ ($D = 3$) & $D^L$ ($D = 3, \delta \ge 2$):** Unconditionally closed for all $n$ via exhaustive `graph8c`/`graph9c` sweeps, `n = 10` SAT proof (`e(G^[3]) >= 21` UNSAT), and 2026 classical Brouwer theorems (`arXiv:2606.12197`, `arXiv:2609.31355`) ([`brouwer-distance-laplacian-d3-closure.md`](conjectures/brouwer-distance-laplacian-d3-closure.md)).
-- **Brouwer $D^L$ ($D = 4, \kappa \ge 2$):** Threshold lowered from $n \ge 56$ to **$n \ge 15$** via layer decomposition + 20-partition exact SAT (`20/20` UNSAT) ([`brouwer-distance-laplacian-d4-closure.md`](conjectures/brouwer-distance-laplacian-d4-closure.md)).
+- **Brouwer $D^L$ ($D = 4, \kappa \ge 2$):** Closed for all **$n \le 12$** and **$n \ge 15$** via exhaustive BFS-profile enumeration ($n \le 12$, >1.59B realizations), Cauchy–Schwarz + $\Delta_4$ reductions, 20-partition exact SAT ($n = 15$), and 2026 classical Brouwer ($n \ge 16$); only **$n \in \{13, 14\}$** remains open ([`brouwer-distance-laplacian-d4-closure.md`](conjectures/brouwer-distance-laplacian-d4-closure.md)).
 - **Ramane–Kitturmath (2023) & Regular Ghanbari Sombor Conjecture (2022):** Unconditionally proved for all regular graphs via Galois theory ([`ramane-kitturmath-sombor-regular-closure.md`](conjectures/ramane-kitturmath-sombor-regular-closure.md)).
+- **Regular `burning ≤ slater + 1`:** Formally proved in Lean 4 for all finite $r$-regular graphs via maximal 2-packings ([`BurningSlater.lean`](lean_spectral/LeanSpectral/BurningSlater.lean)).
+- **Degenerate AutoGraphForge Conjectures (`664` conjectures):** Exact closed-form evaluation (`Fraction` arithmetic up to $n = 20{,}000$) over `cograph ∧ tree`, `claw_free ∧ tree`, `eulerian ∧ subcubic`, and `cograph ∧ cubic` ([`search/agf_degen/`](search/agf_degen/)): `660` hold throughout, `4` refuted (`e1edb4ba`, `b2dcf079`, `4df337b2`, `45c400af`).
 
 ## Active Open Research Lines
 

@@ -5,6 +5,7 @@ import LeanSpectral.Spectral.Brouwer_DQ_D4N7
 import LeanSpectral.Spectral.Brouwer_DL_D4N7
 import LeanSpectral.Spectral.Brouwer_DL_D5N8
 import LeanSpectral.BurningSlater
+import LeanSpectral.GraphCalcDom
 
 #print axioms LeanSpectral.Brouwer_DQ_Tadpole33.brouwer_dq_refuted
 #print axioms LeanSpectral.Brouwer_DL_Barbell33.brouwer_dl_refuted
@@ -15,3 +16,9 @@ import LeanSpectral.BurningSlater
 #print axioms LeanSpectral.Brouwer_DL_D5N8.brouwer_dl_refuted
 #print axioms LeanSpectral.Brouwer_DL_D5N8.brouwer_dq_refuted
 #print axioms LeanSpectral.BurningSlater.burningNumber_le_slater_add_one
+#print axioms LeanSpectral.GraphCalcDom.refute_2da0fe6a
+#print axioms LeanSpectral.GraphCalcDom.refute_227806e7
+#print axioms LeanSpectral.GraphCalcDom.refute_b2dcf079
+#print axioms LeanSpectral.GraphCalcDom.refute_4df337b2
+#print axioms LeanSpectral.GraphCalcDom.refute_45c400af
+#print axioms LeanSpectral.GraphCalcDom.doubleRomanNumber_rook

@@ -78,6 +78,10 @@ Swept 386 unique `status == "proposed"` conjectures from `AutoGraphForge/results
     - **Statement:** `(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ diameter ≤ (((43/15) · slater) + (4/15))`
     - **Counterexample:** Path $P_{30}$ ($n = 30$, $s \le 10$, $\mathrm{diam} \ge 29 > 434/15$)
 
+17. **`ef014669` / `4f669df0` / `20bf7ad6` / `3852e887` / `7c300bcc`** — **Formally verified in Lean 4** ([`lean/GraffitiLean/AGF_Combs.lean`](../lean/GraffitiLean/AGF_Combs.lean))
+    - **Statements:** `chordal ⇒ Z ≤ (5/4)F_2 + 15/4`, `connected ∧ subcubic ⇒ Z ≤ (3/2)δ + 7/2`, `triangle_free ⇒ Z ≤ (4/3)F_2 + 14/3`, `connected ∧ subcubic ⇒ Z ≤ (2/3)nullity + 6`, `nontrivial ⇒ Z ≤ F_2 + 6`
+    - **Counterexamples:** Comb graphs $\mathrm{Comb}_{12}, \mathrm{Comb}_{14}, \mathrm{Comb}_{16}$ ($F_2 = 1$, $\delta = 1$, $\mathrm{nullity}(\mathrm{Comb}_{14}) = 0$, $Z(\mathrm{Comb}_k) \ge k/2$)
+
 ## Also Refuted by Gallery (already flagged in `cegis_refuted.json` or `audit_top.json`)
 - `9f4cd977`: `(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((8/13) · harmonic_index) + 2)` — witness $K_{15}$ ($\mu^* = 7 > 6.615$)
 - `1c33a614`: `(((nontrivial) ∧ (cograph)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((1/2) · minimum_degree) + 4)` — witness $K_{10,10}$ ($\mu^* = 10 > 9$)

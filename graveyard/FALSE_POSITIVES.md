@@ -16,6 +16,8 @@ Documenting rejected candidates, mis-formalizations, and bugs caught during CPU 
 - **`AGF 08b5d6b0` on $L(K_8)$ (`search/agf_sweep_4inv.py`):**
   - *Claimed in Python:* $\theta(L(K_8)) = 7 > 3 \cdot \mathrm{rad}(L(K_8)) = 6$.
   - *Caught during Lean 4 prep:* A hardcoded parity formula `m - 2 if m % 2 == 1 else m - 1` overestimated $\theta(L(K_8))$ as $7$. In fact $5$ stars plus $1$ triangle ($K_3$) cover all $28$ edges of $K_8$, so $\theta(L(K_8)) = 6$. Fixed the formula to `m - 2` ($m \ge 3$) and upgraded the witness to $L(K_9)$ ($\theta = 7 > 6$).
+- **`two_forcing_number` of Triangular Books $B_t$ (`search/agf_sweep_forcing.py:51`):**
+  - *Caught by Claude + `zf/kforce.cpp`:* `agf_sweep_forcing.py` hardcoded `"two_forcing_number": t - 1` for $B_t$, whereas under GraphCalc's `k_forcing_number(G, 2)` rule the two spine vertices of degree $t+1$ force the remaining $t-2$ leaves only after $t-2$ vertices are filled ($F_2(B_t) = t - 2$ for $t \ge 3$, e.g. $F_2(B_4) = 2$, $F_2(B_6) = 4$, $F_2(B_8) = 6$). Fixed to `max(1, t - 2)`. (No Lean 4 certificate was affected: `AGF_Book12.lean` uses $Z$ vs. $a$, not $F_2$.)
 
 ## 3. Filtered Out via 2026 Literature Check (avoided duplicate claims)
 - **`TXG-2023` ($\mu^* \le H$):** Refuted by $F_4$ ($n=9$), already published by Bıyıkoğlu (*MATCH* 2026) and `arXiv:2606.15761`. Kept only as Lean 4 baseline.

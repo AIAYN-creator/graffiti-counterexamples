@@ -33,6 +33,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`6f50a7e4`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `nontrivial ⇒ vertex_cover ≤ (35/18)·H(G)` | **$K_{37}$** ($n=37, m=666, H=37/2, \tau \ge 36 > 1295/36$) | [`AGF_K37.lean`](lean/GraffitiLean/AGF_K37.lean) |
 | **`e1edb4ba` / `3ec844a4`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `cograph ∧ tree ⇒ θ ≤ (11/12)Z_c + 13/12` & `cograph ⇒ θ ≤ (7/9)Z_c + 26/9` | **Star $K_{1,14}$** ($n=15, Z_c \le 14, \theta \ge 14$) | [`AGF_Star14.lean`](lean/GraffitiLean/AGF_Star14.lean) |
 | **`c6657d7f`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `(K_4_free ∧ claw_free) ⇒ diam ≤ (43/15)·s + 4/15` | **$P_{30}$** ($n=30, s \le 10, \mathrm{diam} \ge 29 > 434/15$) | [`AGF_P30.lean`](lean/GraffitiLean/AGF_P30.lean) |
+| **`ef014669` / `4f669df0` / `20bf7ad6` / `3852e887` / `7c300bcc`** | AutoGraphForge (`arXiv:2609.03478`, `status: "proposed"`) | `Z ≤ (5/4)F_2+15/4`, `Z ≤ (3/2)δ+7/2`, `Z ≤ (4/3)F_2+14/3`, `Z ≤ (2/3)nullity+6`, `Z ≤ F_2+6` | **Combs $C_{12}, C_{14}, C_{16}$** ($F_2=1, \delta=1, \mathrm{null}=0, Z \ge k/2$) | [`AGF_Combs.lean`](lean/GraffitiLean/AGF_Combs.lean) |
 | **`TXG-2023`** | TxGraffiti (`arXiv:2507.17780`; baseline, also refuted in 2026 by Bıyıkoğlu / `arXiv:2606.15761`) | `connected ⇒ μ*(G) ≤ H(G)` | **$F_4$** ($n=9, m=12$, $\mu^* = 4 > 3.6$) | [`TXG2023_F4.lean`](lean/GraffitiLean/TXG2023_F4.lean) |
 
 ## Active Open Research Lines

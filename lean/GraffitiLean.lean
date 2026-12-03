@@ -22,3 +22,4 @@ import GraffitiLean.Brouwer_DQ_D4N7
 import GraffitiLean.AGF_K37
 import GraffitiLean.AGF_Star14
 import GraffitiLean.AGF_P30
+import GraffitiLean.AGF_Combs

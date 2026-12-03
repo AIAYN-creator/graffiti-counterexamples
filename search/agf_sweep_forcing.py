@@ -48,7 +48,7 @@ def gen_forcing_slater_killers() -> list[tuple[str, nx.Graph, dict[str, float]]]
             "positive_semidefinite_zero_forcing_number": 2.0,
             "zero_forcing_number": float(t),
             "power_domination_number": 1.0,
-            "two_forcing_number": float(max(1, t - 1)),
+            "two_forcing_number": float(max(1, t - 2)),
             "domination_number": 1.0,
             "independent_domination_number": 1.0,
             "chromatic_number": 3.0,

@@ -1,0 +1,27 @@
+# Brouwer $D^L(G)$ & $D^Q(G)$ in Diameter $D = 4$ — Threshold Lowered from $n \ge 56 / 226$ to $n \ge 15$ ($D^L, \kappa \ge 2$)
+
+## 1. Counterexamples at Minimum Order ($n = 7$)
+
+Both $D^L(G)$ and $D^Q(G)$ fail in diameter $D = 4$, even under $\delta(G) \ge 2$:
+
+- **$\mathrm{Tadpole}(3, 3)$** ($n = 6, D = 4, \delta = 1, W = 31$): refutes $D^Q$ at $k = 3$ ([`Brouwer_DQ_Tadpole33.lean`](../lean/GraffitiLean/Brouwer_DQ_Tadpole33.lean)).
+- **Spider $S_{2,2,2}$** ($n = 7, m = 6, D = 4, \delta = 1, W = 48$): refutes $D^Q$ at $k = 4$ with exact Rayleigh sum $\frac{62822}{901} \approx 69.7248 > 68$ ([`Brouwer_DQ_D4N7.lean`](../lean/GraffitiLean/Brouwer_DQ_D4N7.lean)).
+- **$K_3 - v - K_3$** ($n = 7, m = 8, D = 4, \delta = 2, W = 46$): minimum possible order for $(D = 4, \delta \ge 2)$ (since $n = 6, D = 4, \delta \ge 2$ is impossible), simultaneously refuting **both** $D^L$ ($\frac{1858}{27} \approx 68.8148 > 66$) and $D^Q$ ($\frac{1261}{19} \approx 66.3684 > 66$) at $r = 4$ ([`Brouwer_DL_D4N7.lean`](../lean/GraffitiLean/Brouwer_DL_D4N7.lean)).
+
+## 2. Unconditional $n \ge 16$ Ceiling (from 2026 Classical Brouwer Theorems)
+
+For any connected graph $G$ of order $n$ and diameter $D = 4$, let $G^{[\ge j]}$ be the simple graph of vertex pairs at distance $\ge j$ ($j \in \{2,3,4\}$). Then $W(G) = \binom{n}{2} + \sum_{j=2}^4 e(G^{[\ge j]})$ and
+$$D^L(G) = (nI - J) + \sum_{j=2}^4 L(G^{[\ge j]}), \qquad D^Q(G) = ((n-2)I + J) + \sum_{j=2}^4 Q(G^{[\ge j]}).$$
+Applying Ky Fan and the 2026 proofs of classical Brouwer for $L(G)$ (Kothari–Tudose, `arXiv:2606.12197`) and $Q(G)$ (Yuan–Zhang, `arXiv:2609.31355`) gives
+$$\operatorname{gap}_r(D^L) \le P_4^L(n, r) := rn - \binom{n}{2} + 3\binom{r+1}{2} - \binom{r+2}{3}, \qquad \operatorname{gap}_k(D^Q) \le P_4^L(n, k) + (n - 2k).$$
+For all $n \ge 16$ and all $r, k \in [1, n-1]$, $P_4^L(n, r) \le -4$ and $P_4^Q(n, k) \le -4$, lowering the literature thresholds ($n \ge 56$ for $D^L$ in Huang `arXiv:2606.06945`, $n \ge 226$ for $D^Q$ in Zhang–Wang–Miao 2026) to $n \ge 16$.
+
+## 3. Exact 20-Partition SAT Closure of $n = 15$ for $D^L$ under $\kappa(G) \ge 2$
+
+At $n = 15$, $P_4^L(15, r) \le 0$ for all $r \neq 8$, while for $r = 8$ ($P_4^L(15, 8) = +3$) combining trace bounds with $\sum_{i=1}^r \lambda_i(L(G^{[\ge 2]})) \le rn$ yields:
+$$\operatorname{Excess}_L(15, 8) \le \min\bigl(m_4 - 33,\; m + m_4 - 54\bigr), \qquad m_4 := e(G^{[\ge 4]}).$$
+Under $\kappa(G) \ge 2$ and $D(G) = 4$, any vertex $v$ with $\deg_{G^{[4]}}(v) \ge 1$ has BFS layers $|L_1|, |L_2|, |L_3| \ge 2$, forcing $\Delta(G^{[4]}) \le n - 7 = 8$. If $m_4 \ge 34$ on $n = 15$, pigeonhole gives a vertex $u$ with $\Delta_4 := \deg_{G^{[4]}}(u) \in \{5, 6, 7, 8\}$, leaving exactly **20** possible layer-size triples $(|L_1|, |L_2|, |L_3|)$ with $|L_i| \ge 2$ and $|L_1|+|L_2|+|L_3| = 14 - \Delta_4$.
+
+Exhaustive CaDiCaL SAT + 2-connectivity CEGAR across **all 20 partitions** (`d <= 4`, `m4 >= 34`, `m + m4 >= 55`, $\deg_{G^{[4]}} \le \Delta_4$, $\kappa \ge 2$) returned **`valid = 0` (UNSAT) on all 20/20 partitions**:
+- 16 partitions gave `UNSAT` directly (`iters = 0`), and the remaining 4 (`[1/20]` 108 iters, `[2/20]` 143 iters, `[3/20]` 102 iters, `[4/20]` 95 iters) had zero 2-connected realizations.
+- Consequently, Brouwer $D^L(G)$ holds unconditionally for all $2$-connected diameter-$4$ graphs of order **$n \ge 15$**, leaving only $n \in [8, 14]$ open (where multi-core SA found no violation; best observed `gap = -2.699` at $n = 8$).

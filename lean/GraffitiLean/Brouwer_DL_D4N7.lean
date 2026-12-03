@@ -81,4 +81,26 @@ theorem g_rayleigh_witness_refutes_dl :
       quadForm v3 * 108 * 2 > 66 * 108 * 2 * 84 := by
   decide
 
+def dqEntry (u v : Fin 7) : Int :=
+  if u == v then (gTrans u : Int) else (gDist u v : Int)
+
+def dqQuadForm (x : Fin 7 → Int) : Int :=
+  (List.finRange 7).foldl (fun acc u =>
+    acc + x u * ((List.finRange 7).foldl (fun acc2 v => acc2 + dqEntry u v * x v) 0)) 0
+
+def q0 : Fin 7 → Int := vecOfList [2, 2, 1, 1, 1, 2, 2]
+def q1 : Fin 7 → Int := vecOfList [1, -1, 0, 0, 0, 0, 0]
+def q2 : Fin 7 → Int := vecOfList [0, 0, 0, 0, 0, 1, -1]
+def q3 : Fin 7 → Int := vecOfList [1, 1, -1, 0, 1, -1, -1]
+
+/-- K_3 - v - K_3 also refutes Brouwer D^Q in (D=4, delta>=2) at k=4:
+    Rayleigh sum = 14 + 14 + 11 + 520/19 = 1261/19 > 66 = W + C(6,3). -/
+theorem g_rayleigh_witness_refutes_dq :
+    dotVec q0 q1 = 0 ∧ dotVec q0 q2 = 0 ∧ dotVec q0 q3 = 0 ∧
+    dotVec q1 q2 = 0 ∧ dotVec q1 q3 = 0 ∧ dotVec q2 q3 = 0 ∧
+    dotVec q0 q0 = 19 ∧ dotVec q1 q1 = 2 ∧ dotVec q2 q2 = 2 ∧ dotVec q3 q3 = 6 ∧
+    dqQuadForm q0 * 2 * 6 + (dqQuadForm q1 + dqQuadForm q2) * 19 * 6 +
+      dqQuadForm q3 * 19 * 2 > 66 * 19 * 2 * 6 := by
+  decide
+
 end GraffitiLean.Brouwer_DL_D4N7

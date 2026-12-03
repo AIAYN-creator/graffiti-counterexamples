@@ -1,6 +1,8 @@
 # graffiti-counterexamples
 
 [![DOI](https://zenodo.org/badge/github/1480783435.svg)](https://doi.org/10.5281/zenodo.24755026)
+[![Lean Action CI](https://github.com/AIAYN-creator/graffiti-counterexamples/actions/workflows/lean_action_ci.yml/badge.svg)](https://github.com/AIAYN-creator/graffiti-counterexamples/actions/workflows/lean_action_ci.yml)
+[![Lean Spectral CI](https://github.com/AIAYN-creator/graffiti-counterexamples/actions/workflows/lean_spectral_ci.yml/badge.svg)](https://github.com/AIAYN-creator/graffiti-counterexamples/actions/workflows/lean_spectral_ci.yml)
 
 Systematic counterexample hunting for open automated-conjecture inequalities (**TxGraffiti**, **AutoGraphiX**, **AutoGraphForge**, **Graffiti**) — pairing **local CPU search** (heuristics, SAT/SMT, VNS, simulated annealing) with **formal verification in Lean 4**.
 
@@ -76,6 +78,7 @@ graffiti-counterexamples/
 ├── graveyard/       # False positives, caught bugs, and already-resolved 2026 problems
 ├── lean/            # Mathlib-free Lean 4 certificates (fast CI)
 ├── lean_spectral/   # Mathlib-backed Ky Fan formalization + end-to-end Brouwer proofs
+├── lean_cert/       # Lean 4 encoder/verifier for TXG-2020 (TxgCert.Encoding)
 ├── INVARIANTS.md    # Exact mathematical definitions of all tracked graph invariants
 ├── CONTRIBUTING.md  # Guide for human mathematicians and AI agents
 └── LICENSE          # MIT License
@@ -83,15 +86,21 @@ graffiti-counterexamples/
 
 ## Requirements
 
-- **Lean 4** (via `elan` + `lake`)
-- **Python 3.12+** (`numpy`, `scipy`, `networkx`, `python-sat`, `z3-solver` as needed per conjecture)
+- **Lean 4** (pinned via `lean-toolchain` in `lean/` and `lean_spectral/`, managed with `elan` + `lake`)
+- **Python 3.12+** (pinned in [`requirements.txt`](requirements.txt))
 
-## Quick Start
+## Reproducing Results
 
 ```bash
-# Check Lean toolchain
-lean --version
-lake --version
+# 1. Verify all Mathlib-free Lean 4 certificates (~30s)
+cd lean && lake build
+
+# 2. Verify Ky Fan + all 8 Brouwer spectral eigenvalue refutations (Mathlib)
+cd lean_spectral && lake exe cache get && lake build
+
+# 3. Reproduce the n=10, D=3, delta>=2 SAT closure (UNSAT across all 3 partition cases)
+pip install -r requirements.txt
+python search/brouwer_n10_d3_sat.py
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow to propose a conjecture, run a search, or submit a formally verified counterexample.

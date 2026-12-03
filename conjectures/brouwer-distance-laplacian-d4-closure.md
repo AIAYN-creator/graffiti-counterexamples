@@ -24,4 +24,17 @@ Under $\kappa(G) \ge 2$ and $D(G) = 4$, any vertex $v$ with $\deg_{G^{[4]}}(v) \
 
 Exhaustive CaDiCaL SAT + 2-connectivity CEGAR across **all 20 partitions** (`d <= 4`, `m4 >= 34`, `m + m4 >= 55`, $\deg_{G^{[4]}} \le \Delta_4$, $\kappa \ge 2$) returned **`valid = 0` (UNSAT) on all 20/20 partitions**:
 - 16 partitions gave `UNSAT` directly (`iters = 0`), and the remaining 4 (`[1/20]` 108 iters, `[2/20]` 143 iters, `[3/20]` 102 iters, `[4/20]` 95 iters) had zero 2-connected realizations.
-- Consequently, Brouwer $D^L(G)$ holds unconditionally for all $2$-connected diameter-$4$ graphs of order **$n \ge 15$**, leaving only $n \in [8, 14]$ open (where multi-core SA found no violation; best observed `gap = -2.699` at $n = 8$).
+- Consequently, Brouwer $D^L(G)$ holds unconditionally for all $2$-connected diameter-$4$ graphs of order **$n \ge 15$**.
+
+## 4. Exhaustive Closure of $n = 8$ and $n = 9$ ($D^L$ and $D^Q$ under $\kappa(G) \ge 2$)
+
+Under $(D = 4, \kappa(G) \ge 2)$, every graph has a root vertex $v_0$ of eccentricity $4$ whose BFS layers $(L_1, L_2, L_3, L_4)$ satisfy $|L_1|, |L_2|, |L_3| \ge 2$ and $|L_4| \ge 1$, with edges allowed only within layers or between consecutive layers (and every vertex in $L_j$, $j \ge 2$, adjacent to at least one vertex in $L_{j-1}$). Exhaustive enumeration over all valid BFS layer profiles and edge masks confirms **zero violations** for both $D^L(G)$ and $D^Q(G)$:
+
+- **$n = 8$** (`1` layer profile `(2,2,2,1)`): `392` valid $2$-connected $D = 4$ realizations checked (`0.77s`), with $\max \operatorname{gap}(D^L) = -2.699437$ and $\max \operatorname{gap}(D^Q) = -3.247146$.
+- **$n = 9$** (`4` layer profiles): `94,480` valid $2$-connected $D = 4$ realizations checked (`114.8s`), with $\max \operatorname{gap}(D^L) = -4.168810$ and $\max \operatorname{gap}(D^Q) = -5.894655$:
+  - `(3,2,2,1)`: `9,128` valid (`max_DL = -4.751283`, `max_DQ = -6.044689`)
+  - `(2,3,2,1)`: `53,432` valid (`max_DL = -4.168810`, `max_DQ = -5.894655`)
+  - `(2,2,3,1)`: `28,784` valid (`max_DL = -4.168810`, `max_DQ = -5.894655`)
+  - `(2,2,2,2)`: `3,136` valid (`max_DL = -4.168810`, `max_DQ = -5.894655`)
+
+Combined with Sections 2–3 (and $n = 7$ being impossible for $D = 4, \kappa \ge 2$ since $|L_1|+|L_2|+|L_3|+|L_4| \ge 7$ implies $n \ge 8$), only **$n \in [10, 14]$** remains open for $D^L(G)$ (and **$n \in [10, 15]$** for $D^Q(G)$) under $(D = 4, \kappa \ge 2)$.

@@ -18,3 +18,4 @@ import GraffitiLean.AGF_LineK9
 import GraffitiLean.AGF_Grotzsch
 import GraffitiLean.AGF_Lollipop19
 import GraffitiLean.Brouwer_DL_D4N7
+import GraffitiLean.Brouwer_DQ_D4N7

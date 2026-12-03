@@ -8,11 +8,12 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 
 ### Machine-Checked in Lean 4 (no `sorry`)
 
-> **Verification scope note:** For all combinatorial certificates (`AGF_*`, `TXG2023_F4`), every graph property and inequality bound is proved end-to-end inside Lean 4. For the 4 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), Lean 4 verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; passing from the Rayleigh-quotient sum to the eigenvalue sum invokes the standard Ky Fan variational principle (1949).
+> **Verification scope note:** For all combinatorial certificates (`AGF_*`, `TXG2023_F4`), every graph property and inequality bound is proved end-to-end inside Lean 4. For the 5 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), Lean 4 verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; passing from the Rayleigh-quotient sum to the eigenvalue sum invokes the standard Ky Fan variational principle (1949).
 
 | Conjecture | Source | Statement | Counterexample | Lean 4 Certificate |
 | --- | --- | --- | --- | --- |
 | **`Brouwer-DQ`** | Alhevaz et al. (2021) / Zhang–Wang–Miao (*J. Comb. Optim.* Nov 2026) | `connected ∧ G ≠ P_n ⇒ ∑_{i=1}^k ρ_i^Q(G) ≤ W(G) + C(k+2,3)` | **$\mathrm{Tadpole}(3,3)$** ($n=6, k=3, W=31$, $\ge 42.48 > 41$) | [`Brouwer_DQ_Tadpole33.lean`](lean/GraffitiLean/Brouwer_DQ_Tadpole33.lean) |
+| **`Brouwer-DQ (D=4)`** | Alhevaz et al. (2021) / Zhang–Wang–Miao (*J. Comb. Optim.* Nov 2026) | `connected (D=4) ∧ G ≠ P_n ⇒ ∑_{i=1}^k ρ_i^Q(G) ≤ W(G) + C(k+2,3)` | **Spider $S_{2,2,2}$** ($n=7, m=6, D=4, k=4, W=48$, $\ge 69.7247 > 68$) | [`Brouwer_DQ_D4N7.lean`](lean/GraffitiLean/Brouwer_DQ_D4N7.lean) |
 | **`Brouwer-DL (D≤3, δ≥2, r≤3)`** | Zhou et al. (2025) / Huang (`arXiv:2606.06945`, Oct 2026) | `connected (D≤3, δ≥2, r≤3) ⇒ ∑_{i=1}^r ∂_i^L(G) ≤ W(G) + C(r+2,3)` | **$\mathrm{Barbell}(K_3, K_3)$** ($n=6, D=3, \delta=2, r=3, W=27$, $\ge 37.26 > 37$) | [`Brouwer_DL_Barbell33.lean`](lean/GraffitiLean/Brouwer_DL_Barbell33.lean) |
 | **`Brouwer-DL (D≤3)`** | Zhou et al. (2025) / Huang (`arXiv:2606.06945`, Oct 2026) | `connected (D≤3) ⇒ ∑_{i=1}^r ∂_i^L(G) ≤ W(G) + C(r+2,3)` | **$8$-vertex $\triangle + 5$ leaves** ($D=3, r=4, W=56$, $\ge 76.28 > 76$) | [`Brouwer_DL_D3N8.lean`](lean/GraffitiLean/Brouwer_DL_D3N8.lean) |
 | **`Brouwer-DL (D=4, δ≥2)`** | Zhou et al. (2025) / Huang (`arXiv:2606.06945`, Oct 2026) | `connected (D=4, δ≥2) ⇒ ∑_{i=1}^r ∂_i^L(G) ≤ W(G) + C(r+2,3)` | **$K_3 - v - K_3$** ($n=7, m=8, D=4, \delta=2, r=4, W=46$, $\ge 68.8148 > 66$) | [`Brouwer_DL_D4N7.lean`](lean/GraffitiLean/Brouwer_DL_D4N7.lean) |

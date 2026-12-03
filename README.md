@@ -8,7 +8,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 
 ### Machine-Checked in Lean 4 (no `sorry`)
 
-> **Verification scope note:** For all combinatorial certificates (`AGF_*`, `TXG2023_F4`), every graph property and inequality bound is proved end-to-end inside Lean 4. For the 5 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), Lean 4 verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; passing from the Rayleigh-quotient sum to the eigenvalue sum invokes the standard Ky Fan variational principle (1949).
+> **Verification scope note:** Every module in [`lean/`](lean/) compiles without Mathlib or `sorry` (`lake build`, fast CI). For the 5 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), `lean/` verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; the sibling Mathlib package [`lean_spectral/`](lean_spectral/) formalizes **Ky Fan's variational principle** (`KyFan.kyfan_sum_rayleigh_le`) end-to-end and proves all **6** eigenvalue-sum refutations (`Brouwer_DQ_Tadpole33`, `Brouwer_DL_Barbell33`, `Brouwer_DL_D3N8`, `Brouwer_DQ_D4N7`, and both `D^L` and `D^Q` in `Brouwer_DL_D4N7`) using only `[propext, Classical.choice, Quot.sound]`.
 
 | Conjecture | Source | Statement | Counterexample | Lean 4 Certificate |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,8 @@ graffiti-counterexamples/
 ├── search/          # CPU search scripts (VNS, simulated annealing, SAT/SMT, NetworkX)
 ├── candidates/      # Near-misses & candidate counterexamples (graph6 / edge lists)
 ├── graveyard/       # False positives, caught bugs, and already-resolved 2026 problems
-├── lean/            # Lean 4 project for formal verification of counterexamples
+├── lean/            # Mathlib-free Lean 4 certificates (fast CI)
+├── lean_spectral/   # Mathlib-backed Ky Fan formalization + end-to-end Brouwer proofs
 ├── INVARIANTS.md    # Exact mathematical definitions of all tracked graph invariants
 ├── CONTRIBUTING.md  # Guide for human mathematicians and AI agents
 └── LICENSE          # MIT License

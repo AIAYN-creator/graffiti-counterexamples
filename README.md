@@ -6,11 +6,17 @@
 
 Systematic counterexample hunting for open automated-conjecture inequalities (**TxGraffiti**, **AutoGraphiX**, **AutoGraphForge**, **Graffiti**) — pairing **local CPU search** (heuristics, SAT/SMT, VNS, simulated annealing) with **formal verification in Lean 4**.
 
+## Key Highlights
+
+- **End-to-End Spectral & Graph Formalizations in Lean 4 + Mathlib (`lean_spectral/`):** Formalized **Ky Fan's variational principle** (`KyFan.kyfan_sum_rayleigh_le`) with **8** machine-checked Brouwer distance-Laplacian (`D^L`) and distance-signless-Laplacian (`D^Q`) eigenvalue-sum refutations across $D \in \{3, 4, 5\}$, the general theorem **`regular ⇒ burning_number ≤ slater + 1`** (`BurningSlater.lean`), and **5** domination/burning refutations including rook graphs $K_{10} \square K_{10}$ and $K_{13} \square K_{13}$ (`GraphCalcDom.lean`) — zero `sorry`, zero `native_decide`.
+- **Tightening Brouwer's $D^L$ & $D^Q$ Literature Thresholds:** Closed $D^Q$ ($D = 3$) and $D^L$ ($D = 3, \delta \ge 2$) for **all $n$**; lowered the $2$-connected $D = 4$ threshold for $D^L$ from $n \ge 56$ (Huang, `arXiv:2606.06945`) to **all $n \notin \{13, 14\}$** via CaDiCaL SAT (`n = 15`), C++ exhaustive enumeration (`n ≤ 12`, >1.59B realizations), and 2026 classical Brouwer theorems (`arXiv:2606.12197`, `arXiv:2609.31355`).
+- **AutoGraphForge (`arXiv:2609.03478`) & TxGraffiti (`arXiv:2507.17780`) Audits:** Over **25** Lean 4 certified counterexamples across `lean/` and `lean_spectral/`, plus exact closed-form classification of **664** degenerate AGF conjectures up to $n = 20{,}000$ (`660` verified, `4` refuted).
+
 ## Results & Counterexamples
 
 ### Machine-Checked in Lean 4 (no `sorry`)
 
-> **Verification scope note:** Every module in [`lean/`](lean/) compiles without Mathlib or `sorry` (`lake build`, fast CI). For the 6 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), `lean/` verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; the sibling Mathlib package [`lean_spectral/`](lean_spectral/) formalizes **Ky Fan's variational principle** (`KyFan.kyfan_sum_rayleigh_le`) end-to-end and proves all **8** eigenvalue-sum refutations (`Brouwer_DQ_Tadpole33`, `Brouwer_DL_Barbell33`, `Brouwer_DL_D3N8`, `Brouwer_DQ_D4N7`, and both `D^L` and `D^Q` in `Brouwer_DL_D4N7` and `Brouwer_DL_D5N8`) using only `[propext, Classical.choice, Quot.sound]`.
+> **Verification scope note:** Every module in [`lean/`](lean/) compiles without Mathlib or `sorry` (`lake build`, fast CI). For the 6 spectral Brouwer certificates (`Brouwer_DQ_*`, `Brouwer_DL_*`), `lean/` verifies the graph properties, Wiener index, orthogonality, and exact integer Rayleigh-quotient lower bound; the sibling Mathlib package [`lean_spectral/`](lean_spectral/) formalizes **Ky Fan's variational principle** (`KyFan.kyfan_sum_rayleigh_le`) end-to-end and proves all **8** eigenvalue-sum refutations (`Brouwer_DQ_Tadpole33`, `Brouwer_DL_Barbell33`, `Brouwer_DL_D3N8`, `Brouwer_DQ_D4N7`, and both `D^L` and `D^Q` in `Brouwer_DL_D4N7` and `Brouwer_DL_D5N8`), plus `BurningSlater` (`burningNumber_le_slater_add_one`) and the 5 `GraphCalcDom` refutations, using only `[propext, Classical.choice, Quot.sound]`.
 
 #### 1. Brouwer Spectral Conjectures (`D^L` & `D^Q`, End-to-End via `lean_spectral/`)
 
@@ -110,3 +116,18 @@ python search/brouwer_n10_d3_sat.py
 ```
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for the workflow to propose a conjecture, run a search, or submit a formally verified counterexample.
+
+## Citation
+
+If you use these counterexamples, search scripts, or Lean 4 formalizations, please cite:
+
+```bibtex
+@software{llorens_gimenez_2026_graffiti_counterexamples,
+  author       = {Llorens Gim{\'e}nez, Mart{\'i}n},
+  title        = {graffiti-counterexamples: CPU Search and Lean 4 Certificates for Graph Theory Conjectures},
+  year         = {2026},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24755026},
+  url          = {https://github.com/AIAYN-creator/graffiti-counterexamples}
+}
+```

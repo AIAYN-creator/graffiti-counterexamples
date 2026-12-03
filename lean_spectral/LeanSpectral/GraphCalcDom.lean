@@ -1,5 +1,6 @@
 import Mathlib.Combinatorics.SimpleGraph.Prod
 import Mathlib.Combinatorics.SimpleGraph.Hasse
+import Mathlib.Combinatorics.SimpleGraph.Acyclic
 import Mathlib.Combinatorics.SimpleGraph.CycleGraph
 import Mathlib.Combinatorics.SimpleGraph.Metric
 import Mathlib.Combinatorics.SimpleGraph.Finite
@@ -26,6 +27,8 @@ Results:
 * `outerConnected_P18 : γ_oc(P₁₈) = 16`, `γ_R(P₁₈) ≤ 12`, `γ_dR(P₁₈) ≤ 18`;
   `refute_b2dcf079`, `refute_4df337b2`.
 * `restrained_C59 : γ_r(C₅₉) = 21`, `burning(C₅₉) ≤ 8`; `refute_45c400af`.
+* Class membership (`IsNontrivial`, `IsClawFree`, `IsTree`, `IsEulerian`, `IsSubcubic`) and the
+  bundled statements `refutes_*` (hypotheses `∧` failed conclusion) for all five conjectures.
 -/
 
 open Finset SimpleGraph
@@ -561,5 +564,108 @@ theorem refute_45c400af :
   linarith
 
 end cycle
+
+/-! ## Class membership (GraphCalc `nontrivial`, `tree`, `claw_free`, `eulerian`, `subcubic`)
+
+GraphCalc: `nontrivial` = at least two vertices; `claw_free` = no induced `K_{1,3}`;
+`eulerian` = `nx.is_eulerian` (connected, every degree even); `subcubic` = maximum degree `≤ 3`;
+`tree` = connected and acyclic (Mathlib's `IsTree`). -/
+
+section classes
+
+/-- GraphCalc `nontrivial`: at least two vertices. -/
+def IsNontrivial {V : Type*} [Fintype V] (_G : SimpleGraph V) : Prop := 2 ≤ Fintype.card V
+
+/-- GraphCalc `claw_free`: no vertex has three pairwise non-adjacent neighbours. -/
+def IsClawFree {V : Type*} (G : SimpleGraph V) : Prop :=
+  ∀ v a b c : V, G.Adj v a → G.Adj v b → G.Adj v c → a ≠ b → a ≠ c → b ≠ c →
+    G.Adj a b ∨ G.Adj a c ∨ G.Adj b c
+
+/-- GraphCalc `eulerian` (`nx.is_eulerian`): connected with every degree even. -/
+def IsEulerian {V : Type*} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] : Prop :=
+  G.Connected ∧ ∀ v, Even (G.degree v)
+
+/-- GraphCalc `subcubic`: maximum degree at most `3`. -/
+def IsSubcubic {V : Type*} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] : Prop :=
+  ∀ v, G.degree v ≤ 3
+
+theorem rook_nontrivial {n : ℕ} (hn : 2 ≤ n) : IsNontrivial (rook n) := by
+  simp only [IsNontrivial, Fintype.card_prod, Fintype.card_fin]
+  nlinarith
+
+theorem rook10_nontrivial : IsNontrivial (rook 10) := rook_nontrivial (by norm_num)
+theorem rook13_nontrivial : IsNontrivial (rook 13) := rook_nontrivial (by norm_num)
+
+theorem P18_nontrivial : IsNontrivial (pathGraph 18) := by simp [IsNontrivial]
+
+theorem P18_isTree : (pathGraph 18).IsTree := isTree_pathGraph_add_one 17
+
+/-- Every path is claw-free: a vertex of a path has at most two neighbours. -/
+theorem pathGraph_clawFree (n : ℕ) : IsClawFree (pathGraph n) := by
+  intro v a b c ha hb hc hab hac hbc
+  exfalso
+  rw [pathGraph_adj] at ha hb hc
+  have h1 := Fin.val_ne_of_ne hab
+  have h2 := Fin.val_ne_of_ne hac
+  have h3 := Fin.val_ne_of_ne hbc
+  omega
+
+theorem P18_clawFree : IsClawFree (pathGraph 18) := pathGraph_clawFree 18
+
+theorem C59_nontrivial : IsNontrivial (cycleGraph 59) := by simp [IsNontrivial]
+
+theorem C59_degree (v : Fin 59) : (cycleGraph 59).degree v = 2 := by
+  convert cycleGraph_degree_three_le (n := 56) (v := v) using 1
+
+theorem C59_eulerian : IsEulerian (cycleGraph 59) :=
+  ⟨connected_cycleGraph_add_one (n := 58), fun v => by rw [C59_degree]; decide⟩
+
+theorem C59_subcubic : IsSubcubic (cycleGraph 59) := fun v => by rw [C59_degree]; omega
+
+/-! ### The five refutations, hypotheses included
+
+Each statement is: the witness lies in the conjecture's hypothesis class `∧` the conclusion fails. -/
+
+/-- `2da0fe6a`: `(nontrivial) ⇒ γ_dR ≤ (21/8)·triameter + 3` fails on `K₁₀ □ K₁₀`. -/
+theorem refutes_2da0fe6a : IsNontrivial (rook 10) ∧
+    ¬ ((doubleRomanNumber (rook 10) : ℚ) ≤ 21 / 8 * triameter (rook 10) + 3) :=
+  ⟨rook10_nontrivial, not_le.2 refute_2da0fe6a⟩
+
+/-- `227806e7`: `(nontrivial) ⇒ γ_dR ≤ (13/4)·residue + 5/2` fails on `K₁₃ □ K₁₃`. -/
+theorem refutes_227806e7 : IsNontrivial (rook 13) ∧
+    ¬ ((doubleRomanNumber (rook 13) : ℚ) ≤ 13 / 4 * residue (rook 13) + 5 / 2) :=
+  ⟨rook13_nontrivial, not_le.2 refute_227806e7⟩
+
+/-- `b2dcf079`: `(nontrivial ∧ claw_free ∧ tree) ⇒ γ_oc ≤ (11/8)·γ_R - 3/4` fails on `P₁₈`. -/
+theorem refutes_b2dcf079 : IsNontrivial (pathGraph 18) ∧ IsClawFree (pathGraph 18) ∧
+    (pathGraph 18).IsTree ∧
+    ¬ ((outerConnectedNumber (pathGraph 18) : ℚ) ≤ 11 / 8 * romanNumber (pathGraph 18) - 3 / 4) :=
+  ⟨P18_nontrivial, P18_clawFree, P18_isTree, not_le.2 refute_b2dcf079⟩
+
+/-- `4df337b2`: `(nontrivial ∧ claw_free ∧ tree) ⇒ γ_oc ≤ (11/12)·γ_dR - 3/4` fails on `P₁₈`. -/
+theorem refutes_4df337b2 : IsNontrivial (pathGraph 18) ∧ IsClawFree (pathGraph 18) ∧
+    (pathGraph 18).IsTree ∧
+    ¬ ((outerConnectedNumber (pathGraph 18) : ℚ) ≤
+      11 / 12 * doubleRomanNumber (pathGraph 18) - 3 / 4) :=
+  ⟨P18_nontrivial, P18_clawFree, P18_isTree, not_le.2 refute_4df337b2⟩
+
+/-- `45c400af`: `(nontrivial ∧ eulerian ∧ subcubic) ⇒ γ_r/3 + 4/3 ≤ burning` fails on `C₅₉`,
+with `burning` the **sequential** (Bonato–Janssen–Roshanbin) burning number. -/
+theorem refutes_45c400af : IsNontrivial (cycleGraph 59) ∧ IsEulerian (cycleGraph 59) ∧
+    IsSubcubic (cycleGraph 59) ∧
+    ¬ ((1 / 3 : ℚ) * restrainedNumber (cycleGraph 59) + 4 / 3 ≤
+      BurningSlater.seqBurningNumber (cycleGraph 59)) := by
+  refine ⟨C59_nontrivial, C59_eulerian, C59_subcubic, not_le.2 ?_⟩
+  rw [← BurningSlater.burningNumber_eq_seqBurningNumber]
+  exact refute_45c400af
+
+/-- Same, with GraphCalc's MIP burning number. -/
+theorem refutes_45c400af_mip :
+    ¬ ((1 / 3 : ℚ) * restrainedNumber (cycleGraph 59) + 4 / 3 ≤
+      BurningSlater.mipBurningNumber (cycleGraph 59)) := by
+  rw [← BurningSlater.burningNumber_eq_mipBurningNumber]
+  exact not_le.2 refute_45c400af
+
+end classes
 
 end LeanSpectral.GraphCalcDom

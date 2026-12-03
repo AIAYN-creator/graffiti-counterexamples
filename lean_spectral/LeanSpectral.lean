@@ -22,3 +22,12 @@ import LeanSpectral.GraphCalcDom
 #print axioms LeanSpectral.GraphCalcDom.refute_4df337b2
 #print axioms LeanSpectral.GraphCalcDom.refute_45c400af
 #print axioms LeanSpectral.GraphCalcDom.doubleRomanNumber_rook
+#print axioms LeanSpectral.BurningSlater.burningNumber_eq_seqBurningNumber
+#print axioms LeanSpectral.BurningSlater.burningNumber_eq_mipBurningNumber
+#print axioms LeanSpectral.BurningSlater.seqBurningNumber_le_slater_add_one
+#print axioms LeanSpectral.GraphCalcDom.refutes_2da0fe6a
+#print axioms LeanSpectral.GraphCalcDom.refutes_227806e7
+#print axioms LeanSpectral.GraphCalcDom.refutes_b2dcf079
+#print axioms LeanSpectral.GraphCalcDom.refutes_4df337b2
+#print axioms LeanSpectral.GraphCalcDom.refutes_45c400af
+#print axioms LeanSpectral.GraphCalcDom.refutes_45c400af_mip

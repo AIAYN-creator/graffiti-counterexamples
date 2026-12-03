@@ -85,7 +85,7 @@ def gen_roman_outer_killers() -> list[tuple[str, nx.Graph, dict[str, float]]]:
             if blk > 0:
                 G.add_edge(5 * (blk - 1) + 1, off + 2)
         gal.append((f"K23_chain_{t}", G, {
-            "domination_number": float(2 * t),
+            "domination_number": {2: 3.0, 3: 5.0, 4: 6.0, 5: 8.0}[t],
             "outer_connected_domination_number": float(2 * t),
             "roman_domination_number": float(3 * t),
             "double_roman_domination_number": float(4 * t),

@@ -66,6 +66,18 @@ Swept 386 unique `status == "proposed"` conjectures from `AutoGraphForge/results
     - **Statements:** `((nontrivial) ∧ (connected)) ⇒ burning_number ≤ slater + 1` and `burning_number - 1 ≤ slater`
     - **Counterexample:** $\mathrm{Lollipop}(9, 10)$ ($n = 19$, $s \le 2$, $\mathrm{burn} \ge 4 > 3$)
 
+14. **`6f50a7e4`** — **Formally verified in Lean 4** ([`lean/GraffitiLean/AGF_K37.lean`](../lean/GraffitiLean/AGF_K37.lean))
+    - **Statement:** `(nontrivial) ⇒ vertex_cover_number ≤ ((35/18) · harmonic_index)`
+    - **Counterexample:** $K_{37}$ ($n = 37, m = 666$, $H = 37/2$, $\tau \ge 36 > 1295/36$)
+
+15. **`e1edb4ba` / `3ec844a4`** — **Formally verified in Lean 4** ([`lean/GraffitiLean/AGF_Star14.lean`](../lean/GraffitiLean/AGF_Star14.lean))
+    - **Statements:** `cograph ∧ tree ⇒ θ ≤ (11/12)·Z_c + 13/12` and `cograph ⇒ θ ≤ (7/9)·Z_c + 26/9`
+    - **Counterexample:** Star $K_{1,14}$ ($n = 15$, $Z_c \le 14$, $\theta \ge 14$)
+
+16. **`c6657d7f`** — **Formally verified in Lean 4** ([`lean/GraffitiLean/AGF_P30.lean`](../lean/GraffitiLean/AGF_P30.lean))
+    - **Statement:** `(((nontrivial) ∧ (K_4_free)) ∧ (claw_free)) ⇒ diameter ≤ (((43/15) · slater) + (4/15))`
+    - **Counterexample:** Path $P_{30}$ ($n = 30$, $s \le 10$, $\mathrm{diam} \ge 29 > 434/15$)
+
 ## Also Refuted by Gallery (already flagged in `cegis_refuted.json` or `audit_top.json`)
 - `9f4cd977`: `(((nontrivial) ∧ (claw_free)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((8/13) · harmonic_index) + 2)` — witness $K_{15}$ ($\mu^* = 7 > 6.615$)
 - `1c33a614`: `(((nontrivial) ∧ (cograph)) ∧ (eulerian)) ⇒ min_maximal_matching_number ≤ (((1/2) · minimum_degree) + 4)` — witness $K_{10,10}$ ($\mu^* = 10 > 9$)

@@ -36,11 +36,15 @@ Thus Brouwer $D^L(G)$ under $(D = 5, \kappa(G) \ge 2)$ is closed for $n \le 12$ 
 
 Combining $P_5^L(n, r) > 0$, the trace bounds $m_5 \ge \binom{r+1}{2} - P_5^L + 1$ and $m_4 + 2m_5 \ge r(r+1) - P_5^L + 1$, the structural $m_5$ bounds ($8m_5 \le 2W - n(n+11) - k_0(\max(4, n-\Delta)-12)$ and $2m_5 \le \max(0, n-7-\Delta) + \Delta\max(0, n-5-\max(4,\Delta)) + (n-1-\Delta)(n-9)$), and the BFS layer transmission ceilings from $v^*$ ($v^*$, $L_1(v^*)$, $L_2(v^*)$) plus $k_0$ ($d_5=0$) coupling closes **all** high-$r$ pairs (`(13, 10)`, `(14, 10..11)`, `(15, 11..12)`, `(16, 11..13)`, `(17, 11..14)`, `(18, 12..15)`, `(19, 12..16)`, `(20, 12..16)`), leaving only the following $r$-ranges open in $n \in [13, 20]$:
 
-- $n = 13$: $r \in \{5, 6, 7, 8, 9\}$
-- $n = 14$: $r \in \{5, 6, 7, 8, 9\}$
-- $n = 15$: $r \in \{6, 7, 8, 9, 10\}$
+- $n = 13$: $r \in \{5, 6, 7, 8\}$
+- $n = 14$: $r \in \{6, 7, 8, 9\}$
+- $n = 15$: $r \in \{6, 7, 8, 9\}$
 - $n = 16$: $r \in \{6, 7, 8, 9, 10\}$
 - $n = 17$: $r \in \{7, 8, 9, 10\}$
-- $n = 18$: $r \in \{7, 8, 9, 10, 11\}$
+- $n = 18$: $r \in \{7, 8, 9, 10\}$
 - $n = 19$: $r \in \{8, 9, 10, 11\}$
 - $n = 20$: $r \in \{9, 10, 11\}$ (with $m_5 \ge 41, 46, 59$, $m_4 + 2m_5 \ge 86, 101, 125$, $\Delta \le 13$, $k_0 \le 10$)
+
+## 6. Turán ($\omega(G^{[5]}) \le \lfloor n/5 \rfloor$) + Lipschitz + Per-Vertex Coupling Closures
+
+Since radius-$2$ closed balls $B_2(u)$ around any $G^{[5]}$-clique are pairwise disjoint of size $\ge 5$ (under $\kappa \ge 2$), $\omega(G^{[5]}) \le \lfloor n/5 \rfloor$, forcing $m_5 \le \operatorname{ex}(k_5, K_{\lfloor n/5 \rfloor + 1})$ ($K_3$-free for $n \le 14$, $K_4$-free for $15 \le n \le 19$, $K_5$-free for $n = 20$). Combining this with set-boundary Lipschitz ($x_{k+2} - x_k \le n - 2$), per-vertex $\operatorname{Tr}(v) \le 4n - 9 - 3\deg(v) - y_v + d_5(v)$, $\deg(v) + d_5(v) \le n - 7$ ($y_v = 1$), $m_4 \ge k_5$, and $2m_3 \ge n + k_5$ in exact piecewise-linear MILP closes **$(13, 9)$** ($-38.2$), **$(14, 5)$** ($-18.3$), **$(15, 10)$** ($-179.3$), and **$(18, 11)$** ($-277.6$), leaving `32` open $(n, r)$ pairs in $n \in [13, 20]$.

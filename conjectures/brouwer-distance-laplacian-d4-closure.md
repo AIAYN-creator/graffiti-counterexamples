@@ -58,3 +58,12 @@ Thus Brouwer $D^L(G)$ under $(D = 4, \kappa(G) \ge 2)$ is now closed for all $n 
 ## 6. Set-Boundary Lipschitz ($x_{k+2} - x_k \le n - 2$) Closure of $(13, 8)$ and $(14, 8)$
 
 For sorted transmissions $x_1 \le x_2 \le \dots \le x_n$ in any $2$-connected graph, the $k$ smallest vertices have $\ge 2$ neighbors outside, forcing $x_{k+2} - x_k \le n - 2$ for all $1 \le k \le n - 2$. Combined with the $k_0$ ($d_4 = 0$) coupling ($2m_4 \le k_4(n-7)$ where $k_4$ counts vertices with $\operatorname{Tr}(v) \ge n + 8$) and the $v^*, L_1(v^*), L_2(v^*)$ ceilings, exact piecewise-linear MILP closes **$(13, 8)$** ($-12.0$) and **$(14, 8)$** ($-91.7$), leaving **only 3 `(n, r)` pairs open** across all $n \ge 3$: `(13, 6)` (`+130.9`), `(13, 7)` (`+128.6`), and `(14, 7)` (`+129.7`).
+
+## 7. Brouwer $D^Q(G)$ under $(D = 4, \kappa(G) \ge 2)$ — Closed for $n \le 12$ and $n \ge 16$
+
+Using the decomposition $D^Q(G) = ((n-2)I + J) + \sum_{j=2}^4 Q(G^{[\ge j]})$ ($\rho_1^Q \ge 2n-2$, $\rho_i^Q \ge n-2$), the Rayleigh lower bound $\rho_1^Q \ge \frac{\mathbf{1}^T D^Q \mathbf{1}}{n} = \frac{4W}{n}$, and 3-block Cauchy–Schwarz ($\rho_1^Q \ge \max(2n-2, 4W/n)$):
+
+- **$n = 10$** (`10` layer profiles, `1.30s` C++): `12,311,544` valid realizations checked, **`cs_pass = 0`** ($\max(Q - Q_{\text{req}}^Q) = -56.8$).
+- **$n = 11$**: $\Delta_4 \le 1$ closed by MILP (`-145.4` at $k=5$, `-148.8` at $k=6$), and $\Delta_4 \ge 2$ (`10` profiles, `13.67s` C++) checked `98,142,108` valid realizations with **`cs_pass = 0`** ($\max(Q - Q_{\text{req}}^Q) = -133.65$).
+- **$n = 12$**: $\Delta_4 \le 2$ closed by MILP (`-189.2` at $k=5$, `-197.9` at $k=6$), and $\Delta_4 \ge 3$ (`10` profiles, `289.29s` C++) checked `1,478,711,504` valid realizations with **`cs_pass = 0`** ($\max(Q - Q_{\text{req}}^Q) = -263.3$).
+- **$n \in [13, 15]$**: `(15, 8)` ($m_4 \ge 35 > 33$ UNSAT), `(13, 8..9)`, and `(14, 8..9)` are closed, leaving only **5 `(n, k)` pairs** open for $D^Q$ across all $n \ge 3$: `(13, 6)` (`+133.8`), `(13, 7)` (`+18.7`), `(14, 6)` (`+73.5`), `(14, 7)` (`+74.2`), and `(15, 7)` (`+47.3`).

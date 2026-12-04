@@ -1,0 +1,33 @@
+# Brouwer $D^L(G)$ & $D^Q(G)$ in Diameter $D = 5$ — Counterexamples at $n = 8$ and $\kappa(G) \ge 2$ Closures
+
+## 1. Counterexamples at Minimum Order for $\delta(G) \ge 2$ ($n = 8$)
+
+Both $D^L(G)$ and $D^Q(G)$ fail in diameter $D = 5$ under $\delta(G) \ge 2$ (with $\kappa(G) = 1$):
+
+- **$K_3 - u - v - K_3$** ($n = 8, m = 9, D = 5, \delta = 2, W = 72$): simultaneously refutes **both** $D^L(G)$ ($\ge 113.0471 > 107$) and $D^Q(G)$ ($\ge 110.3647 > 107$) at $r = 5$, end-to-end verified in Lean 4 + Mathlib ([`Brouwer_DL_D5N8.lean`](../lean_spectral/LeanSpectral/Spectral/Brouwer_DL_D5N8.lean)).
+
+## 2. Unconditional $n \ge 21$ ($D^L$) and $n \ge 22$ ($D^Q$) Ceiling
+
+Using $D^L(G) = (nI - J) + \sum_{j=2}^5 L(G^{[\ge j]})$ and $W(G) = \binom{n}{2} + \sum_{j=2}^5 e(G^{[\ge j]})$, Ky Fan and the 2026 classical Brouwer theorems (`arXiv:2606.12197`, `arXiv:2609.31355`) yield:
+$$P_5^L(n, r) := rn - \binom{n}{2} + 4\binom{r+1}{2} - \binom{r+2}{3}, \qquad P_5^Q(n, k) := P_5^L(n, k) + (n - 2k).$$
+- For all $n \ge 21$ and $1 \le r \le n - 1$, $P_5^L(n, r) \le 0$ (equality at $n = 21, r = 10$).
+- For all $n \ge 22$ and $1 \le k \le n - 1$, $P_5^Q(n, k) \le -9 < 0$.
+
+## 3. Structural Reductions under $\kappa(G) \ge 2$ ($n \in [9, 20]$)
+
+Under $(D = 5, \kappa(G) \ge 2)$:
+- **Order $n = 9$ is empty:** a vertex of eccentricity $5$ has BFS layers $|L_1|, |L_2|, |L_3|, |L_4| \ge 2$ and $|L_5| \ge 1$, forcing $n \ge 10$.
+- **Transmission & Wiener bounds:** $\operatorname{Tr}(v) \le 2(1+2+3+4) + 5(n - 9) = 5n - 25$ ($n \ge 10$), so $W \le \frac{n(5n - 25)}{2}$ (strictly stronger than Plesník's $\frac{n^3}{8}$ for all $n > 10$ by $\frac{n(n-10)^2}{8}$).
+- **Tail + Gershgorin pruning:** $\partial_i^L \ge n$ ($i \le n-1$) requires $W > n(n - 1 - r) + \binom{r+2}{3}$, ruling out $r = 1$ (since $\partial_1^L \le 10n - 50 < (n-1)^2 + 1$) and high $r$ (down to $r \le 14$ at $n = 20$), leaving $61$ surviving $(n, r)$ pairs in $10 \le n \le 20$ when combined with $P_5^L(n, r) > 0$.
+- **Cauchy–Schwarz inequality:**
+  $$Q = \sum_v \operatorname{Tr}(v)^2 + 8W - 4n(n-1) + 2(m_1 + m_3 + 4m_4 + 9m_5) > Q_{\text{req}}(n, r, W) := \frac{(n-1)W^2 + 2(n-1-2r)B_r W + (n-1)B_r^2}{r(n-1-r)}.$$
+
+## 4. Exhaustive Closure of $n = 10, 11, 12$ ($D^L$ under $\kappa(G) \ge 2$)
+
+Exhaustive enumeration over all $2$-connected $D = 5$ BFS layer profiles confirms **zero counterexamples** for $n = 10, 11, 12$:
+
+- **$n = 10$** (`1` profile `(2,2,2,2,1)`): `5,488` valid realizations checked with exact eigenvalues (`1.28s`), $\max \operatorname{gap}(D^L) = -5.000390$, $\max \operatorname{gap}(D^Q) = -6.550786$.
+- **$n = 11$** (`5` profiles, `0.29s` C++): `1,372,224` valid realizations checked; `4` profiles had `cs_pass = 0`, and `(2,2,2,2,2)` (`27,440` valid realizations, `8` with `cs_pass > 0`) checked with exact eigenvalues (`8.45s`) gave $\max \operatorname{gap}(D^L) = -6.630781$ and $\max \operatorname{gap}(D^Q) = -9.761108$.
+- **$n = 12$** (`15` profiles, `76.51s` C++): `358,438,640` valid realizations checked, **`cs_pass = 0`** (`max_W = 197`, $\max(Q - Q_{\text{req}}) = -72$).
+
+Thus Brouwer $D^L(G)$ under $(D = 5, \kappa(G) \ge 2)$ is closed for $n \le 12$ and $n \ge 21$, leaving $n \in [13, 20]$ open (where multi-core SA on $n \in [13, 16]$ found zero violations, with $\max \operatorname{gap}(D^L) \le -14.88$).

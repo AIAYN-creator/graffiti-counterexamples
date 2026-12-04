@@ -73,6 +73,38 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 - **Regular `burning ≤ slater + 1`:** Formally proved in Lean 4 for all finite $r$-regular graphs via maximal 2-packings ([`BurningSlater.lean`](lean_spectral/LeanSpectral/BurningSlater.lean)).
 - **Degenerate AutoGraphForge Conjectures (`664` conjectures):** Exact closed-form evaluation (`Fraction` arithmetic up to $n = 20{,}000$) over `cograph ∧ tree`, `claw_free ∧ tree`, `eulerian ∧ subcubic`, and `cograph ∧ cubic` ([`search/agf_degen/`](search/agf_degen/)): `660` hold throughout, `4` refuted (`e1edb4ba`, `b2dcf079`, `4df337b2`, `45c400af`).
 
+## Verification Boundary
+
+Each result in this repository is closed in one of two ways: **machine-checked in Lean 4** or **computationally closed** by external solvers / exhaustive enumeration. A closure is called "Lean" only when every step down to the conclusion is a Lean theorem.
+
+### Machine-checked (Lean 4)
+
+All modules in `lean/` and `lean_spectral/` compile with `lake build` with zero `sorry`, `admit`, or `native_decide`; `#print axioms` in [`LeanSpectral.lean`](lean_spectral/LeanSpectral.lean) reports only `[propext, Classical.choice, Quot.sound]`.
+
+| Module | What is proved |
+| --- | --- |
+| [`lean/`](lean/) (Mathlib-free) | Graph data, Wiener indices, orthogonality, exact integer Rayleigh quotients, and combinatorial AGF/TxGraffiti certificates. |
+| [`KyFan.lean`](lean_spectral/LeanSpectral/KyFan.lean) | Ky Fan's variational principle (`kyfan_sum_rayleigh_le`, `rayleigh_le_eigenvalues₀_zero`). |
+| [`lean_spectral/LeanSpectral/Spectral/`](lean_spectral/LeanSpectral/Spectral/) | The 8 Brouwer $D^L$ / $D^Q$ eigenvalue-sum refutations across $D \in \{3, 4, 5\}$. |
+| [`BurningSlater.lean`](lean_spectral/LeanSpectral/BurningSlater.lean), [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) | `burning ≤ slater + 1` for regular graphs, and the 5 GraphCalc domination/burning refutations. |
+| [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean), [`RevRefutations.lean`](lean_spectral/LeanSpectral/RevRefutations.lean), [`SmallTreeRefutations.lean`](lean_spectral/LeanSpectral/SmallTreeRefutations.lean), [`SmallCubicRefutations.lean`](lean_spectral/LeanSpectral/SmallCubicRefutations.lean) | Representative AutoGraphForge refutations (narrow, reverse, small-tree `T₁₀`, and 14-vertex cubic `Q₁₄`), each with its witness graph and exact invariant values. |
+| [`BrouwerSpectralBounds.lean`](lean_spectral/LeanSpectral/BrouwerSpectralBounds.lean) | General spectral inequalities behind the Brouwer closures: 2- and 3-block Cauchy–Schwarz (`two_block`, `three_block`, and `_explicit` forms) and the $2\times 2$ Rayleigh–Ritz bound on $\operatorname{span}(\mathbf{1}, x)$ (`rayleigh_ritz_rowsum_eigenvalue`). |
+| [`BrouwerGraphBounds.lean`](lean_spectral/LeanSpectral/BrouwerGraphBounds.lean) | General distance inequalities: $d^2 \le Dd - (D-1) + (D-1)[d=D]$ and its sum over pairs (`sum_dist_sq_le_diam`); disjoint radius-$\lfloor (D-1)/2 \rfloor$ balls around a clique of $G^{[D]}$ and Turán edge bound (`distGraph_card_edgeFinset_le`); transmissions `Tr(v) ≥ 2n - 2 - Δ`, Lipschitz `Tr(u) ≤ Tr(v) + (n - 2)·d(u,v)`, sorted gaps `x_{j+1} - x_j ≤ n - 2`, and for 2-connected graphs `x_{j+2} - x_j ≤ n - 2`. |
+
+**Stated as hypotheses in Lean, not proved there:**
+- $(x - \bar{t}\mathbf{1})^T D^Q (x - \bar{t}\mathbf{1}) \ge c\cdot V$ (e.g. $c = n - 2$) in `rayleigh_ritz_rowsum_eigenvalue`.
+- The ball-size lower bound $|B_r(u)| \ge m$ (`hball`). Under $\kappa \ge 2$ it gives $m = 2r + 1$ (requiring Menger-type cycle arguments not yet in Mathlib). For $D = 5$ ($r = 2$) this yields $|B_2(u)| \ge 5$, as used in the $D = 5$ closure; for $D = 4$ ($r = 1$) it gives only $3$ ($C_8$ is $2$-connected with diam $4$ and $|B_1(u)| = 3$, so no $\lfloor n/4 \rfloor$ clique bound follows from balls).
+- Restricting Turán from all of $V$ to $V_D$ ($\operatorname{ex}(|V_D|, K_{\lfloor n/D \rfloor + 1})$).
+
+### Computationally closed (C++ / HiGHS MILP / CaDiCaL SAT)
+
+These closures rely on solver output or exhaustive enumeration and are **not** Lean-checked:
+- **Brouwer $D^Q / D^L$, $D = 3$:** Exhaustive `graph8c`/`graph9c` sweeps and $n = 10$ SAT (`e(G^[3]) ≥ 21` UNSAT, CaDiCaL).
+- **Brouwer $D^Q$, $D = 4, \kappa \ge 2$:** Exhaustive C++ enumeration ($n \le 12$) + HiGHS MILP over the Lean-checked bounds ($n \in [13, 15]$) + classical Brouwer ($n \ge 16$).
+- **Brouwer $D^L$, $D = 4, \kappa \ge 2$:** Same pipeline; `(13, 8)` and `(14, 8)` via set-boundary Lipschitz MILP (`(13,6)`, `(13,7)`, `(14,7)` open).
+- **Brouwer $D^L$, $D = 5$:** Exhaustive C++ ($n \le 12$), Turán + Lipschitz + per-vertex MILP (`(13,9)`, `(14,5)`, `(15,10)`, `(18,11)`), and Cauchy–Schwarz ($n \ge 21$); `32` pairs open in $n \in [13, 20]$.
+- **AutoGraphForge sweeps (`search/agf_degen/`):** Exact `Fraction` arithmetic up to $n = 20{,}000$, and exhaustive small-graph sweeps (trees $n \le 14$, connected cubic graphs $n \le 14$ matched against OEIS A002851) cross-validated against `gc_brute`.
+
 ## Active Open Research Lines
 
 1. **TXG-2020 ($r \ge 4$):** $i(G) \le \mu^*(G)$ for connected $r$-regular graphs ($r=3$ refuted in 2026; **$r \ge 4$ open**). Attacking $r=4$ via `(4,B3)-CNF` + exact $U$-blocking lemma SAT/CEGAR ([`search/txg2020_r4_cegar.py`](search/txg2020_r4_cegar.py)).

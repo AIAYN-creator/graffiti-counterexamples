@@ -8,6 +8,10 @@ import LeanSpectral.BurningSlater
 import LeanSpectral.GraphCalcDom
 import LeanSpectral.NarrowRefutations
 import LeanSpectral.RevRefutations
+import LeanSpectral.SmallTreeRefutations
+import LeanSpectral.SmallCubicRefutations
+import LeanSpectral.BrouwerSpectralBounds
+import LeanSpectral.BrouwerGraphBounds
 
 #print axioms LeanSpectral.Brouwer_DQ_Tadpole33.brouwer_dq_refuted
 #print axioms LeanSpectral.Brouwer_DL_Barbell33.brouwer_dl_refuted
@@ -41,3 +45,29 @@ import LeanSpectral.RevRefutations
 #print axioms LeanSpectral.RevRefutations.refutes_9d723793
 #print axioms LeanSpectral.RevRefutations.refutes_6b0b46e9
 #print axioms LeanSpectral.RevRefutations.refutes_5df4c760
+#print axioms LeanSpectral.SmallTreeRefutations.refutes_fc9f0a3c
+#print axioms LeanSpectral.SmallTreeRefutations.refutes_7b070024
+#print axioms LeanSpectral.SmallCubicRefutations.refutes_2de9139e
+#print axioms LeanSpectral.BrouwerSpectralBounds.two_block
+#print axioms LeanSpectral.BrouwerSpectralBounds.two_block_explicit
+#print axioms LeanSpectral.BrouwerSpectralBounds.three_block
+#print axioms LeanSpectral.BrouwerSpectralBounds.three_block_explicit
+#print axioms LeanSpectral.BrouwerSpectralBounds.two_by_two_le
+#print axioms LeanSpectral.BrouwerSpectralBounds.rayleigh_ritz_pair
+#print axioms LeanSpectral.BrouwerSpectralBounds.rayleigh_ritz_rowsum
+#print axioms LeanSpectral.BrouwerSpectralBounds.rayleigh_ritz_rowsum_eigenvalue
+#print axioms LeanSpectral.BrouwerGraphBounds.sq_le_with_excess
+#print axioms LeanSpectral.BrouwerGraphBounds.sq_le_D5
+#print axioms LeanSpectral.BrouwerGraphBounds.sum_dist_sq_le
+#print axioms LeanSpectral.BrouwerGraphBounds.sum_dist_sq_le_diam
+#print axioms LeanSpectral.BrouwerGraphBounds.ball_disjoint_of_dist_eq
+#print axioms LeanSpectral.BrouwerGraphBounds.card_mul_le_of_ball
+#print axioms LeanSpectral.BrouwerGraphBounds.distGraph_cliqueFree
+#print axioms LeanSpectral.BrouwerGraphBounds.distGraph_card_edgeFinset_le
+#print axioms LeanSpectral.BrouwerGraphBounds.trans_ge
+#print axioms LeanSpectral.BrouwerGraphBounds.trans_adj
+#print axioms LeanSpectral.BrouwerGraphBounds.trans_lipschitz
+#print axioms LeanSpectral.BrouwerGraphBounds.trans_le_of_center
+#print axioms LeanSpectral.BrouwerGraphBounds.trans_gap
+#print axioms LeanSpectral.BrouwerGraphBounds.sorted_trans_succ_le
+#print axioms LeanSpectral.BrouwerGraphBounds.sorted_trans_add_two_le

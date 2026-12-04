@@ -31,3 +31,16 @@ Exhaustive enumeration over all $2$-connected $D = 5$ BFS layer profiles confirm
 - **$n = 12$** (`15` profiles, `76.51s` C++): `358,438,640` valid realizations checked, **`cs_pass = 0`** (`max_W = 197`, $\max(Q - Q_{\text{req}}) = -72$).
 
 Thus Brouwer $D^L(G)$ under $(D = 5, \kappa(G) \ge 2)$ is closed for $n \le 12$ and $n \ge 21$, leaving $n \in [13, 20]$ open (where multi-core SA on $n \in [13, 16]$ found zero violations, with $\max \operatorname{gap}(D^L) \le -14.88$).
+
+## 5. Analytical Cauchy–Schwarz + $m_5$ Reductions on $n \in [13, 20]$
+
+Combining $P_5^L(n, r) > 0$, the trace bounds $m_5 \ge \binom{r+1}{2} - P_5^L + 1$ and $m_4 + 2m_5 \ge r(r+1) - P_5^L + 1$, the structural $m_5$ bounds ($8m_5 \le 2W - n(n+11) - k_0(\max(4, n-\Delta)-12)$ and $2m_5 \le \max(0, n-7-\Delta) + \Delta\max(0, n-5-\max(4,\Delta)) + (n-1-\Delta)(n-9)$), and the BFS layer transmission ceilings from $v^*$ ($v^*$, $L_1(v^*)$, $L_2(v^*)$) plus $k_0$ ($d_5=0$) coupling closes **all** high-$r$ pairs (`(13, 10)`, `(14, 10..11)`, `(15, 11..12)`, `(16, 11..13)`, `(17, 11..14)`, `(18, 12..15)`, `(19, 12..16)`, `(20, 12..16)`), leaving only the following $r$-ranges open in $n \in [13, 20]$:
+
+- $n = 13$: $r \in \{5, 6, 7, 8, 9\}$
+- $n = 14$: $r \in \{5, 6, 7, 8, 9\}$
+- $n = 15$: $r \in \{6, 7, 8, 9, 10\}$
+- $n = 16$: $r \in \{6, 7, 8, 9, 10\}$
+- $n = 17$: $r \in \{7, 8, 9, 10\}$
+- $n = 18$: $r \in \{7, 8, 9, 10, 11\}$
+- $n = 19$: $r \in \{8, 9, 10, 11\}$
+- $n = 20$: $r \in \{9, 10, 11\}$ (with $m_5 \ge 41, 46, 59$, $m_4 + 2m_5 \ge 86, 101, 125$, $\Delta \le 13$, $k_0 \le 10$)

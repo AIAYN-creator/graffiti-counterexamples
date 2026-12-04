@@ -56,6 +56,7 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`362e6355`** | `(claw_free ∧ triangle_free) ⇒ γ_oc ≤ (7/4)γ_t` | **$P_{20}$** ($\gamma_{oc}=18 > 17.5, \gamma_t \le 10$) | [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean) |
 | **`fa7f6f9d`** | `(bipartite ∧ cograph) ⇒ Z_+ ≤ γ_r3` | **$K_{7,7}$** ($Z_+ = 7 > 6, \gamma_{r3} \le 6$) | [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean) |
 | **`2ebcc03f`** | `(bipartite ∧ cograph) ⇒ Z ≤ (2/3)Z_2 + 16/3` | **$K_{1,16}$** ($Z = 15 > 44/3, Z_2 \le 14$) | [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean) |
+| **`079a9fcc` / `8e703e05` / `9d723793` / `6b0b46e9` / `5df4c760`** | Reverse implications (`ineq ⇒ ¬tree / ¬connected / ¬eulerian`; 5 Lean certs out of 95 verified refutations) | **$P_{88}, P_{52}, K_{17}, K_{1,15}, K_{2,12}$** (e.g. `4δ < Z_2 ⇒ ¬eulerian` refuted by $K_{2,12}$) | [`RevRefutations.lean`](lean_spectral/LeanSpectral/RevRefutations.lean) |
 
 #### 3. TxGraffiti (`arXiv:2507.17780`)
 

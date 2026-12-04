@@ -334,6 +334,130 @@ theorem sorted_trans_add_two_le (h2 : IsTwoConnected G) (σ : Fin (Fintype.card 
     have := hmono (show (⟨j + 2, hj⟩ : Fin _) ≤ i₂ from hi₂')
     simp only at this; omega
 
+/-! ### Refined Lipschitz bound and the transmission ceiling `Tr(v) ≤ D·n − D²` -/
+
+/-- **Refined Lipschitz:** if `u ~ v` and `u` has another neighbour `w ≠ v`, then
+`Tr(u) + 3 ≤ Tr(v) + n`, i.e. `Tr(u) − Tr(v) ≤ n − 3`. (At `w`: `d(u,w) = 1 ≤ d(v,w)`.) -/
+theorem trans_adj_refined (hconn : G.Connected) {u v w : V} (h : G.Adj u v) (hw : G.Adj u w)
+    (hwv : w ≠ v) : trans G u + 3 ≤ trans G v + Fintype.card V := by
+  have hwu : w ≠ u := hw.ne.symm
+  have key : ∀ x, G.dist u x + (if x = u then 2 else 0) + (if x = w then 1 else 0) ≤ G.dist v x + 1 := by
+    intro x
+    by_cases hxu : x = u
+    · subst hxu
+      simp [Ne.symm hwu, (dist_eq_one_iff_adj).2 h.symm]
+    by_cases hxw : x = w
+    · subst hxw
+      have := hconn.pos_dist_of_ne (Ne.symm hwv)
+      simp [hxu, (dist_eq_one_iff_adj).2 hw]; omega
+    · simp only [hxu, hxw, ↓reduceIte, add_zero]
+      have := hconn.dist_triangle (u := u) (v := v) (w := x)
+      rw [(dist_eq_one_iff_adj).2 h] at this; omega
+  have hs := sum_le_sum fun x (_ : x ∈ univ) => key x
+  simp only [sum_add_distrib, sum_ite_eq', mem_univ, ↓reduceIte, sum_const, card_univ, smul_eq_mul,
+    mul_one] at hs
+  unfold trans; omega
+
+/-- `Tr(u) ≤ Tr(v*) + (n − 3)` for a neighbour `u` of `v*` of degree at least `2`. -/
+theorem trans_le_of_adj_center [DecidableRel G.Adj] (hconn : G.Connected) {vstar u : V}
+    (h : G.Adj u vstar) (hdeg : 2 ≤ G.degree u) : trans G u + 3 ≤ trans G vstar + Fintype.card V := by
+  obtain ⟨w, hw, hwv⟩ := exists_mem_ne (s := G.neighborFinset u)
+    (by rw [card_neighborFinset_eq_degree]; omega) vstar
+  exact trans_adj_refined G hconn h ((mem_neighborFinset _ _ _).1 hw) hwv
+
+omit [Fintype V] [DecidableEq V] in
+/-- The vertex before the end of a geodesic: if `d(v, w) = m + 1` there is `z ~ w` with `d(v, z) = m`. -/
+theorem exists_adj_dist_pred (hconn : G.Connected) {v w : V} {m : ℕ} (hw : G.dist v w = m + 1) :
+    ∃ z, G.Adj w z ∧ G.dist v z = m := by
+  obtain ⟨p, hp⟩ := hconn.exists_walk_length_eq_dist w v
+  rw [dist_comm, hw] at hp
+  cases p with
+  | nil => simp at hp
+  | cons h q =>
+    rename_i z
+    refine ⟨z, h, ?_⟩
+    have h1 : G.dist z v ≤ m := by have := dist_le q; simp at hp; omega
+    have h2 := hconn.dist_triangle (u := w) (v := z) (w := v)
+    rw [(dist_eq_one_iff_adj).2 h, dist_comm (u := w), hw] at h2
+    rw [dist_comm]; omega
+
+omit [DecidableEq V] in
+theorem mem_ball {u w : V} {r : ℕ} : w ∈ ball G u r ↔ G.dist u w ≤ r := by simp [ball]
+
+/-- **Ball growth (2-connected):** if two distinct vertices lie at distance `> k` from `v`, then
+`|B_{k+1}(v)| ≥ |B_k(v)| + 2`. -/
+theorem card_ball_succ (h2 : IsTwoConnected G) {v b₁ b₂ : V} {k : ℕ} (hb : b₁ ≠ b₂)
+    (hb₁ : k < G.dist v b₁) (hb₂ : k < G.dist v b₂) :
+    (ball G v k).card + 2 ≤ (ball G v (k + 1)).card := by
+  have hconn := h2.2.1
+  obtain ⟨y₁, y₂, hne, hy₁, hy₂, ⟨x₁, hx₁, h₁⟩, x₂, hx₂, h₂⟩ := two_outside_nbrs G h2
+    (A := ball G v k) ⟨v, (mem_ball G).2 (by simp)⟩ (b₁ := b₁) (b₂ := b₂)
+    (by rw [mem_ball]; omega) (by rw [mem_ball]; omega) hb
+  have step : ∀ {x y}, x ∈ ball G v k → G.Adj x y → y ∈ ball G v (k + 1) := by
+    intro x y hx hxy
+    rw [mem_ball] at hx ⊢
+    have := hconn.dist_triangle (u := v) (v := x) (w := y)
+    rw [(dist_eq_one_iff_adj).2 hxy] at this; omega
+  have hsub : insert y₁ (insert y₂ (ball G v k)) ⊆ ball G v (k + 1) := by
+    intro x hx
+    simp only [mem_insert] at hx
+    rcases hx with rfl | rfl | hx
+    · exact step hx₁ h₁
+    · exact step hx₂ h₂
+    · rw [mem_ball] at hx ⊢; omega
+  have := card_le_card hsub
+  rw [card_insert_of_notMem (by simp [hne, hy₁]), card_insert_of_notMem hy₂] at this
+  omega
+
+/-- If `d(v, w) = D`, then `|B_k(v)| ≥ 2k + 1` for every `k ≤ D − 1` (2-connected). -/
+theorem card_ball_ge (h2 : IsTwoConnected G) {v w : V} {D : ℕ} (hw : G.dist v w = D) :
+    ∀ k, k + 1 ≤ D → 2 * k + 1 ≤ (ball G v k).card := by
+  intro k hk
+  induction k with
+  | zero =>
+    simp only [mul_zero, zero_add, one_le_card]
+    exact ⟨v, (mem_ball G).2 (by simp)⟩
+  | succ k ih =>
+    obtain ⟨z, hz, hzd⟩ := exists_adj_dist_pred G h2.2.1 (v := v) (w := w) (m := D - 1) (by omega)
+    have := card_ball_succ G h2 hz.ne (v := v) (b₁ := w) (b₂ := z) (k := k) (by omega) (by omega)
+    have := ih (by omega)
+    omega
+
+omit [DecidableEq V] in
+/-- Layer-cake identity: if `d(v, ·) ≤ D` everywhere, `Tr(v) + ∑_{k<D} |B_k(v)| = D·n`. -/
+theorem trans_add_sum_ball (v : V) {D : ℕ} (hD : ∀ x, G.dist v x ≤ D) :
+    trans G v + ∑ k ∈ range D, (ball G v k).card = D * Fintype.card V := by
+  have pt : ∀ x, G.dist v x + ∑ k ∈ range D, (if G.dist v x ≤ k then 1 else 0) = D := by
+    intro x
+    rw [sum_boole, range_eq_Ico, Ico_filter_le, Nat.card_Ico, Nat.cast_id]
+    have := hD x; simp only [zero_le, max_eq_right]; omega
+  have hb : ∀ k, (ball G v k).card = ∑ x, if G.dist v x ≤ k then 1 else 0 := by
+    intro k; rw [sum_boole, Nat.cast_id]; rfl
+  simp_rw [hb]
+  rw [sum_comm, trans, ← sum_add_distrib, sum_congr rfl fun x _ => pt x, sum_const, card_univ,
+    smul_eq_mul, mul_comm]
+
+/-- **Transmission ceiling (2-connected):** if every vertex is within distance `D` of `v` and some vertex is
+at distance exactly `D`, then `Tr(v) + D² ≤ D·n`. -/
+theorem trans_add_sq_le (h2 : IsTwoConnected G) {v w : V} {D : ℕ} (hD : ∀ x, G.dist v x ≤ D)
+    (hw : G.dist v w = D) : trans G v + D ^ 2 ≤ D * Fintype.card V := by
+  have hsum : D ^ 2 ≤ ∑ k ∈ range D, (ball G v k).card := by
+    have hodd : ∀ m, ∑ k ∈ range m, (2 * k + 1) = m ^ 2 := by
+      intro m; induction m with
+      | zero => simp
+      | succ m ih => rw [sum_range_succ, ih]; ring
+    rw [← hodd]
+    exact sum_le_sum fun k hk => card_ball_ge G h2 hw k (by simp at hk; omega)
+  have := trans_add_sum_ball G v hD
+  omega
+
+/-- **`D = 5`:** `Tr(v) ≤ 5n − 25` for a vertex of eccentricity `5` in a 2-connected graph. The hypothesis
+`κ ≥ 2` is needed: with only `deg ≥ 2` the bound fails (`v ~ a, b`; `a, b ~ c`; path `c d e f`: `n = 7`,
+`Tr(v) = 16 > 10`). -/
+theorem trans_le_D5 (h2 : IsTwoConnected G) {v w : V} (hD : ∀ x, G.dist v x ≤ 5) (hw : G.dist v w = 5) :
+    trans G v + 25 ≤ 5 * Fintype.card V := by
+  simpa using trans_add_sq_le G h2 hD hw
+
 end graph
 
 end LeanSpectral.BrouwerGraphBounds

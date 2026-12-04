@@ -138,4 +138,99 @@ theorem refutes_fc9f0a3c : totalDominationNumber T10 < matchingNumber T10 ∧ T1
 theorem refutes_7b070024 : totalDominationNumber T10 < vertexCoverNumber T10 ∧ T10.IsTree :=
   ⟨by have := totalDomination_T10_le; have := vertexCover_T10_ge; omega, T10_isTree⟩
 
+/-! ## Two more trees from the `n = 16, 17` sweeps (witness-only certificates)
+
+* `6fceba93` : `(7/8)·roman_domination_number < matching_number ⇒ ¬tree`. `T₁₆` (graph6 `OpCGGQ?O??_@?@??_?G?O`)
+  has `γ_R ≤ 9` and `ν ≥ 8` (in fact `γ_R = 9`, `ν = 8`): `63/8 < 8`.
+* `cb9c78f3` : `(17/12)·two_rainbow_domination_number − 5/6 < annihilation_number ⇒ ¬tree`. `T₁₇` (graph6
+  `PqD?I?@O??g??@O???I????C`, a spider with seven legs of length 2 at vertex 1 plus the pendant path `1-0-2`) has
+  `γ_{r2} ≤ 9` and annihilation number `≥ 12` (both equalities): `17·9/12 − 5/6 = 143/12 < 12`.
+-/
+
+/-- GraphCalc `annihilation_number`: the largest `k` such that some `k` vertices have degree sum at most `|E|`
+(equivalently, the `k` smallest degrees sum to at most `|E|`). -/
+noncomputable def annihilationNumber {V : Type*} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj] : ℕ :=
+  sSup {k | ∃ S : Finset V, S.card = k ∧ ∑ v ∈ S, G.degree v ≤ G.edgeFinset.card}
+
+theorem le_annihilationNumber {V : Type*} [Fintype V] (G : SimpleGraph V) [DecidableRel G.Adj]
+    {S : Finset V} (hS : ∑ v ∈ S, G.degree v ≤ G.edgeFinset.card) : S.card ≤ annihilationNumber G :=
+  le_csSup ⟨Fintype.card V, fun _ ⟨N, hN, _⟩ => hN ▸ card_le_univ N⟩ ⟨S, rfl, hS⟩
+
+def t16E : List (ℕ × ℕ) :=
+  [(0, 1), (0, 2), (0, 8), (1, 9), (2, 3), (3, 4), (4, 5), (4, 7), (5, 6), (9, 10), (10, 11), (10, 15), (11, 12),
+   (12, 13), (13, 14)]
+
+/-- `T₁₆`, graph6 `OpCGGQ?O??_@?@??_?G?O`. -/
+abbrev T16 : SimpleGraph (Fin 16) := ofEdges 16 t16E
+
+theorem T16_isTree : T16.IsTree := by
+  rw [isTree_iff_connected_and_card]
+  refine ⟨connected_of_parent T16 (by decide +kernel), ?_⟩
+  have hs := sum_degrees_eq_twice_card_edges T16
+  have hsum : ∑ v, T16.degree v = 30 := by decide +kernel
+  rw [Nat.card_eq_fintype_card, Nat.card_eq_fintype_card, ← edgeFinset_card, Fintype.card_fin]
+  omega
+
+/-- The Roman function with value `2` on `{0, 4, 10, 13}` and `1` on `{6}`: weight `9`. -/
+def romanT16 (v : Fin 16) : ℕ := if v = 0 ∨ v = 4 ∨ v = 10 ∨ v = 13 then 2 else if v = 6 then 1 else 0
+
+theorem roman_T16_le : romanNumber T16 ≤ 9 :=
+  Nat.sInf_le ⟨romanT16, by unfold IsRDF; decide +kernel, by decide +kernel⟩
+
+theorem matching_T16_ge : 8 ≤ matchingNumber T16 := by
+  have h : IsMatching T16 {((0 : Fin 16), (8 : Fin 16)), (1, 9), (2, 3), (4, 7), (5, 6), (10, 15), (11, 12),
+      (13, 14)} := by
+    unfold IsMatching; decide +kernel
+  have := le_matchingNumber T16 h
+  rwa [show ({((0 : Fin 16), (8 : Fin 16)), (1, 9), (2, 3), (4, 7), (5, 6), (10, 15), (11, 12), (13, 14)} :
+    Finset (Fin 16 × Fin 16)).card = 8 from by decide] at this
+
+/-- `6fceba93` refuted: `T₁₆` satisfies `(7/8)·γ_R < ν` and is a tree. -/
+theorem refutes_6fceba93 : (7 / 8 : ℚ) * romanNumber T16 < matchingNumber T16 ∧ T16.IsTree := by
+  refine ⟨?_, T16_isTree⟩
+  have h1 : (romanNumber T16 : ℚ) ≤ 9 := by exact_mod_cast roman_T16_le
+  have h2 : (8 : ℚ) ≤ matchingNumber T16 := by exact_mod_cast matching_T16_ge
+  linarith
+
+def t17E : List (ℕ × ℕ) :=
+  [(0, 1), (0, 2), (1, 3), (1, 5), (1, 7), (1, 9), (1, 11), (1, 13), (1, 15), (3, 4), (5, 6), (7, 8), (9, 10),
+   (11, 12), (13, 14), (15, 16)]
+
+/-- `T₁₇`, graph6 `PqD?I?@O??g??@O???I????C`. -/
+abbrev T17 : SimpleGraph (Fin 17) := ofEdges 17 t17E
+
+theorem T17_isTree : T17.IsTree := by
+  rw [isTree_iff_connected_and_card]
+  refine ⟨connected_of_parent T17 (by decide +kernel), ?_⟩
+  have hs := sum_degrees_eq_twice_card_edges T17
+  have hsum : ∑ v, T17.degree v = 32 := by decide +kernel
+  rw [Nat.card_eq_fintype_card, Nat.card_eq_fintype_card, ← edgeFinset_card, Fintype.card_fin]
+  omega
+
+theorem T17_card_edges : T17.edgeFinset.card = 16 := by
+  have hs := sum_degrees_eq_twice_card_edges T17
+  have hsum : ∑ v, T17.degree v = 32 := by decide +kernel
+  omega
+
+/-- 2-rainbow function: colour `0` on vertex `1`, colour `1` on the eight leaves `2, 4, …, 16`; weight `9`. -/
+def rbT17 (v : Fin 17) : Option (Fin 2) :=
+  if v = 1 then some 0 else if v.val % 2 = 0 ∧ v ≠ 0 then some 1 else none
+
+theorem rainbow_T17_le : rainbowNumber T17 2 ≤ 9 :=
+  Nat.sInf_le ⟨rbT17, by unfold IsRainbow; decide +kernel, by decide +kernel⟩
+
+/-- The eight leaves and the degree-2 vertices `0, 3, 5, 7` have degree sum `16 = |E|`. -/
+theorem annihilation_T17_ge : 12 ≤ annihilationNumber T17 := by
+  have h := le_annihilationNumber T17 (S := ({0, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16} : Finset (Fin 17)))
+    (by rw [T17_card_edges]; decide +kernel)
+  rwa [show (({0, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 16} : Finset (Fin 17))).card = 12 from by decide] at h
+
+/-- `cb9c78f3` refuted: `T₁₇` satisfies `(17/12)·γ_{r2} − 5/6 < annihilation_number` and is a tree. -/
+theorem refutes_cb9c78f3 :
+    (17 / 12 : ℚ) * rainbowNumber T17 2 + (-5 / 6) < annihilationNumber T17 ∧ T17.IsTree := by
+  refine ⟨?_, T17_isTree⟩
+  have h1 : (rainbowNumber T17 2 : ℚ) ≤ 9 := by exact_mod_cast rainbow_T17_le
+  have h2 : (12 : ℚ) ≤ annihilationNumber T17 := by exact_mod_cast annihilation_T17_ge
+  linarith
+
 end LeanSpectral.SmallTreeRefutations

@@ -75,3 +75,13 @@ and 3-block Cauchy–Schwarz:
 - **$n \ge 16$**: closed analytically ($P_4^Q(n, k) \le -4$).
 
 Hence **Brouwer $D^Q(G)$ holds unconditionally for all $2$-connected diameter-$4$ graphs of every order $n \ge 3$** (lowering the literature threshold from $n \ge 226$ in Zhang–Wang–Miao 2026 to all $n$).
+
+## 8. Brouwer $D^L(G)$ under $(D = 4, \kappa(G) \ge 2)$ — **100% Closed for ALL $n \ge 3$** (Theorem E)
+
+The final 3 open pairs **`(13, 6)`**, **`(13, 7)`**, and **`(14, 7)`** of $D^L(G)$ ($D = 4, \kappa \ge 2$) are closed analytically by **Theorem E** (contributed by Víctor, verified with exact `Fraction` arithmetic via `summary.py` / `lemmacheck.py`):
+- **Ball-inclusion + 2-connectivity layer bounds (L5):** around a minimum-transmission vertex $c$, $b_k(u) \ge |B_{k-i}(c)| + 2(2i - k - 1)$ (when $2i - k \ge 1$) for $u \in L_i(c)$.
+- **Sibling/parent coupling (L6):** assigning each $w \in L_2(c)$ a parent $p \in L_1(c)$ with $c_p$ children tightens $b_1(p), b_2(p), b_2(w), b_3(w)$.
+- **Edge-Lipschitz (L7):** $|\operatorname{Tr}(u) - \operatorname{Tr}(w)| \le n - 3$ for every edge $uw \in E(G)$ (applied to $c$–$L_1$ and $p$–$L_2$), plus convex per-vertex $\psi(\operatorname{Tr}(v))$ (`2∑ d^2 = 10W - 8N - 4(m_2 + m_3)` with $K(v) \ge \min(\operatorname{Tr}(v) - n + 3, 8)$).
+- **Exact Karamata + max-plus DP:** optimizing over all integer transmission profiles gives `E = CS` (strictly below $Q_{\text{req}}$ across the entire $(T_{n,r}, W_{\max}]$ window) for **all** $r \in \{2, \dots, n - 3\}$ at $n = 12, 13, 14$ (including `(13, 6)`, `(13, 7)`, and `(14, 7)`), with `0` lemma failures on random `2`-connected $D = 4$ graphs (`lemmacheck.py`).
+
+Combined with $n \le 12$ (exhaustive C++), $n = 15$ (CaDiCaL SAT), and $n \ge 16$ (classical Brouwer), **both Brouwer $D^L(G)$ and Brouwer $D^Q(G)$ now hold unconditionally for all $2$-connected diameter-$4$ graphs of every order $n \ge 3$**.

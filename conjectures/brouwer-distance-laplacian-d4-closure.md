@@ -54,3 +54,7 @@ and the classical Brouwer thresholds ($P_4^L(n,r) > 0$, $m_4$ and $m_3 + 2m_4$ l
   - $\Delta(G^{[4]}) \ge 3$ (`10` layer profiles with $|L_4| \in \{3,4,5\}$ and $m_1 \le 39$, `303.91s`): `1,478,711,504` valid realizations checked (`max_W = 174`, $\max(Q - Q_{\text{req}}) = -263.3$, `cs_pass = 0`).
 
 Thus Brouwer $D^L(G)$ under $(D = 4, \kappa(G) \ge 2)$ is now closed for all $n \notin \{13, 14\}$.
+
+## 6. Set-Boundary Lipschitz ($x_{k+2} - x_k \le n - 2$) Closure of $(13, 8)$ and $(14, 8)$
+
+For sorted transmissions $x_1 \le x_2 \le \dots \le x_n$ in any $2$-connected graph, the $k$ smallest vertices have $\ge 2$ neighbors outside, forcing $x_{k+2} - x_k \le n - 2$ for all $1 \le k \le n - 2$. Combined with the $k_0$ ($d_4 = 0$) coupling ($2m_4 \le k_4(n-7)$ where $k_4$ counts vertices with $\operatorname{Tr}(v) \ge n + 8$) and the $v^*, L_1(v^*), L_2(v^*)$ ceilings, exact piecewise-linear MILP closes **$(13, 8)$** ($-12.0$) and **$(14, 8)$** ($-91.7$), leaving **only 3 `(n, r)` pairs open** across all $n \ge 3$: `(13, 6)` (`+130.9`), `(13, 7)` (`+128.6`), and `(14, 7)` (`+129.7`).

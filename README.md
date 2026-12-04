@@ -53,6 +53,9 @@ Systematic counterexample hunting for open automated-conjecture inequalities (**
 | **`227806e7`** | `nontrivial ⇒ γ_dR ≤ (13/4)·residue + 5/2` | **Rook Graph $K_{13} \square K_{13}$** ($n=169, \mathrm{res}=7, \gamma_{dR}=26 > 25.25$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
 | **`b2dcf079` / `4df337b2`** | `(claw_free ∧ tree) ⇒ γ_oc ≤ (11/8)γ_R - 3/4` & `γ_oc ≤ (11/12)γ_dR - 3/4` | **$P_{18}$** ($\gamma_{oc}=16 > 15.75$, $\gamma_R \le 12, \gamma_{dR} \le 18$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
 | **`45c400af`** | `(eulerian ∧ subcubic) ⇒ (1/3)γ_r + 4/3 ≤ burning` | **$C_{59}$** ($\gamma_r=21, \mathrm{burn} \le 8 < 25/3$) | [`GraphCalcDom.lean`](lean_spectral/LeanSpectral/GraphCalcDom.lean) |
+| **`362e6355`** | `(claw_free ∧ triangle_free) ⇒ γ_oc ≤ (7/4)γ_t` | **$P_{20}$** ($\gamma_{oc}=18 > 17.5, \gamma_t \le 10$) | [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean) |
+| **`fa7f6f9d`** | `(bipartite ∧ cograph) ⇒ Z_+ ≤ γ_r3` | **$K_{7,7}$** ($Z_+ = 7 > 6, \gamma_{r3} \le 6$) | [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean) |
+| **`2ebcc03f`** | `(bipartite ∧ cograph) ⇒ Z ≤ (2/3)Z_2 + 16/3` | **$K_{1,16}$** ($Z = 15 > 44/3, Z_2 \le 14$) | [`NarrowRefutations.lean`](lean_spectral/LeanSpectral/NarrowRefutations.lean) |
 
 #### 3. TxGraffiti (`arXiv:2507.17780`)
 

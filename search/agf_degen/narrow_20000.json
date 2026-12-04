@@ -1,0 +1,1524 @@
+{
+ "claw_free∧triangle_free": [
+  {
+   "id": "91614063",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ zero_forcing_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "0ee4e93b",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ power_domination_number ≤ two_forcing_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "f799b678",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ two_rainbow_domination_number ≤ roman_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     6
+    ]
+   }
+  },
+  {
+   "id": "31df9d5c",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ edge_cover_number ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "b70dacd6",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ well_splitting_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "39537b4b",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ two_forcing_number ≤ independent_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     1.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "eb5d69d2",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ independence_number ≤ diameter",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "86d6546d",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ zero_adjacency_eigenvalues_count ≤ independent_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "8667c521",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ order ≤ double_roman_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "759c471d",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ order ≤ three_rainbow_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "03bb32f3",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ edge_cover_number ≤ total_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "d7f1fad5",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ matching_number ≤ radius",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "06017c61",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ restrained_domination_number ≤ three_rainbow_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     2.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "2461ffe3",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ (2 · two_forcing_number) ≤ total_zero_forcing_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "18b62087",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ total_zero_forcing_number ≤ (2 · two_forcing_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "2650ef8a",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ size ≤ (2 · vertex_cover_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "3d912f12",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ connected_zero_forcing_number ≤ minimum_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "9e790636",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ maximum_degree ≤ 2",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "da21fce0",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ restrained_domination_number ≤ (outer_connected_domination_number + 1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     1.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "6c514a36",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ size ≤ (2 · harmonic_index)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.6666666666666666,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "47496b67",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ min_maximal_matching_number ≤ independent_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "763eaf89",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ ((1/3) · order) ≤ slater",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     6
+    ]
+   }
+  },
+  {
+   "id": "14f012d9",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ diameter ≤ (three_rainbow_domination_number + -1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     1.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "c7dc2047",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ outer_connected_domination_number ≤ (three_rainbow_domination_number + -1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     1.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "c8619971",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ ((1/2) · algebraic_connectivity) ≤ well_splitting_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     1.1102230246251565e-16,
+     2
+    ],
+    "C_n": [
+     1.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "f704939e",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ ((1/2) · order) ≤ sub_total_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     4
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "56a4bb6f",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ ((1/2) · size) ≤ harmonic_index",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.3333333333333333,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "acca6328",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ min_maximal_matching_number ≤ harmonic_index",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "362e6355",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ outer_connected_domination_number ≤ ((7/4) · total_domination_number)",
+   "verdict": "refuted",
+   "witness": "P_n n=20",
+   "min_margin": null
+  },
+  {
+   "id": "b43139d9",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ outer_connected_domination_number ≤ ((2 · sub_total_domination_number) + -2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "ed0dbe0b",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ triameter ≤ ((2 · three_rainbow_domination_number) + -2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     2.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "e88c1f88",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ edge_cover_number ≤ (2 · min_maximal_matching_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     1.0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "a9ea02cd",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ triameter ≤ ((4 · two_rainbow_domination_number) + -4)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "5231192e",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ outer_connected_domination_number ≤ ((4 · average_shortest_path_length) + -3)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "a141f011",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ maximum_degree ≤ ((2 · clique_number) + -2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "1f55b023",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ ((4 · maximum_degree) + -4) ≤ triameter",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "fd32da63",
+   "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ (((1/6) · triameter) + (2/3)) ≤ average_shortest_path_length",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  }
+ ],
+ "bipartite∧claw_free": [
+  {
+   "id": "c7afacfe",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (claw_free)) ⇒ independence_number ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "d195451a",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (claw_free)) ⇒ total_zero_forcing_number ≤ restrained_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "24ad383e",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (claw_free)) ⇒ (2 · power_domination_number) ≤ total_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "ef65dde0",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (claw_free)) ⇒ triameter ≤ (2 · diameter)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "f68ffdcc",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (claw_free)) ⇒ ((1/2) · triameter) ≤ diameter",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     3
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "399e7dd8",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (claw_free)) ⇒ (((1/3) · diameter) + (2/3)) ≤ average_shortest_path_length",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "P_n": [
+     0.0,
+     2
+    ],
+    "C_n": [
+     0.0,
+     4
+    ]
+   }
+  }
+ ],
+ "chordal∧regular": [
+  {
+   "id": "bc5feb95",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ domination_number = slater",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "337735ab",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ independent_domination_number = slater",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c3aa6d04",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ burning_number ≤ sub_total_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "db97f7b6",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ independence_number = residue",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "4704c6e4",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ roman_domination_number = two_rainbow_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "2e8b062c",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ power_domination_number ≤ slater",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "3a7ae772",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ domination_number = residue",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "78a4b17e",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ independent_domination_number = residue",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "90a3fd19",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ independence_number = independent_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "0b460f57",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ domination_number = independence_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c8736552",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ power_domination_number ≤ residue",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "d1d450be",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ independence_number = slater",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "74f4bed9",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ power_domination_number ≤ independence_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "5b254f4e",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ 1 ≤ diameter",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "d40c4da0",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ diameter ≤ 1",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "9f8a011b",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ triameter ≤ 3",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "453c3ad2",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (average_degree + 1) = clique_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "3976a3a5",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (spectral_radius + 1) = clique_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     -0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "8f74e710",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (minimum_degree + 1) = clique_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "5601211a",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ two_rainbow_domination_number ≤ ((2/3) · double_roman_domination_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "24ce28f3",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ matching_number ≤ min_maximal_matching_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "a5d01a8e",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ average_degree ≤ (chromatic_number + -1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "15a0ac05",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (chromatic_number + -1) ≤ average_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "44165057",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (clique_number + -1) = average_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c7909cab",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (maximum_degree + 1) = clique_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "01445233",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (clique_number + -1) = spectral_radius",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     -0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "0b069e04",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ ((2 · smallest_adjacency_eigenvalue) + 2) ≤ zero_adjacency_eigenvalues_count",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "711f9d7f",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (((1/2) · roman_domination_number) + 1) ≤ burning_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "6da2c704",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ roman_domination_number ≤ ((2 · burning_number) + -2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c524ba3b",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ minimum_degree ≤ (chromatic_number + -1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "f5cd3773",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (chromatic_number + -1) ≤ minimum_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "fa469892",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (clique_number + -1) = minimum_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "c5d90fc5",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ triameter ≤ ((3 · three_rainbow_domination_number) + -6)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "0f821116",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ maximum_degree ≤ (chromatic_number + -1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "308eb8cc",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (chromatic_number + -1) ≤ maximum_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  },
+  {
+   "id": "ac0d43b5",
+   "statement": "(((nontrivial) ∧ (chordal)) ∧ (regular)) ⇒ (clique_number + -1) = maximum_degree",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": {
+    "K_n": [
+     0.0,
+     2
+    ]
+   }
+  }
+ ],
+ "bipartite∧cograph": [
+  {
+   "id": "fe3111ee",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ radius ≤ 2",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "e28b6989",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ radius ≤ well_splitting_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "3391e9cc",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ vertex_cover_number ≤ independent_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "b55246ff",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ radius ≤ clique_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     2,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "0ca42355",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ sub_total_domination_number ≤ two_rainbow_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "4941fa62",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ power_domination_number ≤ positive_semidefinite_zero_forcing_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "fa7f6f9d",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ positive_semidefinite_zero_forcing_number ≤ three_rainbow_domination_number",
+   "verdict": "refuted",
+   "witness": "K_{7,7}",
+   "min_margin": [
+    -9994.0,
+    [
+     10000,
+     10000
+    ]
+   ]
+  },
+  {
+   "id": "4143fe6a",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ restrained_domination_number ≤ order",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "5af5f842",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ burning_number ≤ (power_domination_number + 1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "ab1a5ec3",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ connected_zero_forcing_number ≤ (two_forcing_number + 2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "5bd632e3",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ maximum_degree ≤ annihilation_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "baf358d4",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ triameter ≤ (2 · vertex_clique_cover_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "7df84de6",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ maximum_degree ≤ edge_cover_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "d0867adc",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ zero_forcing_number ≤ (3 · two_forcing_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "id": "ff0a0e82",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ diameter ≤ (second_largest_adjacency_eigenvalue + 2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "344e8dde",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ diameter ≤ (2 · well_splitting_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "4fb8a54c",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ minimum_degree ≤ vertex_cover_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "2facf026",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ restrained_domination_number ≤ (outer_connected_domination_number + 1)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "f4f48aad",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ radius ≤ (second_largest_adjacency_eigenvalue + 2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "cc93c04b",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ maximum_degree ≤ size",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "8faca37f",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ (burning_number + -1) ≤ power_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "67783485",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ radius ≤ min_maximal_matching_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "e0eb0235",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ matching_number ≤ min_maximal_matching_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "a64ce0e7",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ ((1/2) · algebraic_connectivity) ≤ well_splitting_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "dd76cd31",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ (clique_number + -1) ≤ spectral_radius",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "fe09c865",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ (restrained_domination_number + -1) ≤ outer_connected_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "49dd5a98",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ (((1/2) · total_domination_number) + 1) ≤ sub_total_domination_number",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "fccd450b",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ total_domination_number ≤ ((2 · sub_total_domination_number) + -2)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "6f1cc2c5",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ diameter ≤ (2 · min_maximal_matching_number)",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "d00cc7f3",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ (((1/15) · triameter) + 1) ≤ average_shortest_path_length",
+   "verdict": "true",
+   "witness": null,
+   "min_margin": [
+    0.0,
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "2ebcc03f",
+   "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ zero_forcing_number ≤ (((2/3) · two_forcing_number) + (16/3))",
+   "verdict": "refuted",
+   "witness": "K_{1,16}",
+   "min_margin": [
+    -6662.0,
+    [
+     2,
+     19998
+    ]
+   ]
+  }
+ ]
+}

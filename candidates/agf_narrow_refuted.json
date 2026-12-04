@@ -1,0 +1,47 @@
+[
+  {
+    "id": "362e6355",
+    "block": "claw_free∧triangle_free",
+    "statement": "(((nontrivial) ∧ (claw_free)) ∧ (triangle_free)) ⇒ outer_connected_domination_number ≤ ((7/4) · total_domination_number)",
+    "witness": "P_20",
+    "n": 20,
+    "m": 19,
+    "lhs": 18.0,
+    "rhs": 17.5,
+    "lean": "LeanSpectral.NarrowRefutations.refutes_362e6355",
+    "verified_by": [
+      "narrow.py closed forms",
+      "gc_brute exact"
+    ]
+  },
+  {
+    "id": "fa7f6f9d",
+    "block": "bipartite∧cograph",
+    "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ positive_semidefinite_zero_forcing_number ≤ three_rainbow_domination_number",
+    "witness": "K_7_7",
+    "n": 14,
+    "m": 49,
+    "lhs": 7.0,
+    "rhs": 6.0,
+    "lean": "LeanSpectral.NarrowRefutations.refutes_fa7f6f9d",
+    "verified_by": [
+      "narrow.py closed forms",
+      "gc_brute exact"
+    ]
+  },
+  {
+    "id": "2ebcc03f",
+    "block": "bipartite∧cograph",
+    "statement": "(((nontrivial) ∧ (bipartite)) ∧ (cograph)) ⇒ zero_forcing_number ≤ (((2/3) · two_forcing_number) + (16/3))",
+    "witness": "K_1_16",
+    "n": 17,
+    "m": 16,
+    "lhs": 15.0,
+    "rhs": 14.666667,
+    "lean": "LeanSpectral.NarrowRefutations.refutes_2ebcc03f",
+    "verified_by": [
+      "narrow.py closed forms",
+      "gc_brute exact"
+    ]
+  }
+]

@@ -10,6 +10,8 @@ This document tracks every external theorem or unproven Lean hypothesis used by 
 | **Huang (2026)** (`arXiv:2606.06945`) / **Zhou et al. (2025)** | Baseline Brouwer $D^L$ bounds and $D = 4, \kappa \ge 2$ threshold ($n \ge 56$). | Connected / $2$-connected graphs of bounded diameter. | Literature baseline tightened to all $n \ge 3$ in [`brouwer-distance-laplacian-d4-closure.md`](brouwer-distance-laplacian-d4-closure.md). |
 | **Zhang–Wang–Miao (2026)** / **Alhevaz et al. (2021)** | Baseline Brouwer $D^Q$ bounds and $D = 4, \kappa \ge 2$ threshold ($n \ge 226$). | Connected / $2$-connected graphs of bounded diameter. | Literature baseline tightened to all $n \ge 3$ in [`brouwer-distance-laplacian-d4-closure.md`](brouwer-distance-laplacian-d4-closure.md). |
 
+> **Note on "Theorem E" (original project result, not external literature):** "Theorem E" referenced in the $D = 4$ and $D = 5$ $D^L$ closures is an **original analytical bound developed for this project** (contributed by Víctor and independently verified with exact `Fraction` arithmetic via `summary.py` / `lemmacheck.py`). It combines ball-inclusion layer bounds ($b_k(u) \ge |B_{k-i}(c)| + 2(2i - k - 1)$), parent–sibling coupling in $L_1(c)$–$L_2(c)$, edge-Lipschitz ($|\operatorname{Tr}(u) - \operatorname{Tr}(w)| \le n - 3$), and exact Karamata / max-plus DP optimization over integer transmission vectors.
+
 ## 2. Impact of Declared Lean Gaps
 
 1. **Ball-size lower bound $|B_r(u)| \ge 2r + 1$ for $\kappa \ge 2$:**

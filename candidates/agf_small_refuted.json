@@ -1,0 +1,12502 @@
+[
+  {
+    "id": "0412b879",
+    "statement": "(((2/3) · positive_semidefinite_zero_forcing_number) < power_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:Mb@H?cG@KCCH_GAC_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "positive_semidefinite_zero_forcing_number": "4",
+      "power_domination_number": "3"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "0bd00791",
+    "statement": "(double_roman_domination_number < (((3/5) · triameter) + (6/5))) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "double_roman_domination_number": "11",
+      "triameter": "17"
+    },
+    "hyp_margin": 0.4,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "17e5cf7b",
+    "statement": "((((3/5) · matching_number) + (3/5)) < radius) ⇒ ¬cubic",
+    "witness": "graph6:M@PG@EG`KC?XS?K?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "matching_number": "7",
+      "radius": "5"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "1bcbab91",
+    "statement": "(((1/3) · three_rainbow_domination_number) = positive_semidefinite_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:M@`KAE_SH_@_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "positive_semidefinite_zero_forcing_number": "3",
+      "three_rainbow_domination_number": "9"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "1f2137f5",
+    "statement": "(((3 · positive_semidefinite_zero_forcing_number) + -5) < restrained_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:M_@LAeG@H_E?AC?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "positive_semidefinite_zero_forcing_number": "3",
+      "restrained_domination_number": "5"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "289aa09e",
+    "statement": "((((5/6) · double_roman_domination_number) + (-3/2)) < diameter) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "8",
+      "double_roman_domination_number": "11"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "29a58375",
+    "statement": "((((3/5) · harmonic_index) + (3/5)) < radius) ⇒ ¬cubic",
+    "witness": "graph6:M@PG@EG`KC?XS?K?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "harmonic_index": "7",
+      "radius": "5"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "2d953fb8",
+    "statement": "(((2 · positive_semidefinite_zero_forcing_number) + -1) ≤ outer_connected_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:MB@I@EG@KCE@_OAC_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "5",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "2db22d0c",
+    "statement": "(((1/2) · edge_cover_number) < average_shortest_path_length) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "321/91",
+      "edge_cover_number": "7"
+    },
+    "hyp_margin": 0.027472527472527472,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "2de9139e",
+    "statement": "(power_domination_number < (((1/4) · residue) + (1/4))) ⇒ ¬cubic",
+    "witness": "graph6:MB@I@CG_kAE@_GB?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "1",
+      "residue": "4"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallCubicRefutations.refutes_2de9139e"
+  },
+  {
+    "id": "44bfc7cf",
+    "statement": "(domination_number = (((1/3) · triameter) + -1)) ⇒ ¬cubic",
+    "witness": "graph6:M@`HCeAKI?G@B??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "domination_number": "4",
+      "triameter": "15"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "454f34f4",
+    "statement": "(edge_cover_number < (2 · average_shortest_path_length)) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "321/91",
+      "edge_cover_number": "7"
+    },
+    "hyp_margin": 0.054945054945054944,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "469d58f5",
+    "statement": "(double_roman_domination_number < (((17/6) · domination_number) + (-3/2))) ⇒ ¬cubic",
+    "witness": "graph6:MA`ADEAKG_@`GAB?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "domination_number": "5",
+      "double_roman_domination_number": "12"
+    },
+    "hyp_margin": 0.6666666666666666,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "478d71e2",
+    "statement": "(((1/2) · total_domination_number) = positive_semidefinite_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:MB`KAE_CH?`_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "positive_semidefinite_zero_forcing_number": "3",
+      "total_domination_number": "6"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "4ed9faa4",
+    "statement": "(power_domination_number < (((1/4) · connected_zero_forcing_number) + (1/4))) ⇒ ¬cubic",
+    "witness": "graph6:M?`LCd?OH_E@B??K_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "power_domination_number": "2"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "4fc0fe57",
+    "statement": "(positive_semidefinite_zero_forcing_number < (((1/4) · residue) + (9/4))) ⇒ ¬cubic",
+    "witness": "graph6:M@`KAE_SH_@_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "positive_semidefinite_zero_forcing_number": "3",
+      "residue": "4"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "51e2869b",
+    "statement": "((((1/3) · triameter) + -1) = independent_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:M@`HCeAKI?G@B??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "independent_domination_number": "4",
+      "triameter": "15"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "52046b2e",
+    "statement": "(vertex_clique_cover_number < (((3/8) · triameter) + (-1/8))) ⇒ ¬cubic",
+    "witness": "graph6:M@_LCd?OIG?FK?B?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "triameter": "14",
+      "vertex_clique_cover_number": "5"
+    },
+    "hyp_margin": 0.125,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "57191233",
+    "statement": "(total_zero_forcing_number < (((1/2) · connected_zero_forcing_number) + (3/2))) ⇒ ¬cubic",
+    "witness": "graph6:M@_L@eOBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "total_zero_forcing_number": "5"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "57b9acde",
+    "statement": "(positive_semidefinite_zero_forcing_number ≤ (((1/2) · outer_connected_domination_number) + (1/2))) ⇒ ¬cubic",
+    "witness": "graph6:MB@I@EG@KCE@_OAC_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "5",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "59db7d14",
+    "statement": "((4 · power_domination_number) ≤ connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:M?`LCd?OH_E@B??K_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "power_domination_number": "2"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "5ddf0167",
+    "statement": "((((5/6) · min_maximal_matching_number) + (2/3)) < radius) ⇒ ¬cubic",
+    "witness": "graph6:M@PG@EG`KC?XS?K?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "min_maximal_matching_number": "5",
+      "radius": "5"
+    },
+    "hyp_margin": 0.16666666666666666,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "61e6f1ce",
+    "statement": "(((3 · zero_forcing_number) + -6) < connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:M_?DAeGPH_E@B?B?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "7",
+      "zero_forcing_number": "4"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "650c1d3c",
+    "statement": "(total_domination_number < ((2/3) · two_rainbow_domination_number)) ⇒ ¬cubic",
+    "witness": "graph6:MD@K@EGOI?``K??o_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "total_domination_number": "5",
+      "two_rainbow_domination_number": "8"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "6b2aff21",
+    "statement": "((((6/17) · double_roman_domination_number) + (9/17)) < domination_number) ⇒ ¬cubic",
+    "witness": "graph6:MA`ADEAKG_@`GAB?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "domination_number": "5",
+      "double_roman_domination_number": "12"
+    },
+    "hyp_margin": 0.23529411764705882,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "75f4cd5d",
+    "statement": "((((2/3) · outer_connected_domination_number) + 5) < connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:M`@G@EGBKC?XS?K?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "outer_connected_domination_number": "4"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "763f86cf",
+    "statement": "(power_domination_number < ((2/7) · connected_zero_forcing_number)) ⇒ ¬cubic",
+    "witness": "graph6:M?`LCd?OH_E@B??K_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "power_domination_number": "2"
+    },
+    "hyp_margin": 0.2857142857142857,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "792af2e9",
+    "statement": "(vertex_clique_cover_number ≤ ((3/4) · diameter)) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "8",
+      "vertex_clique_cover_number": "6"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "81d3f2a6",
+    "statement": "(vertex_clique_cover_number < (((3/4) · diameter) + (1/4))) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "8",
+      "vertex_clique_cover_number": "6"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "82157a85",
+    "statement": "(positive_semidefinite_zero_forcing_number < (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ ¬cubic",
+    "witness": "graph6:MB`KAE_CH?`_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "6",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "90330f24",
+    "statement": "(positive_semidefinite_zero_forcing_number < ((3/5) · connected_zero_forcing_number)) ⇒ ¬cubic",
+    "witness": "graph6:MB`KAE_CH?`_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "6",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 0.6,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "9ffa33a6",
+    "statement": "(((5/3) · positive_semidefinite_zero_forcing_number) < total_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:MB`KAE_CH?`_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "positive_semidefinite_zero_forcing_number": "3",
+      "total_zero_forcing_number": "6"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "a05b5967",
+    "statement": "(double_roman_domination_number < (((6/5) · diameter) + (9/5))) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "8",
+      "double_roman_domination_number": "11"
+    },
+    "hyp_margin": 0.4,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "aabb9a74",
+    "statement": "(power_domination_number < ((1/9) · triameter)) ⇒ ¬cubic",
+    "witness": "graph6:MB@I@CG_kAE@_GB?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "1",
+      "triameter": "10"
+    },
+    "hyp_margin": 0.1111111111111111,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ab3946c1",
+    "statement": "((((45/16) · average_shortest_path_length) + (-11/8)) ≤ diameter) ⇒ ¬cubic",
+    "witness": "graph6:MR?M@cG@C@GBB??K_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        9,
+        13
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "237/91",
+      "diameter": "6"
+    },
+    "hyp_margin": 0.05013736263736264,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "b0c3e029",
+    "statement": "(((4/3) · vertex_clique_cover_number) ≤ diameter) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "8",
+      "vertex_clique_cover_number": "6"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "bc13c103",
+    "statement": "((((3/2) · sub_total_domination_number) + 1) < connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "9",
+      "sub_total_domination_number": "5"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "bf0c021d",
+    "statement": "((((5/6) · size) + (-3/2)) < triameter) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "size": "21",
+      "triameter": "17"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ca0e577a",
+    "statement": "(((3/2) · total_domination_number) < two_rainbow_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:MD@K@EGOI?``K??o_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        12
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        13
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "total_domination_number": "5",
+      "two_rainbow_domination_number": "8"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "cb4e3703",
+    "statement": "(((7/10) · total_domination_number) < average_shortest_path_length) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "321/91",
+      "total_domination_number": "5"
+    },
+    "hyp_margin": 0.027472527472527472,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ce1efbc5",
+    "statement": "(((5/3) · positive_semidefinite_zero_forcing_number) < connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:MB`KAE_CH?`_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "6",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "d55a32c5",
+    "statement": "(total_domination_number < (((2/7) · triameter) + (2/7))) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "total_domination_number": "5",
+      "triameter": "17"
+    },
+    "hyp_margin": 0.14285714285714285,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "e2d71abe",
+    "statement": "(((3/2) · double_roman_domination_number) < triameter) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "double_roman_domination_number": "11",
+      "triameter": "17"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "e9a60305",
+    "statement": "(total_domination_number < ((10/7) · average_shortest_path_length)) ⇒ ¬cubic",
+    "witness": "graph6:MD?L@eGBI?G@P??B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "321/91",
+      "total_domination_number": "5"
+    },
+    "hyp_margin": 0.03924646781789639,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ecd7cf5d",
+    "statement": "((((4/3) · positive_semidefinite_zero_forcing_number) + 1) < connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:MB`KAE_CH?`_?o?B_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "6",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "f1ccc034",
+    "statement": "(((3/4) · two_rainbow_domination_number) < radius) ⇒ ¬cubic",
+    "witness": "graph6:M@PG@EG`KC?XS?K?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "radius": "5",
+      "two_rainbow_domination_number": "6"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "f36fa3c7",
+    "statement": "(power_domination_number < (((1/8) · annihilation_number) + (1/4))) ⇒ ¬cubic",
+    "witness": "graph6:MB@I@CG_kAE@_GB?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        10
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "annihilation_number": "7",
+      "power_domination_number": "1"
+    },
+    "hyp_margin": 0.125,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ff162474",
+    "statement": "(zero_forcing_number ≤ (((1/2) · connected_zero_forcing_number) + (1/2))) ⇒ ¬cubic",
+    "witness": "graph6:M_?DAeGPH_E@B?B?_",
+    "n": 14,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "7",
+      "zero_forcing_number": "4"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "06ee9410",
+    "statement": "(domination_number < (((2/5) · diameter) + (3/5))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "9",
+      "domination_number": "4"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallCubicRefutations.refutes_06ee9410"
+  },
+  {
+    "id": "073f8c70",
+    "statement": "(roman_domination_number < (((4/5) · diameter) + (6/5))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "9",
+      "roman_domination_number": "8"
+    },
+    "hyp_margin": 0.4,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "15831830",
+    "statement": "((4 · power_domination_number) < outer_connected_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:ONO?OC??\\??pa?@G_c?A`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "5",
+      "power_domination_number": "1"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "1f30d095",
+    "statement": "(restrained_domination_number < (((2/5) · diameter) + (3/5))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "9",
+      "restrained_domination_number": "4"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "27dd6555",
+    "statement": "((2 · min_maximal_matching_number) < three_rainbow_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:OHgGCEA@GG_XO?C?g?O_B",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "min_maximal_matching_number": "5",
+      "three_rainbow_domination_number": "11"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "2caf0418",
+    "statement": "((4 · power_domination_number) < restrained_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:ONO?OC??\\??pa?@G_c?A`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "1",
+      "restrained_domination_number": "5"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "2ea138f5",
+    "statement": "(independent_domination_number < (((1/5) · triameter) + (2/5))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "independent_domination_number": "4",
+      "triameter": "19"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "2f976d1a",
+    "statement": "(((4 · positive_semidefinite_zero_forcing_number) + -7) < min_maximal_matching_number) ⇒ ¬cubic",
+    "witness": "graph6:OBO??Sc?k_K@`?B?oO?A`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "min_maximal_matching_number": "6",
+      "positive_semidefinite_zero_forcing_number": "3"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "481d91dd",
+    "statement": "(independent_domination_number < (((19/17) · average_shortest_path_length) + (-2/17))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "19/5",
+      "independent_domination_number": "4"
+    },
+    "hyp_margin": 0.12941176470588237,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "48d5e7c6",
+    "statement": "(two_rainbow_domination_number < ((2/3) · three_rainbow_domination_number)) ⇒ ¬cubic",
+    "witness": "graph6:O^??GCC@KOH@A_?O_GG@`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "three_rainbow_domination_number": "11",
+      "two_rainbow_domination_number": "7"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "4ca8945b",
+    "statement": "(well_splitting_number = (((1/3) · power_domination_number) + (2/3))) ⇒ ¬cubic",
+    "witness": "graph6:O@?kCEGBI?G@S?K?_W??X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "4",
+      "well_splitting_number": "2"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "4cbe5849",
+    "statement": "(((3/2) · two_rainbow_domination_number) < three_rainbow_domination_number) ⇒ ¬cubic",
+    "witness": "graph6:O^??GCC@KOH@A_?O_GG@`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        11
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "three_rainbow_domination_number": "11",
+      "two_rainbow_domination_number": "7"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "4df5657e",
+    "statement": "(((2 · power_domination_number) + 1) < well_splitting_number) ⇒ ¬cubic",
+    "witness": "graph6:O?OX?eOWKO?H__O?c_??J",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "2",
+      "well_splitting_number": "6"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "756a456c",
+    "statement": "((((3/2) · zero_forcing_number) + -1) < total_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:O^O?G?C@GS?Fa??O_W?AB",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "total_zero_forcing_number": "7",
+      "zero_forcing_number": "5"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "79107a1a",
+    "statement": "((((5/4) · diameter) + (5/2)) < connected_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:OBAH?eAGY?G@A??Bp??GD",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        14
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "9",
+      "diameter": "5"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "7d924b95",
+    "statement": "(average_shortest_path_length < (((5/11) · positive_semidefinite_zero_forcing_number) + (-4/11))) ⇒ ¬cubic",
+    "witness": "graph6:O?OX?eOWKO?H__O?c_??J",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "34/15",
+      "positive_semidefinite_zero_forcing_number": "6"
+    },
+    "hyp_margin": 0.09696969696969697,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "7f96365d",
+    "statement": "(domination_number < (((19/17) · average_shortest_path_length) + (-2/17))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "19/5",
+      "domination_number": "4"
+    },
+    "hyp_margin": 0.12941176470588237,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "83a49de1",
+    "statement": "(three_rainbow_domination_number < (((5/4) · total_domination_number) + (1/2))) ⇒ ¬cubic",
+    "witness": "graph6:O?OX?eOWKO?H__O?c_??J",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "three_rainbow_domination_number": "10",
+      "total_domination_number": "8"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "86cc7605",
+    "statement": "((((5/2) · roman_domination_number) + -2) < triameter) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "roman_domination_number": "8",
+      "triameter": "19"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "8fc5440b",
+    "statement": "(min_maximal_matching_number < ((1/2) · three_rainbow_domination_number)) ⇒ ¬cubic",
+    "witness": "graph6:OHgGCEA@GG_XO?C?g?O_B",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        5,
+        10
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "min_maximal_matching_number": "5",
+      "three_rainbow_domination_number": "11"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "966b8ee2",
+    "statement": "(restrained_domination_number < (((19/17) · average_shortest_path_length) + (-2/17))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "19/5",
+      "restrained_domination_number": "4"
+    },
+    "hyp_margin": 0.12941176470588237,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "991ac2fa",
+    "statement": "((((51/19) · average_shortest_path_length) + (10/19)) < zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:OBO??Sc?k_K@`?B?oO?A`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        11
+      ],
+      [
+        3,
+        10
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        12
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "287/120",
+      "zero_forcing_number": "7"
+    },
+    "hyp_margin": 0.05394736842105263,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "9d5bcca6",
+    "statement": "(slater < (((2/5) · diameter) + (3/5))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "9",
+      "slater": "4"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallCubicRefutations.refutes_9d5bcca6"
+  },
+  {
+    "id": "9d844b83",
+    "statement": "(radius = ((1/5) · triameter)) ⇒ ¬cubic",
+    "witness": "graph6:OHGKCD?CKO?XOG@?aA?GB",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        15
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        12
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "radius": "3",
+      "triameter": "15"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "9e63fb1e",
+    "statement": "(total_zero_forcing_number < (((1/2) · outer_connected_domination_number) + 1)) ⇒ ¬cubic",
+    "witness": "graph6:ONO?OC??\\??pa?@G_c?A`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "5",
+      "total_zero_forcing_number": "3"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "9f365324",
+    "statement": "(power_domination_number < (((1/2) · well_splitting_number) + (-1/2))) ⇒ ¬cubic",
+    "witness": "graph6:O?OX?eOWKO?H__O?c_??J",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "2",
+      "well_splitting_number": "6"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "a106a63e",
+    "statement": "((outer_connected_domination_number + 4) ≤ total_zero_forcing_number) ⇒ ¬cubic",
+    "witness": "graph6:O@?kCEGBI?G@S?K?_W??X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "4",
+      "total_zero_forcing_number": "8"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "aaf4c87e",
+    "statement": "(independent_domination_number < (((2/5) · diameter) + (3/5))) ⇒ ¬cubic",
+    "witness": "graph6:O@AH?eAGY?G@a?B?i???X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        14
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        4,
+        13
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "9",
+      "independent_domination_number": "4"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "b0fbafea",
+    "statement": "(average_shortest_path_length < (((5/11) · well_splitting_number) + (-4/11))) ⇒ ¬cubic",
+    "witness": "graph6:O?OX?eOWKO?H__O?c_??J",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "34/15",
+      "well_splitting_number": "6"
+    },
+    "hyp_margin": 0.09696969696969697,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "db0d2354",
+    "statement": "(radius = (((1/3) · outer_connected_domination_number) + (1/3))) ⇒ ¬cubic",
+    "witness": "graph6:O^o?G?C@GS?E?o?O_GG?X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        10
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        9,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "8",
+      "radius": "3"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "e0753830",
+    "statement": "(independence_number < (((3/4) · connected_zero_forcing_number) + (-5/4))) ⇒ ¬cubic",
+    "witness": "graph6:O@?kCEGBI?G@S?K?_W??X",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        3,
+        12
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        9
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        7,
+        14
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "10",
+      "independence_number": "6"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ebf10195",
+    "statement": "(power_domination_number < ((1/4) · outer_connected_domination_number)) ⇒ ¬cubic",
+    "witness": "graph6:ONO?OC??\\??pa?@G_c?A`",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        4,
+        12
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        5,
+        13
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        7,
+        9
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        13
+      ],
+      [
+        8,
+        14
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "5",
+      "power_domination_number": "1"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "fbab9a60",
+    "statement": "(vertex_clique_cover_number < (((5/2) · well_splitting_number) + (-13/2))) ⇒ ¬cubic",
+    "witness": "graph6:O?OX?eOWKO?H__O?c_??J",
+    "n": 16,
+    "family": "connected cubic",
+    "conclusion": "¬cubic",
+    "edges": [
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        12
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        2,
+        14
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        10
+      ],
+      [
+        5,
+        14
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        12
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        15
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "vertex_clique_cover_number": "8",
+      "well_splitting_number": "6"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "0e030d5c",
+    "statement": "(annihilation_number < ((5/6) · connected_zero_forcing_number)) ⇒ ¬tree",
+    "witness": "graph6:IpCQ?C@?O",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "annihilation_number": "6",
+      "connected_zero_forcing_number": "8"
+    },
+    "hyp_margin": 0.6666666666666666,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "316a5a46",
+    "statement": "(((4/3) · independence_number) ≤ connected_zero_forcing_number) ⇒ ¬tree",
+    "witness": "graph6:IpCQ?C@?O",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "independence_number": "6"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "3a31523b",
+    "statement": "(diameter = (((3/2) · min_maximal_matching_number) + -1)) ⇒ ¬tree",
+    "witness": "graph6:Ip_I?D??G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "5",
+      "min_maximal_matching_number": "4"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "3c5b8d63",
+    "statement": "(roman_domination_number = (((4/3) · diameter) + (4/3))) ⇒ ¬tree",
+    "witness": "graph6:Ip_I?D??G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "5",
+      "roman_domination_number": "8"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "41d976ef",
+    "statement": "(annihilation_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "annihilation_number": "6",
+      "restrained_domination_number": "4"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "440e9c05",
+    "statement": "(edge_cover_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "edge_cover_number": "6",
+      "restrained_domination_number": "4"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "51d9fbd8",
+    "statement": "(vertex_clique_cover_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "restrained_domination_number": "4",
+      "vertex_clique_cover_number": "6"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "5ae78843",
+    "statement": "(restrained_domination_number = ((2/3) · annihilation_number)) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "annihilation_number": "6",
+      "restrained_domination_number": "4"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "60fa7f86",
+    "statement": "(((2 · total_zero_forcing_number) + -2) ≤ connected_zero_forcing_number) ⇒ ¬tree",
+    "witness": "graph6:IpCQ?C@?O",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "8",
+      "total_zero_forcing_number": "5"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "7b070024",
+    "statement": "(total_domination_number < vertex_cover_number) ⇒ ¬tree",
+    "witness": "graph6:IpCa?C@?_",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "total_domination_number": "4",
+      "vertex_cover_number": "5"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallTreeRefutations.refutes_7b070024"
+  },
+  {
+    "id": "8412943b",
+    "statement": "(harmonic_index < (((5/2) · burning_number) + (-31/6))) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "burning_number": "4",
+      "harmonic_index": "47/10"
+    },
+    "hyp_margin": 0.13333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "c25b3569",
+    "statement": "((((20/7) · sub_total_domination_number) + (-12/7)) < roman_domination_number) ⇒ ¬tree",
+    "witness": "graph6:Ip`?GH?O?",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "roman_domination_number": "7",
+      "sub_total_domination_number": "3"
+    },
+    "hyp_margin": 0.14285714285714285,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "c80161ff",
+    "statement": "(independence_number = ((3/2) · restrained_domination_number)) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "independence_number": "6",
+      "restrained_domination_number": "4"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "f74a47cd",
+    "statement": "((((2/5) · harmonic_index) + (31/15)) < burning_number) ⇒ ¬tree",
+    "witness": "graph6:IpOGI?@?G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "burning_number": "4",
+      "harmonic_index": "47/10"
+    },
+    "hyp_margin": 0.05333333333333334,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "fc9f0a3c",
+    "statement": "(total_domination_number < matching_number) ⇒ ¬tree",
+    "witness": "graph6:IpCa?C@?_",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "matching_number": "5",
+      "total_domination_number": "4"
+    },
+    "hyp_margin": 1.0,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallTreeRefutations.refutes_fc9f0a3c"
+  },
+  {
+    "id": "ff35d67a",
+    "statement": "(diameter = (((3/4) · roman_domination_number) + -1)) ⇒ ¬tree",
+    "witness": "graph6:Ip_I?D??G",
+    "n": 10,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "5",
+      "roman_domination_number": "8"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "090f47c2",
+    "statement": "(average_shortest_path_length < (((2/3) · power_domination_number) + (1/3))) ⇒ ¬tree",
+    "witness": "graph6:JsOGQ@?OA??",
+    "n": 11,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "128/55",
+      "power_domination_number": "3"
+    },
+    "hyp_margin": 0.006060606060606061,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "2e4de722",
+    "statement": "(two_rainbow_domination_number < (((3/4) · connected_zero_forcing_number) + (3/4))) ⇒ ¬tree",
+    "witness": "graph6:JpCQ?C@?G@?",
+    "n": 11,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "9",
+      "two_rainbow_domination_number": "7"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "31f45c4e",
+    "statement": "(slater = (triameter + -7)) ⇒ ¬tree",
+    "witness": "graph6:Js`?GGCOA??",
+    "n": 11,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        5,
+        8
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "slater": "3",
+      "triameter": "10"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "dc90fcdc",
+    "statement": "(double_roman_domination_number < (((25/11) · min_maximal_matching_number) + (8/11))) ⇒ ¬tree",
+    "witness": "graph6:JqD?I?@O??_",
+    "n": 11,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "double_roman_domination_number": "12",
+      "min_maximal_matching_number": "5"
+    },
+    "hyp_margin": 0.09090909090909091,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "06b81d3f",
+    "statement": "(((2/3) · harmonic_index) = sub_total_domination_number) ⇒ ¬tree",
+    "witness": "graph6:KsaAA@?OA?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "harmonic_index": "3",
+      "sub_total_domination_number": "2"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "19671582",
+    "statement": "(slater ≤ ((1/2) · harmonic_index)) ⇒ ¬tree",
+    "witness": "graph6:KpaCA?@OA?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "harmonic_index": "431/105",
+      "slater": "2"
+    },
+    "hyp_margin": 0.05238095238095238,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "234da4bf",
+    "statement": "((((7/3) · outer_connected_domination_number) + (2/3)) < double_roman_domination_number) ⇒ ¬tree",
+    "witness": "graph6:Kp`?GCCO??g?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "double_roman_domination_number": "15",
+      "outer_connected_domination_number": "6"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "50873844",
+    "statement": "((((4/3) · outer_connected_domination_number) + (2/3)) < roman_domination_number) ⇒ ¬tree",
+    "witness": "graph6:Kp`?GCCO??g?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        9,
+        10
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "6",
+      "roman_domination_number": "9"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "5671214c",
+    "statement": "(restrained_domination_number < (((1/2) · connected_zero_forcing_number) + (3/2))) ⇒ ¬tree",
+    "witness": "graph6:KpCGQ?@?G?_A",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        11
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "10",
+      "restrained_domination_number": "6"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "65dec7d0",
+    "statement": "((2 · slater) ≤ harmonic_index) ⇒ ¬tree",
+    "witness": "graph6:KpaCA?@OA?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        7,
+        8
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "harmonic_index": "431/105",
+      "slater": "2"
+    },
+    "hyp_margin": 0.10476190476190476,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "9746f80f",
+    "statement": "(outer_connected_domination_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree",
+    "witness": "graph6:KpICA?@?Q?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "8",
+      "power_domination_number": "4"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "bfbe9ca4",
+    "statement": "(independence_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree",
+    "witness": "graph6:KpICA?@?Q?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "independence_number": "8",
+      "power_domination_number": "4"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "c1349058",
+    "statement": "(order < (((7/2) · power_domination_number) + (-3/2))) ⇒ ¬tree",
+    "witness": "graph6:KpICA?@?Q?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "order": "12",
+      "power_domination_number": "4"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "f67e1610",
+    "statement": "(vertex_clique_cover_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree",
+    "witness": "graph6:KpICA?@?Q?G?",
+    "n": 12,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "power_domination_number": "4",
+      "vertex_clique_cover_number": "8"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "9ee1166e",
+    "statement": "(three_rainbow_domination_number = (((8/9) · double_roman_domination_number) + (-4/3))) ⇒ ¬tree",
+    "witness": "graph6:LpC_HA?O??_@?@",
+    "n": 13,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "double_roman_domination_number": "15",
+      "three_rainbow_domination_number": "12"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "edda5575",
+    "statement": "(two_rainbow_domination_number ≤ ((3/4) · connected_zero_forcing_number)) ⇒ ¬tree",
+    "witness": "graph6:LpCGQ?@?G?_@?A",
+    "n": 13,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "connected_zero_forcing_number": "11",
+      "two_rainbow_domination_number": "8"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "9e2e04e2",
+    "statement": "((((9/11) · three_rainbow_domination_number) + (12/11)) < roman_domination_number) ⇒ ¬tree",
+    "witness": "graph6:Mp_I?C@?_?g??@O??",
+    "n": 14,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        9
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "roman_domination_number": "11",
+      "three_rainbow_domination_number": "12"
+    },
+    "hyp_margin": 0.09090909090909091,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "ce26bbba",
+    "statement": "((((6/7) · outer_connected_domination_number) + (8/7)) < total_domination_number) ⇒ ¬tree",
+    "witness": "graph6:MpE?I?@?G?_G?@O??",
+    "n": 14,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "9",
+      "total_domination_number": "9"
+    },
+    "hyp_margin": 0.14285714285714285,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "01b0abf4",
+    "statement": "((((6/5) · restrained_domination_number) + (-2/5)) < total_zero_forcing_number) ⇒ ¬tree",
+    "witness": "graph6:NpH?GCAO??_@?AO?G??",
+    "n": 15,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "restrained_domination_number": "9",
+      "total_zero_forcing_number": "11"
+    },
+    "hyp_margin": 0.6,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "033c51da",
+    "statement": "(restrained_domination_number < (((5/6) · total_zero_forcing_number) + (1/3))) ⇒ ¬tree",
+    "witness": "graph6:NpH?GCAO??_@?AO?G??",
+    "n": 15,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "restrained_domination_number": "9",
+      "total_zero_forcing_number": "11"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "815b43cc",
+    "statement": "(roman_domination_number < ((4/3) · min_maximal_matching_number)) ⇒ ¬tree",
+    "witness": "graph6:NqD?I?@O??g??@O???G",
+    "n": 15,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "min_maximal_matching_number": "7",
+      "roman_domination_number": "9"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "958efcd1",
+    "statement": "(((6/7) · total_domination_number) < min_maximal_matching_number) ⇒ ¬tree",
+    "witness": "graph6:NqD?I?@O??g??@O???G",
+    "n": 15,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "min_maximal_matching_number": "7",
+      "total_domination_number": "8"
+    },
+    "hyp_margin": 0.14285714285714285,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "51270f56",
+    "statement": "(maximum_degree ≤ ((3/4) · two_forcing_number)) ⇒ ¬tree",
+    "witness": "graph6:OpG`A?@?G@?C?GO?G?A??",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        8,
+        11
+      ],
+      [
+        8,
+        12
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "maximum_degree": "5",
+      "two_forcing_number": "7"
+    },
+    "hyp_margin": 0.25,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "6fceba93",
+    "statement": "(((7/8) · roman_domination_number) < matching_number) ⇒ ¬tree",
+    "witness": "graph6:OpCGGQ?O??_@?@??_?G?O",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        7
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "matching_number": "8",
+      "roman_domination_number": "9"
+    },
+    "hyp_margin": 0.125,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallTreeRefutations.refutes_6fceba93"
+  },
+  {
+    "id": "af5ef454",
+    "statement": "(radius < (((1/6) · vertex_cover_number) + (5/6))) ⇒ ¬tree",
+    "witness": "graph6:OqD?I?@O??g??@O???I??",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "radius": "2",
+      "vertex_cover_number": "8"
+    },
+    "hyp_margin": 0.16666666666666666,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "b69b640b",
+    "statement": "(radius = ((1/4) · vertex_cover_number)) ⇒ ¬tree",
+    "witness": "graph6:OqD?I?@O??g??@O???I??",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "radius": "2",
+      "vertex_cover_number": "8"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "bdba657e",
+    "statement": "(maximum_degree ≤ ((1/2) · zero_forcing_number)) ⇒ ¬tree",
+    "witness": "graph6:OpCGP@??G?_@?@?@?AA??",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "maximum_degree": "3",
+      "zero_forcing_number": "6"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "da4f410e",
+    "statement": "(maximum_degree < (((1/2) · zero_forcing_number) + (1/2))) ⇒ ¬tree",
+    "witness": "graph6:OpCGP@??G?_@?@?@?AA??",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        8
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        6
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        14
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "maximum_degree": "3",
+      "zero_forcing_number": "6"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "dda33c04",
+    "statement": "(residue < (((7/9) · zero_adjacency_eigenvalues_count) + (8/9))) ⇒ ¬tree",
+    "witness": "graph6:OpCO__O_A??@?@??_?O?O",
+    "n": 16,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        12,
+        14
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "residue": "7",
+      "zero_adjacency_eigenvalues_count": "8"
+    },
+    "hyp_margin": 0.1111111111111111,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "119e6fe3",
+    "statement": "((((2/5) · outer_connected_domination_number) + (6/5)) < slater) ⇒ ¬tree",
+    "witness": "graph6:PpCG`A?O??_@?@??_@??_O??",
+    "n": 17,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        9,
+        15
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        12,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "outer_connected_domination_number": "9",
+      "slater": "5"
+    },
+    "hyp_margin": 0.2,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "b6e080ef",
+    "statement": "(((3/2) · average_shortest_path_length) ≤ radius) ⇒ ¬tree",
+    "witness": "graph6:PpCI?C@?I?G?O?O?G?A??O??",
+    "n": 17,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "113/34",
+      "radius": "5"
+    },
+    "hyp_margin": 0.014705882352941176,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "b8905038",
+    "statement": "(average_shortest_path_length ≤ ((2/3) · radius)) ⇒ ¬tree",
+    "witness": "graph6:PpCI?C@?I?G?O?O?G?A??O??",
+    "n": 17,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "average_shortest_path_length": "113/34",
+      "radius": "5"
+    },
+    "hyp_margin": 0.00980392156862745,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "cb9c78f3",
+    "statement": "((((17/12) · two_rainbow_domination_number) + (-5/6)) < annihilation_number) ⇒ ¬tree",
+    "witness": "graph6:PqD?I?@O??g??@O???I????C",
+    "n": 17,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "annihilation_number": "12",
+      "two_rainbow_domination_number": "9"
+    },
+    "hyp_margin": 0.08333333333333333,
+    "hypothesis_tight": false,
+    "lean": "LeanSpectral.SmallTreeRefutations.refutes_cb9c78f3"
+  },
+  {
+    "id": "dc92a312",
+    "statement": "((((2/5) · triameter) + -1) < second_largest_adjacency_eigenvalue) ⇒ ¬tree",
+    "witness": "graph6:PsaCCA?OA?G?O?O?G?A??O??",
+    "n": 17,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        16
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "second_largest_adjacency_eigenvalue": "2.274109248750775",
+      "triameter": "8"
+    },
+    "hyp_margin": 0.07410924875077463,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "1b0ddfe7",
+    "statement": "(roman_domination_number ≤ harmonic_index) ⇒ ¬tree",
+    "witness": "graph6:QpG`@?_GA??@?A?A?@??O?A??G?",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        8
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        10,
+        16
+      ],
+      [
+        10,
+        17
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "harmonic_index": "361/90",
+      "roman_domination_number": "4"
+    },
+    "hyp_margin": 0.011111111111111112,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "48aa5613",
+    "statement": "(domination_number = (((7/2) · diameter) + -5)) ⇒ ¬tree",
+    "witness": "graph6:QqD?I?@O??g??@O???I????D???",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "diameter": "4",
+      "domination_number": "9"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  },
+  {
+    "id": "5895c50c",
+    "statement": "(maximum_degree < (((2/3) · power_domination_number) + (1/3))) ⇒ ¬tree",
+    "witness": "graph6:QpCP@A?_A??@?@?@?@??OO?@???",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "maximum_degree": "4",
+      "power_domination_number": "6"
+    },
+    "hyp_margin": 0.3333333333333333,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "65fa1a30",
+    "statement": "(harmonic_index ≤ ((7/9) · vertex_cover_number)) ⇒ ¬tree",
+    "witness": "graph6:QqD?I?@O??g??@O???I????D???",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        7
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        13
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "harmonic_index": "1153/165",
+      "vertex_cover_number": "9"
+    },
+    "hyp_margin": 0.012121212121212121,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "952e460e",
+    "statement": "(annihilation_number < (((5/2) · power_domination_number) + (-3/2))) ⇒ ¬tree",
+    "witness": "graph6:QpCP@A?_A??@?@?@?@??OO?@???",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        1,
+        17
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        6
+      ],
+      [
+        2,
+        7
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        14
+      ],
+      [
+        10,
+        15
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "annihilation_number": "13",
+      "power_domination_number": "6"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "d722381e",
+    "statement": "((((3/2) · restrained_domination_number) + 1) < two_rainbow_domination_number) ⇒ ¬tree",
+    "witness": "graph6:QpCa?C@O??_@O???_?I????C??G",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        17
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "restrained_domination_number": "7",
+      "two_rainbow_domination_number": "12"
+    },
+    "hyp_margin": 0.5,
+    "hypothesis_tight": false,
+    "lean": null
+  },
+  {
+    "id": "dec14edb",
+    "statement": "(matching_number = (((3/4) · triameter) + (-3/2))) ⇒ ¬tree",
+    "witness": "graph6:Qp_K?E??I??@O???g???@O????G",
+    "n": 18,
+    "family": "tree",
+    "conclusion": "¬tree",
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        1,
+        10
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        16
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        16,
+        17
+      ]
+    ],
+    "verified_independently": true,
+    "brute_values": {
+      "matching_number": "9",
+      "triameter": "14"
+    },
+    "hyp_margin": 0.0,
+    "hypothesis_tight": true,
+    "lean": null
+  }
+]

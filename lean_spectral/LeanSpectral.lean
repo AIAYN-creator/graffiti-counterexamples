@@ -51,6 +51,8 @@ import LeanSpectral.BrouwerD5Asymptotic
 #print axioms LeanSpectral.SmallTreeRefutations.refutes_6fceba93
 #print axioms LeanSpectral.SmallTreeRefutations.refutes_cb9c78f3
 #print axioms LeanSpectral.SmallCubicRefutations.refutes_2de9139e
+#print axioms LeanSpectral.SmallCubicRefutations.refutes_06ee9410
+#print axioms LeanSpectral.SmallCubicRefutations.refutes_9d5bcca6
 #print axioms LeanSpectral.BrouwerSpectralBounds.two_block
 #print axioms LeanSpectral.BrouwerSpectralBounds.two_block_explicit
 #print axioms LeanSpectral.BrouwerSpectralBounds.three_block

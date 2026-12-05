@@ -5,9 +5,9 @@ authors:
   - family-names: "Llorens Giménez"
     given-names: "Martín"
     alias: "AIAYN-creator"
-version: "0.4.0"
+version: "1.0.0"
 doi: "10.5281/zenodo.24790496"
-date-released: "2026-12-03"
+date-released: "2026-12-05"
 license: "MIT"
 repository-code: "https://github.com/AIAYN-creator/graffiti-counterexamples"
 keywords:

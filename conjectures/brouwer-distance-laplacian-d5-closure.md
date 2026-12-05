@@ -58,11 +58,14 @@ Applying Víctor's Theorem E (balls + siblings + edge-Lipschitz $|\operatorname{
 - $n = 16$: `(16, 8)`, `(16, 9)`
 - $n = 17$: `(17, 9)` (`+74.0`)
 
-## 8. Brouwer $D^Q(G)$ under $(D = 5, \kappa(G) \ge 2)$ — Exhaustive $n \le 12$ & Asymptotic $n \ge 22$
+## 8. Brouwer $D^Q(G)$ under $(D = 5, \kappa(G) \ge 2)$ — Exhaustive $n \le 12$, Analytic + MILP $13 \le n \le 21$, & Asymptotic $n \ge 22$
 
 - **$n \le 9$**: Impossible for $2$-connected diameter-$5$ graphs ($n \ge 10$ required).
 - **$n = 10, 11, 12$ (Exhaustive C++ + 3-Block CS / $2\times 2$ Rayleigh–Ritz)**: `359,816,352` valid realizations checked with **`cs_pass = 0`**:
   - $n = 10$: `5,488` valid realizations, $\max(Q - Q_{\text{req}}^Q) = -22.45$, `cs_pass = 0` (`0.05s`).
   - $n = 11$: `1,372,224` valid realizations, $\max(Q - Q_{\text{req}}^Q) = -50.40$, `cs_pass = 0` (`2.94s`).
   - $n = 12$: `358,438,640` valid realizations, $\max(Q - Q_{\text{req}}^Q) = -203.04$, `cs_pass = 0` (`388.49s`).
+- **$13 \le n \le 21$ (Analytic $2\times 2$ Rayleigh–Ritz + $\operatorname{ecc}(v^*)$ Dichotomy + Exact One-Hot MILP)**:
+  - Combining $2\times 2$ Rayleigh–Ritz ($\rho_{\text{RR}}$), 3-block Cauchy–Schwarz, $2m_3 \ge n + k_5$, Turán $\omega(G^{[5]}) \le \lfloor n/5 \rfloor$, set-boundary Lipschitz ($x_{j+2} - x_j \le n - 2$), edge-Lipschitz ($|\operatorname{Tr}(u) - \operatorname{Tr}(w)| \le n - 3$), $\operatorname{ecc}(v^*) = 3$ vs $\ge 4$ layer bounds, and $\sum_{u \in L_2} (\operatorname{Tr}(u) - (4n - 16))_+ \le m_5$ closes all pairs in $n \in [15, 21]$ plus `(14, 5..6, 8..10)` and `(13, 5, 8..10)` analytically.
+  - The final 3 critical points (`(14, 7)`, `(13, 6)`, `(13, 7)`) are certified `< 0` via exact one-hot MILP (`-6.66`, `-10.98`, and `-33.17` with $m_5 \le 9$ at $\Delta = 2, d_3 = 3$ since every $w \in L_3$ has $\ge 1$ neighbor in $L_2$ and $G^{[5]}$ is $K_3$-free).
 - **$n \ge 22$**: $P_5^Q(n, k) \le -9 < 0$ for all $1 \le k \le n - 1$, proved unconditionally in Lean 4 (`P5Q_le` in [`BrouwerD5Asymptotic.lean`](../lean_spectral/LeanSpectral/BrouwerD5Asymptotic.lean)).

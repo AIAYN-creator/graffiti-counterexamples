@@ -103,6 +103,7 @@ These closures rely on solver output or exhaustive enumeration and are **not** L
 - **Brouwer $D^Q$, $D = 4, \kappa \ge 2$:** Exhaustive C++ enumeration ($n \le 12$) + HiGHS MILP over the Lean-checked bounds ($n \in [13, 15]$) + classical Brouwer ($n \ge 16$).
 - **Brouwer $D^L$, $D = 4, \kappa \ge 2$:** **100% closed for all $n \ge 3$**: exhaustive C++ ($n \le 12$), Theorem E exact `Fraction` Karamata/DP ($n \in \{13, 14\}$), CaDiCaL SAT ($n = 15$), and classical Brouwer ($n \ge 16$).
 - **Brouwer $D^L$, $D = 5$:** Exhaustive C++ ($n \le 12$), Theorem E exact `Fraction` Karamata/DP ($n \in \{18, 19, 20\}$ + partial `13..17`), and Ky Fan + Brouwer ($n \ge 21$); `13` pairs open in $n \in [13, 17]$.
+- **Brouwer $D^Q$, $D = 5, \kappa \ge 2$:** Exhaustive C++ ($n \le 12$, `359.8M` realizations), analytic $2\times 2$ Rayleigh–Ritz + $\operatorname{ecc}(v^*)$ dichotomy ($n \in [13, 21]$, with `(14,7)`, `(13,6)`, `(13,7)` certified `< 0` via exact one-hot MILP), and Ky Fan + Brouwer (`P5Q_le` in Lean 4, $n \ge 22$).
 - **AutoGraphForge sweeps (`search/agf_degen/`):** Exact `Fraction` arithmetic up to $n = 20{,}000$, and exhaustive small-graph sweeps (trees $n \le 14$, connected cubic graphs $n \le 14$ matched against OEIS A002851) cross-validated against `gc_brute`.
 
 ## Active Open Research Lines

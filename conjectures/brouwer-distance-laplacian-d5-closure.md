@@ -49,7 +49,16 @@ Combining $P_5^L(n, r) > 0$, the trace bounds $m_5 \ge \binom{r+1}{2} - P_5^L + 
 
 Since radius-$2$ closed balls $B_2(u)$ around any $G^{[5]}$-clique are pairwise disjoint of size $\ge 5$ (under $\kappa \ge 2$, proved in Lean 4 via `card_ball_ge` in [`BrouwerGraphBounds.lean`](../lean_spectral/LeanSpectral/BrouwerGraphBounds.lean)), $\omega(G^{[5]}) \le \lfloor n/5 \rfloor$, forcing $m_5 \le \operatorname{ex}(k_5, K_{\lfloor n/5 \rfloor + 1})$ ($K_3$-free for $n \le 14$, $K_4$-free for $15 \le n \le 19$, $K_5$-free for $n = 20$). Combining this with set-boundary Lipschitz ($x_{k+2} - x_k \le n - 2$), per-vertex $\operatorname{Tr}(v) \le 4n - 9 - 3\deg(v) - y_v + d_5(v)$, $\deg(v) + d_5(v) \le n - 7$ ($y_v = 1$), $m_4 \ge k_5$, and $2m_3 \ge n + k_5$ in exact piecewise-linear MILP closes **$(13, 9)$** ($-38.2$), **$(14, 5)$** ($-18.3$), **$(15, 10)$** ($-179.3$), and **$(18, 11)$** ($-277.6$), leaving `32` open $(n, r)$ pairs in $n \in [13, 20]$.
 
-## 7. Brouwer $D^Q(G)$ under $(D = 5, \kappa(G) \ge 2)$ — Exhaustive $n \le 12$ & Asymptotic $n \ge 22$
+## 7. Theorem E Closure of $n \in \{18, 19, 20\}$ for $D^L(G)$ ($D = 5, \kappa \ge 2$)
+
+Applying Víctor's Theorem E (balls + siblings + edge-Lipschitz $|\operatorname{Tr}(u) - \operatorname{Tr}(w)| \le n - 3$ + exact `Fraction` Karamata/max-plus DP via `summary.py 5 13 20`) closes **all $(n, r)$ pairs for $n = 18, 19, 20$** unconditionally (`E = CS` or `E = cola` across every $r$), and reduces the open $D^L(G)$ pairs in $n \in [13, 17]$ from `32` down to **`13`**:
+- $n = 13$: `(13, 6)`, `(13, 7)`, `(13, 8)`
+- $n = 14$: `(14, 6)` (`+3.8`), `(14, 7)`, `(14, 8)`, `(14, 9)` (`+2.9`)
+- $n = 15$: `(15, 7)`, `(15, 8)`, `(15, 9)`
+- $n = 16$: `(16, 8)`, `(16, 9)`
+- $n = 17$: `(17, 9)` (`+74.0`)
+
+## 8. Brouwer $D^Q(G)$ under $(D = 5, \kappa(G) \ge 2)$ — Exhaustive $n \le 12$ & Asymptotic $n \ge 22$
 
 - **$n \le 9$**: Impossible for $2$-connected diameter-$5$ graphs ($n \ge 10$ required).
 - **$n = 10, 11, 12$ (Exhaustive C++ + 3-Block CS / $2\times 2$ Rayleigh–Ritz)**: `359,816,352` valid realizations checked with **`cs_pass = 0`**:

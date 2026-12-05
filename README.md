@@ -102,7 +102,7 @@ These closures rely on solver output or exhaustive enumeration and are **not** L
 - **Brouwer $D^Q / D^L$, $D = 3$:** Exhaustive `graph8c`/`graph9c` sweeps and $n = 10$ SAT (`e(G^[3]) ≥ 21` UNSAT, CaDiCaL).
 - **Brouwer $D^Q$, $D = 4, \kappa \ge 2$:** Exhaustive C++ enumeration ($n \le 12$) + HiGHS MILP over the Lean-checked bounds ($n \in [13, 15]$) + classical Brouwer ($n \ge 16$).
 - **Brouwer $D^L$, $D = 4, \kappa \ge 2$:** **100% closed for all $n \ge 3$**: exhaustive C++ ($n \le 12$), Theorem E exact `Fraction` Karamata/DP ($n \in \{13, 14\}$), CaDiCaL SAT ($n = 15$), and classical Brouwer ($n \ge 16$).
-- **Brouwer $D^L$, $D = 5$:** Exhaustive C++ ($n \le 12$), Turán + Lipschitz + per-vertex MILP (`(13,9)`, `(14,5)`, `(15,10)`, `(18,11)`), and Cauchy–Schwarz ($n \ge 21$); `32` pairs open in $n \in [13, 20]$.
+- **Brouwer $D^L$, $D = 5$:** Exhaustive C++ ($n \le 12$), Theorem E exact `Fraction` Karamata/DP ($n \in \{18, 19, 20\}$ + partial `13..17`), and Ky Fan + Brouwer ($n \ge 21$); `13` pairs open in $n \in [13, 17]$.
 - **AutoGraphForge sweeps (`search/agf_degen/`):** Exact `Fraction` arithmetic up to $n = 20{,}000$, and exhaustive small-graph sweeps (trees $n \le 14$, connected cubic graphs $n \le 14$ matched against OEIS A002851) cross-validated against `gc_brute`.
 
 ## Active Open Research Lines
